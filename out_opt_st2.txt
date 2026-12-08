@@ -1,0 +1,59 @@
+07:43:36   107.148  evals     1  start (stalker, Lv 565, budget 1517)
+07:43:36   107.148  evals     1  == round 1
+07:44:18   107.173  evals    39  points 50: luk -> back_stab
+07:44:32   107.177  evals    55  points 50: str -> back_stab
+07:49:25   111.920  evals   369  plag[0] -> signum_crucis
+07:51:08   116.559  evals   553  plag[1] -> meltdown
+07:52:50   118.163  evals   733  plag[2] -> weapon_perfection
+07:54:28   118.544  evals   909  plag[3] -> poem_of_bragi
+07:54:46   118.712  evals   941  gear shield -> mirror_shield
+07:56:42   119.542  evals  1147  gear soul -> soul_odin_blessing
+07:58:26   119.542  evals  1331  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'randgris_fallen_card', 'fallen_bishop_card', 'strouf_card', 'lord_of_death_card', 'turtle_general_card', 'mastering_card']...
+07:58:53   119.544  evals  1375  cards weapon[0] -> ['lord_of_death_card']
+07:59:54   119.551  evals  1462  cards armor[0] -> ['cookie_xmas_card']
+08:00:01   119.560  evals  1473  cards garment all -> ['kraken_card']
+08:00:06   119.585  evals  1480  cards garment[0] -> ['nine_tail_card']
+08:00:10   119.592  evals  1486  cards garment[1] -> ['necromancer_card']
+08:00:20   119.705  evals  1499  cards acc1 all -> ['vitata_card']
+08:00:33   119.865  evals  1520  cards acc2 all -> ['vitata_card']
+08:00:38   119.934  evals  1527  cards acc2[0] -> ['smokie_card']
+08:01:30   120.025  evals  1617  trait shield -> echo
+08:01:55   120.121  evals  1656  pots weapon all -> stats
+08:02:06   120.153  evals  1673  pot weapon[0] -> dot
+08:03:16   120.228  evals  1793  pots head all -> stats
+08:03:26   120.239  evals  1810  pot head[0] -> boss
+08:09:40   120.257  evals  2442  album[0] -> eddga_card
+08:11:39   120.538  evals  2652  pact[1] -> grace
+08:11:53   121.001  evals  2676  pact[2] -> agony
+08:12:00   121.055  evals  2687  dish[0] -> mastela_wine
+08:12:08   121.256  evals  2698  dish[1] -> desert_scorpions
+08:12:14   121.325  evals  2709  dish[2] -> twin_skewer
+08:12:44   121.377  evals  2761  pet -> fallen_bishop
+08:12:44   121.377  evals  2761  == round 2
+08:12:59   123.243  evals  2786  points 50: signum_crucis -> dex
+08:13:14   124.628  evals  2809  points 50: back_stab -> dex
+08:13:29   125.535  evals  2832  points 50: meltdown -> dex
+08:13:46   126.288  evals  2855  points 50: back_stab -> dex
+08:14:01   126.904  evals  2878  points 50: back_stab -> dex
+08:14:17   127.223  evals  2901  points 50: back_stab -> weapon_perfection
+08:14:33   127.525  evals  2924  points 50: intimidate -> dex
+08:14:48   127.737  evals  2947  points 50: luk -> dex
+08:15:08   127.755  evals  2972  points 50: str -> weapon_perfection
+08:15:45   127.758  evals  3023  points 15: weapon_perfection -> luk
+08:16:03   127.776  evals  3048  points 15: intimidate -> dex
+08:16:20   127.819  evals  3072  points 15: agi -> intimidate
+08:16:36   127.839  evals  3094  points 15: intimidate -> dex
+08:16:51   127.856  evals  3116  points 15: back_stab -> intimidate
+08:17:12   127.863  evals  3139  points 15: intimidate -> weapon_perfection
+08:17:47   127.925  evals  3190  points 5: weapon_perfection -> poem_of_bragi
+08:18:06   127.944  evals  3217  points 5: back_stab -> signum_crucis
+08:18:23   128.051  evals  3244  points 5: signum_crucis -> dex
+08:19:06   128.065  evals  3304  points 1: envenom -> full_strip
+08:26:13   128.065  evals  3964  card pool: ['vanberk_card', 'eddga_card', 'argiope_card', 'agav_card', 'ifrit_card', 'thanatos_card', 'skel_soldier_card', 'vitata_card', 'nine_tail_card', 'mastering_card']...
+08:37:57   128.173  evals  5067  album[0] -> wolf_card
+08:41:40   128.174  evals  5437  points 5: full_strip -> gangster_paradise
+08:41:57   128.178  evals  5463  points 5: gangster_paradise -> intimidate
+08:42:35   128.182  evals  5519  points 1: str -> gangster_paradise
+08:42:53   128.225  evals  5548  points 1: intimidate -> full_strip
+08:43:13   128.226  evals  5578  points 1: full_strip -> gangster_paradise
+08:43:32   128.226  evals  5607  saved <project>\builds\model\out_opt\stalker.json

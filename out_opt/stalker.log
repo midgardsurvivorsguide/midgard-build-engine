@@ -1,0 +1,170 @@
+06:47:05    65.553  evals     1  start (stalker, Lv 565, budget 1517)
+06:47:05    65.553  evals     1  == round 1
+06:47:11    69.653  evals    15  points 150: dex -> agi
+06:47:18    71.105  evals    28  points 150: dex -> str
+06:47:24    71.291  evals    40  points 150: luk -> str
+06:47:43    71.848  evals    73  points 50: full_strip -> agi
+06:47:51    72.193  evals    89  points 50: dex -> luk
+06:47:59    72.532  evals   105  points 50: dex -> str
+06:48:09    72.862  evals   120  points 50: envenom -> str
+06:48:15    73.114  evals   134  points 50: double_strafe -> luk
+06:48:22    73.313  evals   147  points 50: back_stab -> str
+06:48:42    73.408  evals   177  points 15: dex -> str
+06:48:47    73.408  evals   189  points 15: str -> agi
+06:49:00    74.742  evals   215  skill back_stab -> swap
+06:49:02    74.803  evals   228  skill double_strafe -> swap
+06:49:03    81.398  evals   241  skill envenom -> swap
+06:49:13    82.116  evals   278  skill add
+06:49:40    83.338  evals   351  gear weapon -> sword
+06:49:43    83.556  evals   361  gear shield -> guard
+06:49:54    84.923  evals   385  gear head -> cap
+06:49:58    85.416  evals   393  gear mid -> sunglasses
+06:50:02    85.610  evals   401  gear low -> pipe
+06:50:13    85.937  evals   421  gear armor -> cotton_shirt
+06:50:22    86.441  evals   440  gear garment -> ragamuffin_manteau
+06:50:29    87.551  evals   454  gear shoes -> crystal_pumps
+06:50:44    88.428  evals   482  gear acc1 -> safety_ring
+06:50:49    88.704  evals   492  gear acc2 -> safety_ring
+06:52:28    88.704  evals   679  card pool: ['beelzebub_card', 'argiope_card', 'agav_card', 'skel_soldier_card', 'vanberk_card', 'zenorc_card', 'hodremlin_card', 'thanatos_card', 'wolf_card', 'dark_priest_card']...
+06:52:41    89.503  evals   699  cards weapon all -> []
+06:52:53    89.617  evals   718  cards weapon[0] -> ['argiope_card']
+06:53:07    89.762  evals   739  cards shield all -> []
+06:53:16    90.370  evals   749  cards head all -> []
+06:53:27    90.982  evals   765  cards mid all -> []
+06:53:39    91.192  evals   783  cards armor all -> []
+06:53:55    94.087  evals   806  cards garment all -> []
+06:54:09    94.236  evals   825  cards shoes all -> []
+06:54:11    94.259  evals   827  cards shoes[0] -> ['moonlight_card']
+06:54:18    94.380  evals   836  cards acc1 all -> []
+06:54:23    94.393  evals   843  cards acc1[0] -> ['orc_shaman_card']
+06:54:34    94.602  evals   857  cards acc2 all -> []
+06:55:14    96.161  evals   911  cards wings all -> []
+06:55:59    96.398  evals   973  trait low -> None
+06:56:07    96.643  evals   985  trait acc2 -> None
+06:56:18    97.140  evals  1002  pots weapon all -> stats
+06:56:29    97.143  evals  1019  pot weapon[0] -> dot
+06:57:03    97.525  evals  1070  pots shield all -> stats
+06:57:50    97.543  evals  1138  pots head all -> stats
+06:58:01    97.578  evals  1155  pot head[0] -> boss
+07:05:16    97.900  evals  1790  album[0] -> -
+07:05:56    98.260  evals  1846  album[1] -> -
+07:06:31    98.523  evals  1901  album[2] -> -
+07:07:07    98.768  evals  1955  album[3] -> -
+07:07:24   100.486  evals  1981  pact[0] -> -
+07:07:40   101.150  evals  2006  pact[1] -> -
+07:07:56   101.715  evals  2030  pact[2] -> -
+07:08:05   102.273  evals  2043  dish[0] -> -
+07:08:11   102.354  evals  2055  dish[1] -> -
+07:08:17   102.416  evals  2066  dish[2] -> -
+07:08:45   102.831  evals  2119  pet -> 
+07:08:45   102.831  evals  2119  == round 2
+07:08:57   103.355  evals  2134  points 50: luk -> back_stab
+07:09:08   103.879  evals  2148  points 50: str -> back_stab
+07:09:20   104.101  evals  2162  points 50: str -> back_stab
+07:09:34   104.385  evals  2176  points 50: str -> intimidate
+07:09:49   104.692  evals  2191  points 50: str -> intimidate
+07:10:01   104.821  evals  2206  points 50: agi -> intimidate
+07:10:14   104.956  evals  2221  points 50: str -> back_stab
+07:10:27   104.971  evals  2236  points 50: agi -> luk
+07:10:39   104.982  evals  2251  points 50: agi -> dex
+07:10:53   105.076  evals  2267  points 50: str -> luk
+07:11:26   105.123  evals  2305  points 15: dex -> agi
+07:11:57   105.123  evals  2342  points 5: gangster_paradise -> envenom
+07:12:32   105.128  evals  2384  points 1: luk -> envenom
+07:12:47   105.131  evals  2403  points 1: gangster_paradise -> intimidate
+07:13:01   105.146  evals  2422  points 1: luk -> full_strip
+07:14:47   105.186  evals  2526  skill add
+07:15:58   105.297  evals  2624  gear head -> archmage_hat
+07:17:21   105.708  evals  2746  gear acc2 -> ring
+07:19:07   105.708  evals  2930  card pool: ['wolf_card', 'argiope_card', 'apocalips_card', 'vanberk_card', 'dark_priest_card', 'agav_card', 'skel_soldier_card', 'marionette_card', 'thanatos_card', 'orc_shaman_card']...
+07:19:39   105.717  evals  2968  cards weapon[0] -> ['vanberk_card']
+07:20:58   105.767  evals  3066  cards garment all -> ['beelzebub_card']
+07:21:04   105.787  evals  3074  cards garment[0] -> ['necromancer_card']
+07:22:06   105.970  evals  3149  cards wings all -> ['beelzebub_card']
+07:22:53   106.120  evals  3211  trait head -> None
+07:23:13   106.219  evals  3240  pots weapon all -> boss
+07:24:01   106.288  evals  3308  pots shield all -> dot
+07:25:03   106.292  evals  3393  pot head[0] -> stats
+07:32:46   106.307  evals  4024  album[0] -> wolf_card
+07:34:04   106.335  evals  4130  album[2] -> apocalips_card
+07:35:42   106.636  evals  4255  pact[2] -> frenzy
+07:36:03   106.836  evals  4277  dish[1] -> lutie_pancake
+07:36:13   106.901  evals  4288  dish[2] -> fried_grasshopper
+07:37:09   106.914  evals  4359  points 15: agi -> back_stab
+07:37:22   106.920  evals  4376  points 15: intimidate -> dex
+07:37:37   106.967  evals  4393  points 15: agi -> back_stab
+07:37:54   106.975  evals  4410  points 15: agi -> luk
+07:38:09   107.009  evals  4427  points 15: agi -> intimidate
+07:38:23   107.053  evals  4444  points 15: str -> luk
+07:38:38   107.060  evals  4461  points 15: str -> back_stab
+07:38:52   107.076  evals  4478  points 15: str -> back_stab
+07:39:36   107.112  evals  4519  points 5: envenom -> dex
+07:39:52   107.135  evals  4538  points 5: full_strip -> str
+07:40:09   107.136  evals  4557  points 5: luk -> intimidate
+07:40:54   107.138  evals  4602  points 1: gangster_paradise -> vultures_eye
+07:41:15   107.142  evals  4623  points 1: gangster_paradise -> str
+07:41:35   107.145  evals  4645  points 1: luk -> gangster_paradise
+07:41:53   107.148  evals  4665  points 1: vultures_eye -> gangster_paradise
+07:42:10   107.148  evals  4684  points 1: gangster_paradise -> full_strip
+07:42:28   107.148  evals  4704  points 1: gangster_paradise -> full_strip
+07:42:47   107.148  evals  4725  points 1: gangster_paradise -> full_strip
+07:43:13   107.148  evals  4748  saved <project>\builds\model\out_opt\stalker.json
+07:43:36   107.148  evals     1  start (stalker, Lv 565, budget 1517)
+07:43:36   107.148  evals     1  == round 1
+07:44:18   107.173  evals    39  points 50: luk -> back_stab
+07:44:32   107.177  evals    55  points 50: str -> back_stab
+07:49:25   111.920  evals   369  plag[0] -> signum_crucis
+07:51:08   116.559  evals   553  plag[1] -> meltdown
+07:52:50   118.163  evals   733  plag[2] -> weapon_perfection
+07:54:28   118.544  evals   909  plag[3] -> poem_of_bragi
+07:54:46   118.712  evals   941  gear shield -> mirror_shield
+07:56:42   119.542  evals  1147  gear soul -> soul_odin_blessing
+07:58:26   119.542  evals  1331  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'randgris_fallen_card', 'fallen_bishop_card', 'strouf_card', 'lord_of_death_card', 'turtle_general_card', 'mastering_card']...
+07:58:53   119.544  evals  1375  cards weapon[0] -> ['lord_of_death_card']
+07:59:54   119.551  evals  1462  cards armor[0] -> ['cookie_xmas_card']
+08:00:01   119.560  evals  1473  cards garment all -> ['kraken_card']
+08:00:06   119.585  evals  1480  cards garment[0] -> ['nine_tail_card']
+08:00:10   119.592  evals  1486  cards garment[1] -> ['necromancer_card']
+08:00:20   119.705  evals  1499  cards acc1 all -> ['vitata_card']
+08:00:33   119.865  evals  1520  cards acc2 all -> ['vitata_card']
+08:00:38   119.934  evals  1527  cards acc2[0] -> ['smokie_card']
+08:01:30   120.025  evals  1617  trait shield -> echo
+08:01:55   120.121  evals  1656  pots weapon all -> stats
+08:02:06   120.153  evals  1673  pot weapon[0] -> dot
+08:03:16   120.228  evals  1793  pots head all -> stats
+08:03:26   120.239  evals  1810  pot head[0] -> boss
+08:09:40   120.257  evals  2442  album[0] -> eddga_card
+08:11:39   120.538  evals  2652  pact[1] -> grace
+08:11:53   121.001  evals  2676  pact[2] -> agony
+08:12:00   121.055  evals  2687  dish[0] -> mastela_wine
+08:12:08   121.256  evals  2698  dish[1] -> desert_scorpions
+08:12:14   121.325  evals  2709  dish[2] -> twin_skewer
+08:12:44   121.377  evals  2761  pet -> fallen_bishop
+08:12:44   121.377  evals  2761  == round 2
+08:12:59   123.243  evals  2786  points 50: signum_crucis -> dex
+08:13:14   124.628  evals  2809  points 50: back_stab -> dex
+08:13:29   125.535  evals  2832  points 50: meltdown -> dex
+08:13:46   126.288  evals  2855  points 50: back_stab -> dex
+08:14:01   126.904  evals  2878  points 50: back_stab -> dex
+08:14:17   127.223  evals  2901  points 50: back_stab -> weapon_perfection
+08:14:33   127.525  evals  2924  points 50: intimidate -> dex
+08:14:48   127.737  evals  2947  points 50: luk -> dex
+08:15:08   127.755  evals  2972  points 50: str -> weapon_perfection
+08:15:45   127.758  evals  3023  points 15: weapon_perfection -> luk
+08:16:03   127.776  evals  3048  points 15: intimidate -> dex
+08:16:20   127.819  evals  3072  points 15: agi -> intimidate
+08:16:36   127.839  evals  3094  points 15: intimidate -> dex
+08:16:51   127.856  evals  3116  points 15: back_stab -> intimidate
+08:17:12   127.863  evals  3139  points 15: intimidate -> weapon_perfection
+08:17:47   127.925  evals  3190  points 5: weapon_perfection -> poem_of_bragi
+08:18:06   127.944  evals  3217  points 5: back_stab -> signum_crucis
+08:18:23   128.051  evals  3244  points 5: signum_crucis -> dex
+08:19:06   128.065  evals  3304  points 1: envenom -> full_strip
+08:26:13   128.065  evals  3964  card pool: ['vanberk_card', 'eddga_card', 'argiope_card', 'agav_card', 'ifrit_card', 'thanatos_card', 'skel_soldier_card', 'vitata_card', 'nine_tail_card', 'mastering_card']...
+08:37:57   128.173  evals  5067  album[0] -> wolf_card
+08:41:40   128.174  evals  5437  points 5: full_strip -> gangster_paradise
+08:41:57   128.178  evals  5463  points 5: gangster_paradise -> intimidate
+08:42:35   128.182  evals  5519  points 1: str -> gangster_paradise
+08:42:53   128.225  evals  5548  points 1: intimidate -> full_strip
+08:43:13   128.226  evals  5578  points 1: full_strip -> gangster_paradise
+08:43:32   128.226  evals  5607  saved <project>\builds\model\out_opt\stalker.json

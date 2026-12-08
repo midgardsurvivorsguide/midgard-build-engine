@@ -1,0 +1,70 @@
+16:49:52   121.958  evals     1  start (stalker, Lv 630, budget 1878)
+16:49:52   121.958  evals     1  == round 1
+18:31:05   122.722  evals    56  points 50: int -> luk
+18:48:02   123.464  evals    85  points 50: agi -> vit
+18:58:40   123.957  evals   113  points 50: gangster_paradise -> vit
+19:09:34   124.531  evals   140  points 50: vultures_eye -> dex
+19:18:34   124.801  evals   166  points 50: double_strafe -> vit
+19:28:46   125.271  evals   192  points 50: double_strafe -> dex
+19:45:17   125.357  evals   217  points 50: str -> vit
+21:25:02   125.559  evals   277  points 15: preserve -> intimidate
+21:37:41   125.956  evals   307  points 15: int -> vit
+21:48:58   126.112  evals   336  points 15: snatcher -> grand_cross
+21:59:50   126.315  evals   364  points 15: faith -> meltdown
+22:10:25   126.366  evals   392  points 15: agi -> luk
+22:21:20   126.404  evals   419  points 15: faith -> signum_crucis
+22:31:46   126.718  evals   446  points 15: faith -> dex
+22:41:20   126.848  evals   472  points 15: double_strafe -> str
+22:48:36   127.080  evals   498  points 15: double_strafe -> luk
+22:55:39   127.103  evals   523  points 15: grand_cross -> luk
+23:12:52   127.115  evals   582  skill gangster_paradise -> swap
+23:53:28   127.279  evals   763  gear mid -> sunglasses
+23:57:09   127.282  evals   781  gear armor -> full_plate
+00:01:22   127.599  evals   800  gear garment -> diabolus_manteau
+00:11:41   129.236  evals   847  gear acc1 -> diabolus_ring
+00:19:03   129.906  evals   880  gear acc2 -> diabolus_ring
+00:25:47   131.466  evals   962  gear soul -> soul_ifrit_mask
+00:50:37   131.466  evals  1146  card pool: ['mastering_card', 'katrinn_card', 'angeling_card', 'argiope_card', 'vitata_card', 'nine_tail_card', 'vanberk_card', 'apocalips_card', 'orc_shaman_card', 'marionette_card']...
+00:51:26   131.998  evals  1151  cards mid all -> ['dark_priest_card']
+00:54:58   132.392  evals  1175  cards armor all -> ['cookie_xmas_card']
+01:02:46   132.443  evals  1231  cards garment[0] -> ['nine_tail_card']
+01:04:47   132.813  evals  1246  cards acc1 all -> ['vitata_card']
+01:06:18   133.000  evals  1256  cards acc2 all -> ['vitata_card']
+01:10:44   133.101  evals  1288  cards wings all -> ['apocalips_card']
+01:15:27   133.364  evals  1322  trait armor -> hunter
+02:18:02   133.983  evals  1748  pots shoes all -> stats
+02:20:34   134.133  evals  1765  pot shoes[0] -> boss
+03:00:09   134.215  evals  2057  album[0] -> argiope_card
+03:07:01   134.310  evals  2111  album[1] -> vanberk_card
+03:13:13   134.383  evals  2165  album[2] -> vitata_card
+03:19:39   134.574  evals  2219  album[3] -> apocalips_card
+03:25:30   135.325  evals  2267  pact[1] -> vengeance
+03:28:26   136.000  evals  2291  pact[2] -> agony
+03:38:58   136.112  evals  2376  pet -> reginleif
+03:38:58   136.112  evals  2376  == round 2
+03:42:38   136.247  evals  2403  points 50: luk -> vit
+03:49:38   136.258  evals  2457  points 15: vit -> dex
+03:57:32   136.264  evals  2515  points 5: reject_sword -> str
+04:01:20   136.323  evals  2543  points 5: double_strafe -> intimidate
+04:05:02   136.334  evals  2570  points 5: preserve -> grand_cross
+04:08:38   136.440  evals  2596  points 5: meltdown -> grand_cross
+04:12:50   136.442  evals  2624  points 5: intimidate -> grand_cross
+04:16:16   136.479  evals  2650  points 5: grand_cross -> agi
+04:25:05   136.528  evals  2714  points 1: str -> reject_sword
+04:56:50   136.537  evals  2993  gear armor -> odin_blessing
+05:00:27   137.037  evals  3023  gear shoes -> odin_boots
+05:15:09   137.117  evals  3154  cards garment all -> ['nine_tail_card']
+05:16:29   137.128  evals  3166  cards garment[0] -> ['kraken_card']
+05:18:21   137.180  evals  3179  cards shoes[0] -> ['moonlight_card']
+05:24:14   137.184  evals  3222  cards wings all -> ['thanatos_card']
+06:22:58   137.192  evals  3670  pots shoes all -> stats
+07:27:34   137.291  evals  4086  album[2] -> moonlight_card
+07:35:24   137.293  evals  4140  album[3] -> dark_priest_card
+07:49:06   137.300  evals  4223  dish[0] -> hwergelmir_tonic
+08:02:33   137.300  evals  4297  == round 3
+08:08:13   137.421  evals  4324  points 50: dex -> vit
+08:27:12   137.499  evals  4410  points 5: reject_sword -> str
+08:44:18   137.542  evals  4475  points 1: faith -> agi
+11:10:55   137.542  evals  5038  card pool: ['vanberk_card', 'moonlight_card', 'argiope_card', 'dark_priest_card', 'vitata_card', 'nine_tail_card', 'marionette_card', 'apocalips_card', 'mastering_card', 'cookie_xmas_card']...
+15:34:26   137.548  evals  6025  album[2] -> vitata_card
+15:48:08   137.589  evals  6079  album[3] -> orc_shaman_card

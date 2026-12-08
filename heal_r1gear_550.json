@@ -1,0 +1,209 @@
+{
+ "score": 140.21739115576636,
+ "gear": {
+  "weapon": [
+   "stunner",
+   [
+    "mastering_card",
+    "mastering_card",
+    "mastering_card",
+    "mastering_card"
+   ],
+   "hunter",
+   [
+    "heal",
+    "stats",
+    "stats"
+   ]
+  ],
+  "head": [
+   "odin_mask",
+   [
+    "katrinn_card",
+    "katrinn_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "low": [
+   "angel_kiss",
+   [],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "mid": [
+   "sunglasses",
+   [
+    "katrinn_card",
+    "katrinn_card",
+    "katrinn_card",
+    "katrinn_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "hp"
+   ]
+  ],
+  "armor": [
+   "odin_blessing",
+   [
+    "angeling_card",
+    "angeling_card"
+   ],
+   null,
+   [
+    "stats",
+    "boss",
+    "stats"
+   ]
+  ],
+  "garment": [
+   "odin_mantle",
+   [
+    "nine_tail_card",
+    "nine_tail_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "hp"
+   ]
+  ],
+  "shoes": [
+   "odin_boots",
+   [
+    "thief_bug_card",
+    "thief_bug_card"
+   ],
+   null,
+   [
+    "mech",
+    "skill",
+    "stats"
+   ]
+  ],
+  "shield": [
+   "valkyrja_shield",
+   [
+    "golden_bug_card",
+    "golden_bug_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "acc1": [
+   "rosary",
+   [
+    "vitata_card",
+    "vitata_card",
+    "vitata_card",
+    "vitata_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "acc2": [
+   "rosary",
+   [
+    "vitata_card",
+    "vitata_card",
+    "vitata_card",
+    "vitata_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "wings": [
+   "sword_wings",
+   [
+    "satan_morroc_card",
+    "randgris_card"
+   ],
+   null,
+   []
+  ],
+  "soul": [
+   "soul_quadrille",
+   [],
+   null,
+   []
+  ]
+ },
+ "album": [
+  "mastering_card",
+  "hornet_card",
+  "cookie_xmas_card",
+  "vitata_card"
+ ],
+ "pet": "fallen_bishop",
+ "dishes": [
+  "hwergelmir_tonic",
+  "lutie_pancake",
+  "immortal_stew"
+ ],
+ "pacts": [
+  "grace",
+  "vengeance",
+  "overload"
+ ],
+ "plag": "meltdown",
+ "skills": {
+  "heal": 145,
+  "blessing": 137,
+  "steel_body": 129,
+  "signum_crucis_x": 145,
+  "meltdown": 145,
+  "increase_agi": 41,
+  "divine_judgment": 5,
+  "call_spirits": 5
+ },
+ "stats": {
+  "str": 129,
+  "agi": 57,
+  "vit": 18,
+  "int": 19,
+  "dex": 601,
+  "luk": 81
+ },
+ "L": 550,
+ "eff": {
+  "str": 162,
+  "agi": 84,
+  "vit": 39,
+  "int": 41,
+  "dex": 672,
+  "luk": 129
+ },
+ "dmg_mult": 3021,
+ "crit_dmg": 10.07,
+ "power": 72.7,
+ "count": 11,
+ "proc_more": 2.5,
+ "signum": 296.0,
+ "melt": 61.3,
+ "steel": 9.96,
+ "signum_cd": 1.0
+}

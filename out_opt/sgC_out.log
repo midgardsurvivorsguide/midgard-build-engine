@@ -1,0 +1,18 @@
+09:13:30   126.934  evals     1  start (star_gladiator, Lv 565, budget 1517)
+09:13:30   126.934  evals     1  == round 1
+09:13:52   127.065  evals    40  points 50: int -> dex
+09:13:59   127.151  evals    58  points 50: luk -> dex
+09:14:08   127.180  evals    76  points 50: agi -> dex
+09:14:25   127.195  evals   116  points 15: dex -> agi
+09:14:30   127.198  evals   134  points 15: hatred_stars -> agi
+09:14:37   127.217  evals   152  points 15: int -> dex
+09:18:02   127.217  evals   663  card pool: ['osiris_card', 'hydra_card', 'argiope_card', 'vitata_card', 'nine_tail_card', 'cookie_xmas_card', 'mastering_card', 'deniro_card', 'observation_card', 'piere_card']...
+09:18:19   127.217  evals   678  cards head all -> ['observation_card']
+09:18:21   127.217  evals   683  cards head[0] -> ['mistress_card']
+09:19:58   127.222  evals   834  cards wings all -> ['osiris_card']
+09:21:57   127.347  evals   977  trait shield -> serrated
+09:28:02   127.428  evals  1855  album[1] -> nine_tail_card
+09:30:10   127.428  evals  2120  == round 2
+09:30:38   127.428  evals  2186  points 5: agi -> int
+09:30:45   127.429  evals  2204  points 5: int -> dex
+09:35:19   127.429  evals  2737  card pool: ['osiris_card', 'nine_tail_card', 'argiope_card', 'vitata_card', 'mastering_card', 'cookie_xmas_card', 'hydra_card', 'piere_card', 'whisper_card', 'seeker_card']...

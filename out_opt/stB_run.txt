@@ -1,0 +1,8 @@
+09:13:39    88.718  evals     1  start (stalker, Lv 565, budget 1517)
+09:13:39    88.718  evals     1  == round 1
+09:14:48    97.474  evals    19  points 150: preserve -> back_stab
+09:17:44   100.839  evals    35  points 150: int -> back_stab
+09:21:12   104.141  evals    51  points 150: int -> str
+09:25:23   104.882  evals    67  points 150: dex -> back_stab
+09:37:42   105.544  evals   108  points 50: gangster_paradise -> str
+09:42:26   106.037  evals   128  points 50: gravitation_field -> str

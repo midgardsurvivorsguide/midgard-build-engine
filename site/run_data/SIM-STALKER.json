@@ -1,0 +1,756 @@
+{
+ "code": "SIM-STALKER",
+ "ver": "0.2.15",
+ "sim": true,
+ "emperiums": 129.52142653449727,
+ "run": {
+  "danger_name": "Emperium Festival",
+  "stage_name": "simulator",
+  "time": 2400,
+  "mvps": 0,
+  "kills": 0,
+  "oath": 0,
+  "frenzy": false
+ },
+ "hero": {
+  "level": 565,
+  "job": "stalker",
+  "title": "Stalker"
+ },
+ "auto": {
+  "rows": [
+   {
+    "id": "back_stab",
+    "name": "back_stab",
+    "icon": "skill_icons/back_stab",
+    "lim": 150,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": true
+   },
+   {
+    "id": "signum_crucis",
+    "name": "signum_crucis",
+    "icon": "skill_icons/signum_crucis",
+    "lim": 150,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "dex",
+    "name": "Dexterity",
+    "icon": "",
+    "lim": 0,
+    "ban": false,
+    "out": false,
+    "stat": true,
+    "fav": false
+   },
+   {
+    "id": "luk",
+    "name": "Luck",
+    "icon": "",
+    "lim": 174,
+    "ban": true,
+    "out": false,
+    "stat": true,
+    "fav": false
+   },
+   {
+    "id": "str",
+    "name": "Strength",
+    "icon": "",
+    "lim": 165,
+    "ban": true,
+    "out": false,
+    "stat": true,
+    "fav": false
+   },
+   {
+    "id": "meltdown",
+    "name": "meltdown",
+    "icon": "skill_icons/meltdown",
+    "lim": 150,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "weapon_perfection",
+    "name": "weapon_perfection",
+    "icon": "skill_icons/weapon_perfection",
+    "lim": 135,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "intimidate",
+    "name": "intimidate",
+    "icon": "skill_icons/intimidate",
+    "lim": 125,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "full_strip",
+    "name": "full_strip",
+    "icon": "skill_icons/full_strip",
+    "lim": 6,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "envenom",
+    "name": "envenom",
+    "icon": "skill_icons/envenom",
+    "lim": 5,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "vultures_eye",
+    "name": "vultures_eye",
+    "icon": "skill_icons/vultures_eye",
+    "lim": 4,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "gangster_paradise",
+    "name": "gangster_paradise",
+    "icon": "skill_icons/gangster_paradise",
+    "lim": 2,
+    "ban": true,
+    "out": false,
+    "stat": false,
+    "fav": false
+   },
+   {
+    "id": "agi",
+    "name": "Agility",
+    "icon": "",
+    "lim": 20,
+    "ban": true,
+    "out": false,
+    "stat": true,
+    "fav": false
+   },
+   {
+    "id": "vit",
+    "name": "Vitality",
+    "icon": "",
+    "lim": 0,
+    "ban": false,
+    "out": true,
+    "stat": true,
+    "fav": false
+   },
+   {
+    "id": "int",
+    "name": "Intelligence",
+    "icon": "",
+    "lim": 0,
+    "ban": false,
+    "out": true,
+    "stat": true,
+    "fav": false
+   }
+  ],
+  "gone": [
+   {
+    "icon": "skill_icons/double_attack",
+    "name": "double_attack"
+   },
+   {
+    "icon": "skill_icons/double_strafe",
+    "name": "double_strafe"
+   },
+   {
+    "icon": "skill_icons/first_aid",
+    "name": "first_aid"
+   },
+   {
+    "icon": "skill_icons/improve_dodge",
+    "name": "improve_dodge"
+   },
+   {
+    "icon": "skill_icons/preserve",
+    "name": "preserve"
+   },
+   {
+    "icon": "skill_icons/raid",
+    "name": "raid"
+   },
+   {
+    "icon": "skill_icons/reject_sword",
+    "name": "reject_sword"
+   },
+   {
+    "icon": "skill_icons/snatcher",
+    "name": "snatcher"
+   },
+   {
+    "icon": "skill_icons/steal",
+    "name": "steal"
+   },
+   {
+    "icon": "skill_icons/throw_stone",
+    "name": "throw_stone"
+   }
+  ],
+  "favs": [
+   {
+    "icon": "skill_icons/back_stab",
+    "name": "Back Stab"
+   }
+  ],
+  "custom": true,
+  "fill": true
+ },
+ "stats": [
+  [
+   "str",
+   167
+  ],
+  [
+   "agi",
+   22
+  ],
+  [
+   "vit",
+   3
+  ],
+  [
+   "int",
+   5
+  ],
+  [
+   "dex",
+   432
+  ],
+  [
+   "luk",
+   200
+  ]
+ ],
+ "skills": [
+  [
+   "full_strip",
+   6
+  ],
+  [
+   "gangster_paradise",
+   2
+  ],
+  [
+   "intimidate",
+   125
+  ],
+  [
+   "back_stab",
+   150
+  ],
+  [
+   "envenom",
+   5
+  ],
+  [
+   "vultures_eye",
+   4
+  ],
+  [
+   "signum_crucis",
+   150
+  ],
+  [
+   "meltdown",
+   150
+  ],
+  [
+   "weapon_perfection",
+   135
+  ]
+ ],
+ "dmg": [
+  [
+   "Back Stab EX",
+   "",
+   6.386132035666414e+22,
+   6.386132035666414e+22
+  ],
+  [
+   "Back Stab EX (bleed)",
+   "",
+   6.276817847975844e+22,
+   6.276817847975844e+22
+  ],
+  [
+   "Lex Aeterna",
+   "",
+   4.761729262778623e+19,
+   4.761729262778623e+19
+  ],
+  [
+   "Full Strip EX",
+   "",
+   1.606802016549524e+19,
+   1.606802016549524e+19
+  ],
+  [
+   "Envenom poison",
+   "",
+   1.2240471578191213e+19,
+   1.2240471578191213e+19
+  ],
+  [
+   "Basic attack",
+   "",
+   1.1430838155934026e+18,
+   1.1430838155934026e+18
+  ],
+  [
+   "Pet: Fallen Bishop",
+   "",
+   6.63492391591997e+17,
+   6.63492391591997e+17
+  ],
+  [
+   "Magnum Break (card proc)",
+   "",
+   2.443473525725019e+17,
+   2.443473525725019e+17
+  ],
+  [
+   "Poison",
+   "",
+   1.4197056574647822e+17,
+   1.4197056574647822e+17
+  ],
+  [
+   "U Volcano",
+   "",
+   4.8174211240259816e+16,
+   4.8174211240259816e+16
+  ],
+  [
+   "Magnum Break",
+   "",
+   1902417874562008.5,
+   1902417874562008.5
+  ],
+  [
+   "U Volcano",
+   "",
+   57530995550210.97,
+   57530995550210.97
+  ]
+ ],
+ "state": {
+  "v": 1,
+  "cls": "stalker",
+  "name": "Ifrit Mask Stalker",
+  "reborn": true,
+  "towerTop": 100,
+  "gear": {
+   "weapon": {
+    "id": "ginnungagap",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "argiope_card",
+     "argiope_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "boss",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "shield": {
+    "id": "mirror_shield",
+    "refine": 10,
+    "slots": 3,
+    "extra": 1,
+    "grade": 5,
+    "cards": [
+     "clock_card",
+     "clock_card",
+     "clock_card",
+     "clock_card"
+    ],
+    "trait": "echo",
+    "pot": [
+     {
+      "k": "boss",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "head": {
+    "id": "ifrit_mask",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "agav_card",
+     "agav_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "mid": {
+    "id": "sunglasses",
+    "refine": 10,
+    "slots": 3,
+    "extra": 1,
+    "grade": 0,
+    "cards": [
+     "agav_card",
+     "agav_card",
+     "agav_card",
+     "agav_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "low": {
+    "id": "fish_in_mouth",
+    "refine": 10,
+    "slots": 3,
+    "extra": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "armor": {
+    "id": "diabolus_robe",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "cookie_xmas_card",
+     "cookie_xmas_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "garment": {
+    "id": "diabolus_manteau",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "nine_tail_card",
+     "kraken_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "shoes": {
+    "id": "sleipnir",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "moonlight_card",
+     "moonlight_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc1": {
+    "id": "diabolus_ring",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc2": {
+    "id": "diabolus_ring",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "wings": {
+    "id": "hel_wings",
+    "refine": 10,
+    "slots": 0,
+    "extra": 1,
+    "grade": 0,
+    "cards": [
+     "turtle_general_card",
+     "moonlight_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "soul": {
+    "id": "soul_odin_blessing",
+    "refine": 0,
+    "slots": 0,
+    "extra": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": null,
+    "pot": []
+   }
+  },
+  "pacts": [
+   "vengeance",
+   "grace",
+   "agony"
+  ],
+  "dishes": [
+   "mastela_wine",
+   "desert_scorpions",
+   "twin_skewer"
+  ],
+  "chef": 3,
+  "pet": "fallen_bishop",
+  "album": [
+   "orc_shaman_card",
+   "argiope_card",
+   "vanberk_card",
+   "agav_card"
+  ],
+  "albumLv": 3,
+  "plag": [
+   "signum_crucis",
+   "meltdown",
+   "weapon_perfection",
+   "assassin_cross_sunset"
+  ],
+  "prio": [],
+  "banish": [],
+  "favs": [],
+  "holy": 20,
+  "fill": true,
+  "lv": 565,
+  "base": {
+   "str": 2,
+   "agi": 2,
+   "vit": 3,
+   "int": 4,
+   "dex": 2,
+   "luk": 26
+  },
+  "run": {
+   "str": 165,
+   "agi": 20,
+   "vit": 0,
+   "int": 1,
+   "dex": 430,
+   "luk": 174
+  },
+  "skl": {
+   "full_strip": 6,
+   "gangster_paradise": 2,
+   "intimidate": 125,
+   "back_stab": 150,
+   "envenom": 5,
+   "vultures_eye": 4,
+   "signum_crucis": 150,
+   "meltdown": 150,
+   "weapon_perfection": 135
+  },
+  "acct": {
+   "marks": 17,
+   "boons": 12,
+   "gods": {
+    "freyja": 6,
+    "emperium": 6,
+    "niflheim": 3,
+    "odin": 5,
+    "loki": 5,
+    "thor": 2,
+    "yggdrasil": 1,
+    "valkyrie": 2
+   },
+   "upFull": true,
+   "stew": 40000
+  }
+ },
+ "start": {
+  "weapon": 10,
+  "shield": 10,
+  "head": 10,
+  "mid": 10,
+  "low": 10,
+  "armor": 10,
+  "garment": 10,
+  "shoes": 10,
+  "acc1": 10,
+  "acc2": 10,
+  "wings": 10,
+  "soul": 0
+ }
+}

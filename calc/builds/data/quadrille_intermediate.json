@@ -1,0 +1,261 @@
+{
+ "_doc": "Quadrille Champion intermediário: o gear set 'Quad Intermed H15' do save + o vídeo youtu.be/0YIw5p6Ad_U (0.2.8, Hell 15 Glast Heim). Tudo +7, sem grade, sem Star Potential, sem asas. levels['367'] = fim da run do vídeo (Signum Crucis EX 150 na tela = 141 + 9 do EX).",
+ "build": {
+  "gear": {
+   "weapon": {
+    "id": "morning_star",
+    "cards": [
+     "mastering_card",
+     "mastering_card",
+     "mastering_card",
+     "mastering_card"
+    ],
+    "slots": 3,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": "blessed",
+    "hel": false
+   },
+   "head": {
+    "id": "odin_mask",
+    "cards": [
+     "katrinn_card"
+    ],
+    "slots": 0,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": null,
+    "hel": false
+   },
+   "armor": {
+    "id": "odin_blessing",
+    "cards": [
+     "angeling_card"
+    ],
+    "slots": 0,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": null,
+    "hel": false
+   },
+   "garment": {
+    "id": "odin_mantle",
+    "cards": [
+     "nine_tail_card"
+    ],
+    "slots": 0,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": null,
+    "hel": false
+   },
+   "shoes": {
+    "id": "odin_boots",
+    "cards": [
+     "thief_bug_card"
+    ],
+    "slots": 0,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": null,
+    "hel": false
+   },
+   "shield": {
+    "id": "guard",
+    "cards": [
+     "clock_card",
+     "clock_card",
+     "clock_card",
+     "clock_card"
+    ],
+    "slots": 3,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": "blessed",
+    "hel": false
+   },
+   "acc1": {
+    "id": "belt",
+    "cards": [
+     "vitata_card",
+     "vitata_card",
+     "vitata_card",
+     "vitata_card"
+    ],
+    "slots": 3,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": "blessed",
+    "hel": false
+   },
+   "acc2": {
+    "id": "belt",
+    "cards": [
+     "vitata_card",
+     "vitata_card",
+     "vitata_card",
+     "vitata_card"
+    ],
+    "slots": 3,
+    "extra_slots": 1,
+    "refine": 7,
+    "grade": 0,
+    "pot": null,
+    "trait": "blessed",
+    "hel": false
+   },
+   "soul": {
+    "id": "soul_quadrille",
+    "cards": [],
+    "slots": 0,
+    "extra_slots": 0,
+    "refine": 0,
+    "grade": 0,
+    "pot": null,
+    "trait": null,
+    "hel": false
+   }
+  },
+  "album": [
+   "angeling_card",
+   "katrinn_card",
+   "vitata_card",
+   "nine_tail_card"
+  ],
+  "pet": "cookie_xmas",
+  "dishes": [
+   "immortal_stew",
+   "mastela_wine",
+   "lutie_pancake"
+  ],
+  "pacts": [
+   "overload",
+   "vengeance",
+   "grace"
+  ],
+  "plag": "meltdown",
+  "base": {
+   "agi": 2,
+   "dex": 2,
+   "int": 4,
+   "luk": 26,
+   "str": 2,
+   "vit": 3
+  },
+  "acct": {
+   "marks": 17,
+   "boons": 12,
+   "gods": [
+    "freyja",
+    "freyja",
+    "freyja",
+    "emperium",
+    "niflheim",
+    "emperium",
+    "odin",
+    "loki",
+    "thor",
+    "odin",
+    "yggdrasil",
+    "loki",
+    "niflheim",
+    "emperium",
+    "emperium",
+    "loki",
+    "odin",
+    "valkyrie",
+    "freyja",
+    "niflheim",
+    "freyja",
+    "freyja",
+    "loki",
+    "thor",
+    "loki",
+    "emperium",
+    "odin",
+    "emperium",
+    "odin",
+    "valkyrie"
+   ],
+   "karma_altars": [],
+   "upgrades": {
+    "angelus": 5,
+    "battle_manual": 5,
+    "blessing": 5,
+    "bloody_branch": 5,
+    "bubble_gum": 5,
+    "card_slot": 3,
+    "doom": 1,
+    "fly_wing": 20,
+    "fury": 5,
+    "gloria": 5,
+    "greed": 10,
+    "hp_recovery": 5,
+    "increase_agi": 5,
+    "kafra_amount": 2,
+    "kafra_area": 5,
+    "kafra_blow": 2,
+    "kafra_cart": 6,
+    "kafra_status": 5,
+    "kafra_storage": 48,
+    "kafra_summon": 5,
+    "magnificat": 5,
+    "magnifier": 5,
+    "memorize": 5,
+    "mvp_pride": 1,
+    "passive_slot": 2,
+    "sage_book": 1,
+    "sage_root": 5,
+    "sage_start": 2,
+    "telescope": 6,
+    "vultures_eye": 5,
+    "yggdrasil_fruit": 5,
+    "yggdrasil_leaf": 2
+   },
+   "tower_power": 0.5
+  },
+  "stew_hp": 40000,
+  "max_skills": 6,
+  "allstat": 17,
+  "job": [
+   "acolyte",
+   "job2_alt",
+   "trans"
+  ]
+ },
+ "levels": {
+  "367": {
+   "skills": {
+    "heal": 150,
+    "meltdown": 146,
+    "blessing": 136,
+    "steel_body": 125,
+    "signum_crucis_x": 141,
+    "increase_agi": 11,
+    "divine_judgment": 5
+   },
+   "stats_total": {
+    "str": 116,
+    "agi": 52,
+    "vit": 41,
+    "int": 42,
+    "dex": 148,
+    "luk": 69
+   }
+  }
+ }
+}

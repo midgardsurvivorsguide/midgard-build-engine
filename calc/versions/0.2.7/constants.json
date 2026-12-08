@@ -1,0 +1,9382 @@
+{
+ "ACHIEVEMENTS": {
+  "at": "autoload/game_data.gd:6087",
+  "value": {
+   "goal": 1
+  }
+ },
+ "ACID_STACK_CAP": {
+  "at": "autoload/game_data.gd:3855",
+  "value": 0.4
+ },
+ "ACID_STACK_CAP_BOSS": {
+  "at": "autoload/game_data.gd:3856",
+  "value": 0.6
+ },
+ "ACID_STACK_KEEP": {
+  "at": "autoload/game_data.gd:3857",
+  "value": 3.0
+ },
+ "ADJUST_MAX": {
+  "at": "autoload/game_data.gd:3634",
+  "value": 0.5
+ },
+ "AEGIS_DMG": {
+  "at": "autoload/game_data.gd:7072",
+  "value": 3.0
+ },
+ "AEGIS_RADIUS": {
+  "at": "autoload/game_data.gd:7073",
+  "value": 3.5
+ },
+ "AGI_ASPD_DIV": {
+  "at": "autoload/game_data.gd:3727",
+  "value": 35.0
+ },
+ "AGI_ASPD_PER_POINT": {
+  "at": "autoload/game_data.gd:3728",
+  "value": 8.0
+ },
+ "AGI_BOUNCE_STEP": {
+  "at": "autoload/game_data.gd:3772",
+  "value": 2
+ },
+ "AGI_CLEAVE_DMG": {
+  "at": "autoload/game_data.gd:3766",
+  "value": 0.6
+ },
+ "AGI_CLEAVE_EVERY": {
+  "at": "autoload/game_data.gd:3765",
+  "value": 1
+ },
+ "AGI_CLEAVE_SWEEP": {
+  "at": "autoload/game_data.gd:3767",
+  "value": 1.8
+ },
+ "AGI_FLEE": {
+  "at": "autoload/game_data.gd:3773",
+  "value": 0.015
+ },
+ "AGI_MOVE": {
+  "at": "autoload/game_data.gd:3813",
+  "value": 0.03
+ },
+ "AGI_SKILL_HASTE": {
+  "at": "autoload/game_data.gd:3670",
+  "value": 0.02
+ },
+ "ALTARS": {
+  "at": "autoload/game_data.gd:6335",
+  "value": {
+   "card": 0.3,
+   "crit": 0.08,
+   "dmg": 0.05,
+   "elite": 1.0,
+   "enemy_dmg": 0.2,
+   "enemy_hp": 0.25,
+   "enemy_speed": 0.25,
+   "height": 3.4,
+   "karma": -1,
+   "lives": 1,
+   "max_hp_pct": -0.15,
+   "mvp_early": 60.0,
+   "mvp_hp": 0.25,
+   "proc_chance": 0.3,
+   "skill_dmg": 0.1,
+   "spawn": 0.4,
+   "w": 0.0,
+   "xp": 0.35
+  }
+ },
+ "ALTAR_CHANNEL": {
+  "at": "autoload/game_data.gd:6332",
+  "value": 2.0
+ },
+ "ALTAR_LIFE": {
+  "at": "autoload/game_data.gd:6331",
+  "value": 120.0
+ },
+ "ALTAR_MAX": {
+  "at": "autoload/game_data.gd:6329",
+  "value": 5
+ },
+ "ALTAR_RADIUS": {
+  "at": "autoload/game_data.gd:6333",
+  "value": 1.8
+ },
+ "AMP_AREA_MAX": {
+  "at": "autoload/game_data.gd:1375",
+  "value": 2.0
+ },
+ "AMP_OVERFLOW_DMG": {
+  "at": "autoload/game_data.gd:1376",
+  "value": 1.0
+ },
+ "AOE_FX_MAX": {
+  "at": "autoload/game_data.gd:1381",
+  "value": 1.4
+ },
+ "AREA_MAX": {
+  "at": "autoload/game_data.gd:1229",
+  "value": 2.5
+ },
+ "AREA_OVERFLOW_DMG": {
+  "at": "autoload/game_data.gd:3731",
+  "value": 0.5
+ },
+ "ARENA_CLEAR_FRONT": {
+  "at": "autoload/game_data.gd:8016",
+  "value": 12.0
+ },
+ "ARENA_CLEAR_MARGIN": {
+  "at": "autoload/game_data.gd:8015",
+  "value": 3.0
+ },
+ "ARENA_FLAT_BLEND": {
+  "at": "autoload/game_data.gd:8014",
+  "value": 3.0
+ },
+ "ARENA_FLAT_MARGIN": {
+  "at": "autoload/game_data.gd:8013",
+  "value": 1.0
+ },
+ "ARENA_KEEP_PROPS": {
+  "at": "autoload/game_data.gd:8012",
+  "value": []
+ },
+ "ASPD_CEIL": {
+  "anchor": true,
+  "at": "core/player.gd:1729",
+  "value": 200.0
+ },
+ "ASPD_DELAY_K": {
+  "anchor": true,
+  "at": "core/player.gd:1735",
+  "value": 0.02
+ },
+ "ASP_BOUNCE_DELAY": {
+  "at": "autoload/game_data.gd:3677",
+  "value": 0.09
+ },
+ "ASP_BOUNCE_DMG": {
+  "at": "autoload/game_data.gd:3676",
+  "value": 0.7
+ },
+ "ASP_BOUNCE_RADIUS": {
+  "at": "autoload/game_data.gd:3675",
+  "value": 1.4
+ },
+ "ASP_BOUNCE_RANGE": {
+  "at": "autoload/game_data.gd:3674",
+  "value": 7.0
+ },
+ "ASP_PER_S": {
+  "at": "autoload/game_data.gd:3678",
+  "value": 6.0
+ },
+ "ASP_RADIUS": {
+  "at": "autoload/game_data.gd:3673",
+  "value": 2.4
+ },
+ "ASP_TOKENS_MAX": {
+  "at": "autoload/game_data.gd:3679",
+  "value": 10.0
+ },
+ "ASURA_BASE": {
+  "at": "autoload/game_data.gd:6065",
+  "value": 0.25
+ },
+ "ASURA_ECHO_DELAY": {
+  "at": "autoload/game_data.gd:6069",
+  "value": 3.0
+ },
+ "ASURA_LG_MIN_CD": {
+  "at": "autoload/game_data.gd:6070",
+  "value": 1.0
+ },
+ "ASURA_PER_SPHERE": {
+  "at": "autoload/game_data.gd:6066",
+  "value": 0.15
+ },
+ "ASURA_X_HP_K": {
+  "at": "autoload/game_data.gd:6067",
+  "value": 0.023
+ },
+ "ASURA_X_HP_POW": {
+  "at": "autoload/game_data.gd:6068",
+  "value": 0.6
+ },
+ "AT_HEAT_AREA": {
+  "at": "autoload/game_data.gd:1425",
+  "value": 0.4
+ },
+ "AT_HEAT_HITS": {
+  "at": "autoload/game_data.gd:1427",
+  "value": 2
+ },
+ "AT_HEAT_PACE": {
+  "at": "autoload/game_data.gd:1426",
+  "value": 1.0
+ },
+ "AUTOCAST_INT_TAGS": {
+  "at": "autoload/game_data.gd:3835",
+  "value": [
+   "hindsight",
+   "u_bone",
+   "u_maya"
+  ]
+ },
+ "AUTOCAST_MAGIC_TAGS": {
+  "at": "autoload/game_data.gd:3705",
+  "value": [
+   "u_queen",
+   "u_kraken",
+   "u_moon"
+  ]
+ },
+ "AUTOCAST_TAGS": {
+  "at": "autoload/game_data.gd:3834",
+  "value": [
+   "hindsight",
+   "u_owl",
+   "u_kraken",
+   "u_moon",
+   "u_scythe",
+   "u_quake",
+   "u_tiger",
+   "u_bone",
+   "u_ankh",
+   "u_maya",
+   "u_flies",
+   "u_queen"
+  ]
+ },
+ "AUTO_BLITZ_LUK": {
+  "at": "autoload/game_data.gd:1370",
+  "value": 0.005
+ },
+ "AV_SONGS": {
+  "at": "autoload/game_data.gd:3708",
+  "value": [
+   "poem_of_bragi",
+   "assassin_cross_sunset",
+   "service_for_you",
+   "scream"
+  ]
+ },
+ "AV_SONG_DMG": {
+  "at": "autoload/game_data.gd:3709",
+  "value": 0.4
+ },
+ "BACKSTAB_X_CRIT": {
+  "at": "autoload/game_data.gd:1337",
+  "value": 0.1
+ },
+ "BACKSTAB_X_CRIT_DMG": {
+  "at": "autoload/game_data.gd:1338",
+  "value": 1.12
+ },
+ "BACKSTAB_X_GROWTH": {
+  "at": "autoload/game_data.gd:1336",
+  "value": 1.3
+ },
+ "BACKSTAB_X_GROWTH_CAP": {
+  "at": "autoload/game_data.gd:5859",
+  "value": 7
+ },
+ "BANK_POWER": {
+  "at": "autoload/game_data.gd:6083",
+  "value": 0.5
+ },
+ "BANK_POWER_MAX": {
+  "at": "autoload/game_data.gd:6084",
+  "value": 2.0
+ },
+ "BARRIER_NUMBER_GAP": {
+  "at": "autoload/game_data.gd:6911",
+  "value": 1.0
+ },
+ "BASE_CARD_SLOTS": {
+  "at": "autoload/game_data.gd:6958",
+  "value": 1
+ },
+ "BASIC_EXTRA_DMG": {
+  "at": "autoload/game_data.gd:3820",
+  "value": 0.5
+ },
+ "BASIC_STR_ATK": {
+  "at": "autoload/game_data.gd:3627",
+  "value": 0.72
+ },
+ "BEAT_TIME": {
+  "at": "autoload/game_data.gd:1469",
+  "value": 0.5
+ },
+ "BIS_EVERY": {
+  "at": "autoload/game_data.gd:1470",
+  "value": 4
+ },
+ "BIS_MULT": {
+  "at": "autoload/game_data.gd:1472",
+  "value": 2.0
+ },
+ "BIS_TIME": {
+  "at": "autoload/game_data.gd:1471",
+  "value": 0.5
+ },
+ "BLEED_BURST_AT": {
+  "at": "autoload/game_data.gd:1314",
+  "value": 5
+ },
+ "BLEED_BURST_MULT": {
+  "at": "autoload/game_data.gd:1315",
+  "value": 2.0
+ },
+ "BLEED_CHAIN_SHARE": {
+  "at": "autoload/game_data.gd:1320",
+  "value": 0.25
+ },
+ "BLEED_SPLASH": {
+  "at": "autoload/game_data.gd:1317",
+  "value": 0.5
+ },
+ "BLEED_SPLASH_RANGE": {
+  "at": "autoload/game_data.gd:1318",
+  "value": 2.4
+ },
+ "BLEED_STORE": {
+  "at": "autoload/game_data.gd:1313",
+  "value": 0.45
+ },
+ "BLEED_TIME": {
+  "at": "autoload/game_data.gd:1316",
+  "value": 4.0
+ },
+ "BLIND_MISS": {
+  "at": "autoload/game_data.gd:842",
+  "value": 0.5
+ },
+ "BLIND_MISS_BOSS": {
+  "at": "autoload/game_data.gd:843",
+  "value": 0.3
+ },
+ "BLINK_GAP": {
+  "at": "autoload/game_data.gd:1335",
+  "value": 0.11
+ },
+ "BLITZ_GAP": {
+  "at": "autoload/game_data.gd:1372",
+  "value": 0.35
+ },
+ "BLITZ_SAVED_MAX": {
+  "at": "autoload/game_data.gd:1373",
+  "value": 16
+ },
+ "BLOCK_MAX": {
+  "at": "autoload/game_data.gd:4740",
+  "value": 0.6
+ },
+ "BLOCK_PER_REFINE": {
+  "at": "autoload/game_data.gd:4739",
+  "value": 0.015
+ },
+ "BLOODY_BOSSES": {
+  "at": "autoload/game_data.gd:1244",
+  "value": [
+   "angeling",
+   "vagabond_wolf",
+   "bloody_knight"
+  ]
+ },
+ "BLOODY_BRANCH_CHANCE": {
+  "at": "autoload/game_data.gd:1241",
+  "value": 0.0003
+ },
+ "BOLTS_MAX": {
+  "at": "autoload/game_data.gd:5784",
+  "value": 20
+ },
+ "BOSS_CARD_CHANCE": {
+  "at": "autoload/game_data.gd:6960",
+  "value": 0.1425
+ },
+ "BOSS_CARD_PITY": {
+  "at": "autoload/game_data.gd:6961",
+  "value": 5
+ },
+ "BOSS_ENRICHED_CHANCE": {
+  "at": "autoload/game_data.gd:4482",
+  "value": 0.15
+ },
+ "BOSS_FLEE_IGNORE": {
+  "at": "autoload/game_data.gd:3775",
+  "value": 0.5
+ },
+ "BOUNCE_DMG": {
+  "at": "autoload/game_data.gd:3763",
+  "value": 0.85
+ },
+ "BOUNCE_MARK": {
+  "at": "autoload/game_data.gd:3764",
+  "value": 3
+ },
+ "BOUNCE_RANGE": {
+  "at": "autoload/game_data.gd:3760",
+  "value": 25.0
+ },
+ "BOWL_CHAIN_LEN": {
+  "at": "autoload/game_data.gd:6073",
+  "value": 3.0
+ },
+ "BOWL_CHAIN_MAX": {
+  "at": "autoload/game_data.gd:6075",
+  "value": 30
+ },
+ "BOWL_CHAIN_SHARE": {
+  "at": "autoload/game_data.gd:6072",
+  "value": 0.4
+ },
+ "BOWL_CHAIN_SOURCES": {
+  "at": "autoload/game_data.gd:6074",
+  "value": 12
+ },
+ "BOWL_CLUMP_GAP": {
+  "at": "autoload/game_data.gd:6076",
+  "value": 0.5
+ },
+ "BRANCH_BOSS_FAR": {
+  "at": "autoload/game_data.gd:3494",
+  "value": 11.0
+ },
+ "BRANCH_BOSS_NEAR": {
+  "at": "autoload/game_data.gd:3493",
+  "value": 9.0
+ },
+ "BRANCH_BOSS_WARN": {
+  "at": "autoload/game_data.gd:3495",
+  "value": 1.2
+ },
+ "BRANCH_XP_EVERY": {
+  "at": "autoload/game_data.gd:3492",
+  "value": 120.0
+ },
+ "BS_EXTRA_STABS": {
+  "at": "autoload/game_data.gd:5860",
+  "value": 4
+ },
+ "BS_LUK_FADE": {
+  "at": "autoload/game_data.gd:5856",
+  "value": 0.75
+ },
+ "BS_LUK_K": {
+  "at": "autoload/game_data.gd:5855",
+  "value": 100.0
+ },
+ "BS_REPEAT": {
+  "at": "autoload/game_data.gd:5858",
+  "value": 0.6
+ },
+ "BUFF_DEX_DMG_SHARE": {
+  "at": "autoload/game_data.gd:3717",
+  "value": 0.5
+ },
+ "BUFF_POWER_DMG_KEYS": {
+  "at": "autoload/game_data.gd:3715",
+  "value": [
+   "dmg",
+   "aspd",
+   "aura_stats",
+   "poison_hit",
+   "skill_dmg",
+   "summon_dmg",
+   "melt",
+   "basic_dmg",
+   "crit",
+   "crit_dmg",
+   "frail"
+  ]
+ },
+ "BUFF_POWER_DMG_SHARE": {
+  "at": "autoload/game_data.gd:3716",
+  "value": 0.25
+ },
+ "BURN_BLAST": {
+  "at": "autoload/game_data.gd:1309",
+  "value": 3.0
+ },
+ "BURN_BLAST_RANGE": {
+  "at": "autoload/game_data.gd:1310",
+  "value": 2.5
+ },
+ "BURN_CROWD": {
+  "at": "autoload/game_data.gd:1304",
+  "value": 0.04
+ },
+ "BURN_CROWD_MAX": {
+  "at": "autoload/game_data.gd:1305",
+  "value": 2.0
+ },
+ "BURN_EMBER": {
+  "at": "autoload/game_data.gd:1312",
+  "value": 0.22
+ },
+ "BURN_HEAT": {
+  "at": "autoload/game_data.gd:1294",
+  "value": 0.03
+ },
+ "BURN_HEAT_EVERY": {
+  "at": "autoload/game_data.gd:1295",
+  "value": 0.1
+ },
+ "BURN_HEAT_EVERY_PER": {
+  "at": "autoload/game_data.gd:1296",
+  "value": 0.01
+ },
+ "BURN_HEAT_HASTE": {
+  "at": "autoload/game_data.gd:1298",
+  "value": 3.0
+ },
+ "BURN_HEAT_PUSH": {
+  "at": "autoload/game_data.gd:1297",
+  "value": 0.25
+ },
+ "BURN_IGNITE": {
+  "at": "autoload/game_data.gd:1291",
+  "value": 1.0
+ },
+ "BURN_JUMPS": {
+  "at": "autoload/game_data.gd:1302",
+  "value": 4
+ },
+ "BURN_JUMP_RANGE": {
+  "at": "autoload/game_data.gd:1303",
+  "value": 4.5
+ },
+ "BURN_MAGIC": {
+  "at": "autoload/game_data.gd:1293",
+  "value": 0.6
+ },
+ "BURN_ONCE": {
+  "at": "autoload/game_data.gd:1292",
+  "value": 2.4
+ },
+ "BURN_PASS": {
+  "at": "autoload/game_data.gd:1300",
+  "value": 0.5
+ },
+ "BURN_SPREAD_EVERY": {
+  "at": "autoload/game_data.gd:1306",
+  "value": 0.25
+ },
+ "BURN_SPREAD_N": {
+  "at": "autoload/game_data.gd:1307",
+  "value": 6
+ },
+ "BURN_SPREAD_RANGE": {
+  "at": "autoload/game_data.gd:1308",
+  "value": 2.5
+ },
+ "BURN_TIME": {
+  "at": "autoload/game_data.gd:1301",
+  "value": 4.0
+ },
+ "CARDS": {
+  "at": "autoload/game_data.gd:3870",
+  "value": {
+   "area": 0.08,
+   "armor": 3.0,
+   "aspd": 0.05,
+   "basic_dmg": 0.1,
+   "bleed_power": 0.15,
+   "crit": 0.06,
+   "crit_dmg": 0.2,
+   "dmg": 0.06,
+   "dodge": 0.05,
+   "double_cast": 0.04,
+   "duration": 0.1,
+   "haste": 0.06,
+   "heal_power": 0.1,
+   "max_hp_pct": 0.22,
+   "move": 0.06,
+   "poison_hit": 0.1,
+   "proc_dmg": 0.1,
+   "skill_dmg": 0.08,
+   "wing_fill": 0.5,
+   "xp": 0.1
+  }
+ },
+ "CARD_DROP_CHANCE": {
+  "at": "autoload/game_data.gd:6959",
+  "value": 0.00038
+ },
+ "CARD_LUK_BONUS": {
+  "at": "autoload/game_data.gd:6965",
+  "value": 0.02
+ },
+ "CARD_SELL_ZENY": {
+  "at": "autoload/game_data.gd:4603",
+  "value": 120
+ },
+ "CART_ZENY_MAX": {
+  "at": "autoload/game_data.gd:6078",
+  "value": 2.0
+ },
+ "CART_ZENY_STEP": {
+  "at": "autoload/game_data.gd:6077",
+  "value": 4000.0
+ },
+ "CC_DR_RESET": {
+  "at": "autoload/game_data.gd:3498",
+  "value": 18.0
+ },
+ "CC_DR_RESET_SNARE": {
+  "at": "autoload/game_data.gd:3499",
+  "value": 8.0
+ },
+ "CHAIN_CUT_MAX": {
+  "at": "autoload/game_data.gd:1289",
+  "value": 0.35
+ },
+ "CHARM_DMG": {
+  "at": "autoload/game_data.gd:1404",
+  "value": 0.1
+ },
+ "CHARM_MAX": {
+  "at": "autoload/game_data.gd:1403",
+  "value": 3
+ },
+ "CHARM_TRIPLE": {
+  "at": "autoload/game_data.gd:1405",
+  "value": 1.6
+ },
+ "CHEF_MAX_LEVEL": {
+  "at": "autoload/game_data.gd:6656",
+  "value": 3
+ },
+ "CHEST_ARROW_CHANCE": {
+  "at": "autoload/game_data.gd:1276",
+  "value": 0.45
+ },
+ "CHEST_MIN_SLOTS": {
+  "at": "autoload/game_data.gd:6957",
+  "value": 3
+ },
+ "CHEST_PULL": {
+  "at": "autoload/game_data.gd:7109",
+  "value": 3.0
+ },
+ "CHEST_REACH": {
+  "at": "autoload/game_data.gd:7117",
+  "value": 1.1
+ },
+ "CHEST_ROLLS": {
+  "at": "autoload/game_data.gd:6956",
+  "value": {
+   "boss": 3,
+   "elite": 1,
+   "golden_poring": 5
+  }
+ },
+ "CHEST_SPRITES": {
+  "at": "autoload/game_data.gd:6776",
+  "value": [
+   "chest_small",
+   "chest",
+   "chest_gold",
+   "chest_golden_poring",
+   "chest_golden_poring"
+  ]
+ },
+ "CHOICE_LUK_SHIFT": {
+  "at": "autoload/game_data.gd:6757",
+  "value": 1.2
+ },
+ "CHORUS_DMG": {
+  "at": "autoload/game_data.gd:1473",
+  "value": 0.3
+ },
+ "CLASSES": {
+  "at": "autoload/game_data.gd:356",
+  "value": {
+   "agi": 1,
+   "armor": 2.0,
+   "aspd": 150.0,
+   "atk": 14.0,
+   "attack": 10,
+   "cast": 12,
+   "dex": 1,
+   "dmg_bonus": 0.27,
+   "dmg_more": 1.4,
+   "dodge": 0.18,
+   "extra_passives": 1,
+   "hp": 150.0,
+   "hp_bonus": 0.4,
+   "int": 2,
+   "max_passives": 6,
+   "max_skills": 6,
+   "range": 2.1,
+   "regen": 0.9,
+   "speed": 4.6,
+   "str": 1,
+   "unlock_cost": 25000,
+   "vit": 1
+  }
+ },
+ "CLASS_LEVELS_PER_POINT": {
+  "at": "autoload/game_data.gd:741",
+  "value": 2
+ },
+ "CLASS_MAX_LEVEL": {
+  "at": "autoload/game_data.gd:740",
+  "value": 30
+ },
+ "CLASS_XP_MULT": {
+  "at": "autoload/game_data.gd:744",
+  "value": 3.0
+ },
+ "CLASS_XP_MULT_RLV": {
+  "at": "autoload/game_data.gd:745",
+  "value": 1.8
+ },
+ "CLOTH_DYES": {
+  "at": "autoload/game_data.gd:780",
+  "value": 32
+ },
+ "COIN_CRIT": {
+  "at": "autoload/game_data.gd:1536",
+  "value": 0.01
+ },
+ "COIN_DMG": {
+  "at": "autoload/game_data.gd:1371",
+  "value": 0.02
+ },
+ "COMBO_AREA": {
+  "at": "autoload/game_data.gd:1390",
+  "value": 2.4
+ },
+ "COMBO_ASPD_START": {
+  "at": "autoload/game_data.gd:1366",
+  "value": 0.5
+ },
+ "COMBO_CAP": {
+  "at": "autoload/game_data.gd:1394",
+  "value": 10
+ },
+ "COMBO_CHAIN": {
+  "at": "autoload/game_data.gd:1392",
+  "value": 4
+ },
+ "COMBO_CHAIN_RANGE": {
+  "at": "autoload/game_data.gd:1393",
+  "value": 4.5
+ },
+ "COMBO_CHARGE_DMG": {
+  "at": "autoload/game_data.gd:1359",
+  "value": 0.04
+ },
+ "COMBO_CHARGE_KEEP": {
+  "at": "autoload/game_data.gd:1358",
+  "value": 2.5
+ },
+ "COMBO_CHARGE_MAX": {
+  "at": "autoload/game_data.gd:1357",
+  "value": 30
+ },
+ "COMBO_CRUSH_AREA": {
+  "at": "autoload/game_data.gd:1362",
+  "value": 0.015
+ },
+ "COMBO_CRUSH_AT": {
+  "at": "autoload/game_data.gd:1360",
+  "value": 12
+ },
+ "COMBO_CRUSH_PER": {
+  "at": "autoload/game_data.gd:1361",
+  "value": 0.08
+ },
+ "COMBO_ELEMENTS": {
+  "at": "autoload/game_data.gd:1383",
+  "value": [
+   "fire",
+   "water",
+   "wind",
+   "earth"
+  ]
+ },
+ "COMBO_GAP": {
+  "at": "autoload/game_data.gd:1331",
+  "value": 0.25
+ },
+ "COMBO_JOBS": {
+  "at": "autoload/game_data.gd:1382",
+  "value": [
+   "wizard",
+   "high_wizard"
+  ]
+ },
+ "COMBO_LAVA": {
+  "at": "autoload/game_data.gd:1384",
+  "value": 1.1
+ },
+ "COMBO_MARK_TIME": {
+  "at": "autoload/game_data.gd:1388",
+  "value": 4.0
+ },
+ "COMBO_MUD_SLOW": {
+  "at": "autoload/game_data.gd:1386",
+  "value": 2.5
+ },
+ "COMBO_MULT": {
+  "at": "autoload/game_data.gd:1389",
+  "value": 1.2
+ },
+ "COMBO_REACH": {
+  "at": "autoload/game_data.gd:1356",
+  "value": 4.0
+ },
+ "COMBO_SAND_BLIND": {
+  "at": "autoload/game_data.gd:1387",
+  "value": 3.0
+ },
+ "COMBO_SIDE": {
+  "at": "autoload/game_data.gd:1385",
+  "value": 0.8
+ },
+ "COMBO_SPREAD": {
+  "at": "autoload/game_data.gd:1391",
+  "value": 2.6
+ },
+ "COMBO_SWING_POW": {
+  "at": "autoload/game_data.gd:1367",
+  "value": 0.7
+ },
+ "COOP_HP": {
+  "at": "autoload/game_data.gd:7038",
+  "value": {
+   "crowd": 0.3,
+   "mvp": 1.1,
+   "tough": 0.6
+  }
+ },
+ "COOP_REVIVE_HEALER": {
+  "at": "autoload/game_data.gd:1514",
+  "value": 3.0
+ },
+ "COOP_REVIVE_HEALER_HP": {
+  "at": "autoload/game_data.gd:1515",
+  "value": 0.5
+ },
+ "COOP_REVIVE_HP": {
+  "at": "autoload/game_data.gd:7036",
+  "value": 0.3
+ },
+ "COOP_REVIVE_INVULN": {
+  "at": "autoload/game_data.gd:7037",
+  "value": 2.0
+ },
+ "COOP_REVIVE_RANGE": {
+  "at": "autoload/game_data.gd:7034",
+  "value": 1.6
+ },
+ "COOP_REVIVE_TIME": {
+  "at": "autoload/game_data.gd:7035",
+  "value": 3.0
+ },
+ "COOP_SPAWN": {
+  "at": "autoload/game_data.gd:7039",
+  "value": 0.6
+ },
+ "COOP_XP_CUT": {
+  "at": "autoload/game_data.gd:7045",
+  "value": 0.15
+ },
+ "COOP_XP_MULT": {
+  "at": "autoload/game_data.gd:7046",
+  "value": 0.5
+ },
+ "COPY_JOBS": {
+  "at": "autoload/game_data.gd:1455",
+  "value": [
+   "rogue",
+   "stalker",
+   "assassin",
+   "assassin_cross"
+  ]
+ },
+ "CORRUPT_CHEST_BONUS": {
+  "at": "autoload/game_data.gd:6813",
+  "value": 2
+ },
+ "CORRUPT_CHEST_HP": {
+  "at": "autoload/game_data.gd:6806",
+  "value": 0.25
+ },
+ "CORRUPT_CHEST_ROLLS": {
+  "at": "autoload/game_data.gd:6812",
+  "value": 4
+ },
+ "COSMETIC_SLOTS": {
+  "at": "autoload/game_data.gd:1010",
+  "value": [
+   "top",
+   "mid",
+   "low",
+   "back"
+  ]
+ },
+ "COUNTER_DMG": {
+  "at": "autoload/game_data.gd:1321",
+  "value": 2.0
+ },
+ "CRIT_BASE": {
+  "anchor": true,
+  "at": "core/player.gd:1133",
+  "value": 0.03
+ },
+ "CRIT_DMG_BASE": {
+  "anchor": true,
+  "at": "core/player.gd:1134",
+  "value": 1.5
+ },
+ "CRIT_OVERFLOW_DMG": {
+  "at": "autoload/game_data.gd:3730",
+  "value": 1.0
+ },
+ "CROWD_CAP_TOWER": {
+  "at": "autoload/game_data.gd:7143",
+  "value": 120
+ },
+ "CROWD_CAP_TOWER_COOP": {
+  "at": "autoload/game_data.gd:7144",
+  "value": 160
+ },
+ "CROWD_FUSE": {
+  "at": "autoload/game_data.gd:7146",
+  "value": 4
+ },
+ "CROWD_FUSE_AT": {
+  "at": "autoload/game_data.gd:7142",
+  "value": 0.25
+ },
+ "CROWD_FUSE_DMG": {
+  "at": "autoload/game_data.gd:7148",
+  "value": 0.3
+ },
+ "CROWD_FUSE_LOOT": {
+  "at": "autoload/game_data.gd:7149",
+  "value": 0.05
+ },
+ "CROWD_FUSE_MAX": {
+  "at": "autoload/game_data.gd:7145",
+  "value": 30
+ },
+ "CROWD_FUSE_STEP": {
+  "at": "autoload/game_data.gd:7147",
+  "value": 3
+ },
+ "CROWD_NAMES_A": {
+  "at": "autoload/game_data.gd:6288",
+  "value": [
+   "Dark",
+   "Shadow",
+   "Lady",
+   "Kiri",
+   "Sakura",
+   "Neko",
+   "Pr0",
+   "Lord",
+   "Holy",
+   "Mini",
+   "Sweet",
+   "Killer",
+   "Angel",
+   "Ice",
+   "Fire",
+   "Luna",
+   "Zero",
+   "Kawaii",
+   "Super",
+   "Mr",
+   "Sir",
+   "Black"
+  ]
+ },
+ "CROWD_NAMES_B": {
+  "at": "autoload/game_data.gd:6290",
+  "value": [
+   "Knight",
+   "Sin",
+   "Priest",
+   "Wiz",
+   "Hunter",
+   "Blade",
+   "Poring",
+   "Rose",
+   "Star",
+   "Dragon",
+   "Soul",
+   "Fox",
+   "Wolf",
+   "Moon",
+   "Storm",
+   "Smith",
+   "Bard",
+   "Monk",
+   "Rogue",
+   "Sage",
+   "Chan",
+   "Kun"
+  ]
+ },
+ "CROWD_ROOMS": {
+  "at": "autoload/game_data.gd:6284",
+  "value": [
+   "PT GH lvl 60+",
+   "Buffs gratis:)",
+   "Busco guild activa",
+   "WoE guild recluta",
+   "Pt Orc Dungeon",
+   "Chat de amigos uwu",
+   "Pt Payon Cave",
+   "Byalan lvl 50+",
+   "Pyramid, falta tank",
+   "Clock Tower 70+",
+   "Juperos pt",
+   "Caza MVP Baphomet",
+   "MVP Osiris, faltan 2",
+   "Lf healer!!",
+   "Lf tank para Niflheim",
+   "Ant Hell farm",
+   "Abbey, solo pros",
+   "Novatos bienvenidos",
+   "Pt Turtle Island",
+   "Mjolnir pt exp"
+  ]
+ },
+ "CROWD_SHOPS": {
+  "at": "autoload/game_data.gd:6282",
+  "value": [
+   "Elus y Oris baratos",
+   "Cartas raras \u2605",
+   "Potas y alas",
+   "Todo a 1z!!(mentira)",
+   "Equipo +7:D",
+   "Gemas azules",
+   "Yggs 3k",
+   "Flechas de fuego",
+   "Compro cartas",
+   "Ofertas de la fuente",
+   "Sombreros \u00fanicos"
+  ]
+ },
+ "CROWD_ZENY_FREE": {
+  "at": "autoload/game_data.gd:7944",
+  "value": 20000
+ },
+ "CROWD_ZENY_K": {
+  "at": "autoload/game_data.gd:7945",
+  "value": 73000.0
+ },
+ "CROWD_ZENY_MIN": {
+  "at": "autoload/game_data.gd:7946",
+  "value": 0.45
+ },
+ "CURSE_XP": {
+  "at": "autoload/game_data.gd:7829",
+  "value": 0.7
+ },
+ "CURSE_ZENY": {
+  "at": "autoload/game_data.gd:7830",
+  "value": 2.0
+ },
+ "DAILY_FIRST_BONUS": {
+  "at": "autoload/game_data.gd:6377",
+  "value": 0.5
+ },
+ "DANGER_BOSS_SPEED_STEP": {
+  "at": "autoload/game_data.gd:7641",
+  "value": 0.015
+ },
+ "DANGER_DMG_CROWD": {
+  "at": "autoload/game_data.gd:7643",
+  "value": 1.13
+ },
+ "DANGER_DMG_CROWD_LATE": {
+  "at": "autoload/game_data.gd:7646",
+  "value": 1.17
+ },
+ "DANGER_FREE_STEPS": {
+  "at": "autoload/game_data.gd:7900",
+  "value": 4
+ },
+ "DANGER_HARD": {
+  "at": "autoload/game_data.gd:7827",
+  "value": 8
+ },
+ "DANGER_HELL10": {
+  "at": "autoload/game_data.gd:7638",
+  "value": 25
+ },
+ "DANGER_HELL_FROM": {
+  "at": "autoload/game_data.gd:7649",
+  "value": 16
+ },
+ "DANGER_HP_CROWD": {
+  "at": "autoload/game_data.gd:7642",
+  "value": 1.24
+ },
+ "DANGER_HP_CROWD_LATE": {
+  "at": "autoload/game_data.gd:7645",
+  "value": 1.34
+ },
+ "DANGER_MAX": {
+  "at": "autoload/game_data.gd:7637",
+  "value": 30
+ },
+ "DANGER_RATE_STEP": {
+  "at": "autoload/game_data.gd:7639",
+  "value": 0.15
+ },
+ "DANGER_SPEED_STEP": {
+  "at": "autoload/game_data.gd:7640",
+  "value": 0.06
+ },
+ "DANGER_STEEP_FROM": {
+  "at": "autoload/game_data.gd:7644",
+  "value": 4
+ },
+ "DANGER_TOUGH_DMG": {
+  "at": "autoload/game_data.gd:7648",
+  "value": 1.06
+ },
+ "DANGER_TOUGH_HP": {
+  "at": "autoload/game_data.gd:7647",
+  "value": 1.1
+ },
+ "DEAD_BRANCH_CHANCE": {
+  "at": "autoload/game_data.gd:1240",
+  "value": 0.0025
+ },
+ "DEAD_BRANCH_COUNT": {
+  "at": "autoload/game_data.gd:1243",
+  "value": 12
+ },
+ "DEATH_CAUSES": {
+  "at": "autoload/game_data.gd:6923",
+  "value": [
+   "Golpe cuerpo a cuerpo",
+   "Disparo",
+   "Fire Bolt",
+   "Tormenta",
+   "Lluvia infernal",
+   "Venganza de los ca\u00eddos",
+   "Heraldos de Surtr",
+   "Meteoros errantes",
+   "Estallido corrupto",
+   "Golpe aplastante",
+   "Embestida",
+   "Maldici\u00f3n",
+   "Explosi\u00f3n"
+  ]
+ },
+ "DEFAULT_LOOK": {
+  "at": "autoload/game_data.gd:782",
+  "value": {
+   "cloth": 0,
+   "hair": 2,
+   "hair_color": 0
+  }
+ },
+ "DEF_K": {
+  "at": "autoload/game_data.gd:3759",
+  "value": 30.0
+ },
+ "DESTROYER_FUSE": {
+  "at": "autoload/game_data.gd:5845",
+  "value": 0.5
+ },
+ "DESTROYER_GRENADES": {
+  "at": "autoload/game_data.gd:5844",
+  "value": 3
+ },
+ "DESTROYER_GRENADE_DMG": {
+  "at": "autoload/game_data.gd:5847",
+  "value": 1.2
+ },
+ "DESTROYER_GRENADE_RADIUS": {
+  "at": "autoload/game_data.gd:5846",
+  "value": 2.2
+ },
+ "DEX_DURATION": {
+  "at": "autoload/game_data.gd:3718",
+  "value": 0.04
+ },
+ "DEX_HASTE": {
+  "at": "autoload/game_data.gd:3666",
+  "value": 0.035
+ },
+ "DEX_SUPPORT": {
+  "at": "autoload/game_data.gd:3713",
+  "value": 0.05
+ },
+ "DOOM_BOSS_DMG": {
+  "at": "autoload/game_data.gd:4306",
+  "value": 0.3
+ },
+ "DOOM_EGG": {
+  "at": "autoload/game_data.gd:4307",
+  "value": 3.0
+ },
+ "DOOM_TOWER_FLOOR": {
+  "at": "autoload/game_data.gd:4308",
+  "value": 100
+ },
+ "DORAM_BODIES": {
+  "at": "autoload/game_data.gd:776",
+  "value": [
+   "summoner",
+   "spirit_handler"
+  ]
+ },
+ "DORAM_HAIR_STYLES": {
+  "at": "autoload/game_data.gd:775",
+  "value": 10
+ },
+ "DROP_BEAMS_MAX": {
+  "at": "autoload/game_data.gd:3490",
+  "value": 8
+ },
+ "DROP_SOUNDS": {
+  "at": "autoload/game_data.gd:6857",
+  "value": [
+   "drop_blue",
+   "drop_green",
+   "drop_blue",
+   "drop_purple"
+  ]
+ },
+ "DUAL_JOBS": {
+  "at": "autoload/game_data.gd:4609",
+  "value": [
+   "assassin",
+   "assassin_cross",
+   "kagerou"
+  ]
+ },
+ "DURATION_MAX": {
+  "at": "autoload/game_data.gd:1230",
+  "value": 1.5
+ },
+ "EARLY_PASSIVE_LEVEL": {
+  "at": "autoload/game_data.gd:3633",
+  "value": 6
+ },
+ "ELEMENT_ORDER": {
+  "at": "autoload/game_data.gd:783",
+  "value": [
+   "neutral",
+   "water",
+   "earth",
+   "fire",
+   "wind",
+   "poison",
+   "holy",
+   "shadow",
+   "ghost",
+   "undead"
+  ]
+ },
+ "ELEMENT_WORD_EVERY": {
+  "at": "autoload/game_data.gd:787",
+  "value": 1.5
+ },
+ "ELITE_BLOODY_CHANCE": {
+  "at": "autoload/game_data.gd:1242",
+  "value": 0.12
+ },
+ "ELITE_CARD_CHANCE": {
+  "at": "autoload/game_data.gd:6966",
+  "value": 0.076
+ },
+ "ELITE_LEGENDARY_CHANCE": {
+  "at": "autoload/game_data.gd:5841",
+  "value": 0.0008
+ },
+ "EMOTES": {
+  "at": "autoload/game_data.gd:845",
+  "value": {
+   "cry": 28,
+   "go": 27,
+   "grats": 43,
+   "heh": 18,
+   "help": 26,
+   "hmm": 20,
+   "idea": 6,
+   "love": 3,
+   "love2": 4,
+   "money": 9,
+   "music": 2,
+   "no1": 21,
+   "ok": 33,
+   "omg": 23,
+   "quest": 80,
+   "question": 1,
+   "sorry": 17,
+   "surprise": 0,
+   "sweat": 5,
+   "wah": 16
+  }
+ },
+ "EMPERIUM_GUARDS": {
+  "at": "autoload/game_data.gd:6334",
+  "value": 5
+ },
+ "ENCYCLO_ECHO": {
+  "at": "autoload/game_data.gd:5848",
+  "value": 0.6
+ },
+ "ENCYCLO_ECHO_DELAY": {
+  "at": "autoload/game_data.gd:5849",
+  "value": 0.5
+ },
+ "ENDLESS_DMG_GROWTH": {
+  "at": "autoload/game_data.gd:1214",
+  "value": 1.14
+ },
+ "ENDLESS_EVERY": {
+  "at": "autoload/game_data.gd:1210",
+  "value": 40.0
+ },
+ "ENDLESS_FEROZ_MAX": {
+  "at": "autoload/game_data.gd:6781",
+  "value": 6
+ },
+ "ENDLESS_HP_GROWTH": {
+  "at": "autoload/game_data.gd:1213",
+  "value": 1.24
+ },
+ "ENDLESS_MIX_EVERY": {
+  "at": "autoload/game_data.gd:1238",
+  "value": 1.1
+ },
+ "ENDLESS_MOB_DMG_GROWTH": {
+  "at": "autoload/game_data.gd:1217",
+  "value": 1.22
+ },
+ "ENDLESS_MOB_HP_GROWTH": {
+  "at": "autoload/game_data.gd:1216",
+  "value": 1.36
+ },
+ "ENDLESS_MOB_SPEED_STEP": {
+  "at": "autoload/game_data.gd:1215",
+  "value": 0.09
+ },
+ "ENDLESS_MVP_EVERY": {
+  "at": "autoload/game_data.gd:1211",
+  "value": 4
+ },
+ "ENDLESS_MVP_GROWTH": {
+  "at": "autoload/game_data.gd:1219",
+  "value": 1.3
+ },
+ "ENDLESS_MVP_LATER_HP": {
+  "at": "autoload/game_data.gd:1220",
+  "value": 0.5
+ },
+ "ENDLESS_RATE_STEP": {
+  "at": "autoload/game_data.gd:1218",
+  "value": 0.1
+ },
+ "ENDLESS_SPEED_STEP": {
+  "at": "autoload/game_data.gd:1212",
+  "value": 0.05
+ },
+ "ENDOW_ELEMENTS": {
+  "at": "autoload/game_data.gd:5567",
+  "value": [
+   "fire",
+   "water",
+   "wind",
+   "earth",
+   "poison",
+   "holy",
+   "shadow",
+   "ghost"
+  ]
+ },
+ "ENDOW_MATCH": {
+  "at": "autoload/game_data.gd:5566",
+  "value": 0.25
+ },
+ "ENDOW_PRICE": {
+  "at": "autoload/game_data.gd:5565",
+  "value": 1000000
+ },
+ "ENRICHED_BONUS": {
+  "at": "autoload/game_data.gd:4476",
+  "value": 0.3
+ },
+ "ENS_CHAOS_DMG": {
+  "at": "autoload/game_data.gd:1497",
+  "value": 0.4
+ },
+ "ENS_CHAOS_FILL": {
+  "at": "autoload/game_data.gd:1498",
+  "value": 2.0
+ },
+ "ENS_DRUM_KILL": {
+  "at": "autoload/game_data.gd:1500",
+  "value": 0.4
+ },
+ "ENS_DRUM_MAX": {
+  "at": "autoload/game_data.gd:1501",
+  "value": 8.0
+ },
+ "ENS_GAP": {
+  "at": "autoload/game_data.gd:1495",
+  "value": 3.0
+ },
+ "ENS_LOST": {
+  "at": "autoload/game_data.gd:1496",
+  "value": 2.0
+ },
+ "ENS_NIBEL_SKILL": {
+  "at": "autoload/game_data.gd:1499",
+  "value": 1.5
+ },
+ "ENS_ORDER": {
+  "at": "autoload/game_data.gd:1491",
+  "value": [
+   "ens_eternal_chaos",
+   "ens_nibelungen",
+   "ens_drum",
+   "ens_siegfried"
+  ]
+ },
+ "ENS_PAIR_RANGE": {
+  "at": "autoload/game_data.gd:1492",
+  "value": 7.0
+ },
+ "ENS_RADIUS": {
+  "at": "autoload/game_data.gd:1493",
+  "value": 6.0
+ },
+ "ENS_SIEG_MECH": {
+  "at": "autoload/game_data.gd:1502",
+  "value": 0.5
+ },
+ "ENS_TIME": {
+  "at": "autoload/game_data.gd:1494",
+  "value": 10.0
+ },
+ "EQUIP_SLOTS": {
+  "at": "autoload/game_data.gd:4604",
+  "value": [
+   "head",
+   "mid",
+   "low",
+   "armor",
+   "weapon",
+   "garment",
+   "shoes",
+   "acc1",
+   "acc2",
+   "shield",
+   "wings",
+   "soul"
+  ]
+ },
+ "ETERNAL_UNSOCKET_ZENY": {
+  "at": "autoload/game_data.gd:6378",
+  "value": {
+   "boss": 1500,
+   "mvp": 4000,
+   "normal": 500
+  }
+ },
+ "FACE_SLOTS": {
+  "at": "autoload/game_data.gd:354",
+  "value": [
+   "mid",
+   "low"
+  ]
+ },
+ "FALCONS_MAX": {
+  "at": "autoload/game_data.gd:1374",
+  "value": 2
+ },
+ "FALCON_ASSAULT_BOSS": {
+  "at": "autoload/game_data.gd:6914",
+  "value": 1.5
+ },
+ "FAST_PACE": {
+  "at": "autoload/game_data.gd:1239",
+  "value": 2.0
+ },
+ "FEATHER_FOE_HP": {
+  "at": "autoload/game_data.gd:6811",
+  "value": 1.06
+ },
+ "FEATHER_HP": {
+  "at": "autoload/game_data.gd:6809",
+  "value": 1.06
+ },
+ "FEATHER_REGEN": {
+  "at": "autoload/game_data.gd:6810",
+  "value": 0.002
+ },
+ "FEATURED_BONUS": {
+  "at": "autoload/game_data.gd:7828",
+  "value": 0.25
+ },
+ "FEROCIOUS": {
+  "at": "autoload/game_data.gd:6782",
+  "value": {
+   "card": 0.00475,
+   "chest": 0.12,
+   "dmg": 1.4,
+   "from": 60.0,
+   "hp": 4.0,
+   "knock": 0.5,
+   "max": 2,
+   "max_hard": 3,
+   "scale": 1.3,
+   "speed": 1.15,
+   "xp": 5,
+   "zeny": 3.0
+  }
+ },
+ "FESTIVAL_BASE_HP": {
+  "at": "autoload/game_data.gd:220",
+  "value": 6000.0
+ },
+ "FESTIVAL_COUNT": {
+  "at": "autoload/game_data.gd:146",
+  "value": 5
+ },
+ "FESTIVAL_DAILY_COIN": {
+  "at": "autoload/game_data.gd:4381",
+  "value": 0.01
+ },
+ "FESTIVAL_DAILY_ENRICHED_PER": {
+  "at": "autoload/game_data.gd:218",
+  "value": 7
+ },
+ "FESTIVAL_DAILY_HD_PER": {
+  "at": "autoload/game_data.gd:219",
+  "value": 50
+ },
+ "FESTIVAL_DAILY_MAX_E": {
+  "at": "autoload/game_data.gd:215",
+  "value": 150
+ },
+ "FESTIVAL_DAILY_ORE": {
+  "at": "autoload/game_data.gd:217",
+  "value": 3
+ },
+ "FESTIVAL_DAILY_ZENY": {
+  "at": "autoload/game_data.gd:216",
+  "value": 50000
+ },
+ "FESTIVAL_GROW": {
+  "at": "autoload/game_data.gd:221",
+  "value": 1.4
+ },
+ "FESTIVAL_NUM_LIFT": {
+  "at": "autoload/game_data.gd:140",
+  "value": 1.8
+ },
+ "FESTIVAL_PREP": {
+  "at": "autoload/game_data.gd:145",
+  "value": 120.0
+ },
+ "FESTIVAL_SIZE": {
+  "at": "autoload/game_data.gd:222",
+  "value": 1.0
+ },
+ "FESTIVAL_SIZE_MAX": {
+  "at": "autoload/game_data.gd:224",
+  "value": 3.0
+ },
+ "FESTIVAL_SIZE_STEP": {
+  "at": "autoload/game_data.gd:223",
+  "value": 0.12
+ },
+ "FESTIVAL_STAGE": {
+  "at": "autoload/game_data.gd:141",
+  "value": {
+   "tier": 1
+  }
+ },
+ "FESTIVAL_TIME": {
+  "at": "autoload/game_data.gd:147",
+  "value": 60.0
+ },
+ "FIRST_AID_SHIELD_MAX": {
+  "at": "autoload/game_data.gd:657",
+  "value": 0.35
+ },
+ "FLEE_CAP": {
+  "at": "autoload/game_data.gd:3774",
+  "value": 0.65
+ },
+ "FOCUS_CAP": {
+  "at": "autoload/game_data.gd:1224",
+  "value": 3.0
+ },
+ "FOCUS_GAP": {
+  "at": "autoload/game_data.gd:1225",
+  "value": 0.5
+ },
+ "FOCUS_MIN_S": {
+  "at": "autoload/game_data.gd:1226",
+  "value": 10.0
+ },
+ "FORGE_BLAST": {
+  "at": "autoload/game_data.gd:1416",
+  "value": 3.0
+ },
+ "FORGE_BLAST_AREA": {
+  "at": "autoload/game_data.gd:1418",
+  "value": 3.0
+ },
+ "FORGE_BLAST_PER": {
+  "at": "autoload/game_data.gd:1417",
+  "value": 0.8
+ },
+ "FORGE_BREAK": {
+  "at": "autoload/game_data.gd:1411",
+  "value": 0.06
+ },
+ "FORGE_BREAK_WS": {
+  "at": "autoload/game_data.gd:1412",
+  "value": 0.045
+ },
+ "FORGE_HEAT_BASIC": {
+  "at": "autoload/game_data.gd:1407",
+  "value": 0.09
+ },
+ "FORGE_HEAT_GROWTH": {
+  "at": "autoload/game_data.gd:1410",
+  "value": 0.08
+ },
+ "FORGE_HEAT_SKILL": {
+  "at": "autoload/game_data.gd:1408",
+  "value": 0.06
+ },
+ "FORGE_HIT_GAP": {
+  "at": "autoload/game_data.gd:1409",
+  "value": 0.12
+ },
+ "FORGE_JOBS": {
+  "at": "autoload/game_data.gd:1406",
+  "value": [
+   "blacksmith",
+   "whitesmith"
+  ]
+ },
+ "FORGE_MAX": {
+  "at": "autoload/game_data.gd:1413",
+  "value": 15
+ },
+ "FORGE_MAX_WS": {
+  "at": "autoload/game_data.gd:1414",
+  "value": 20
+ },
+ "FORGE_SKILL": {
+  "at": "autoload/game_data.gd:1415",
+  "value": 0.03
+ },
+ "FORGE_TEMP_FULL": {
+  "at": "autoload/game_data.gd:1419",
+  "value": 5.0
+ },
+ "FRENZY_MOB_SPEED": {
+  "at": "autoload/game_data.gd:8865",
+  "value": 0.9
+ },
+ "FRENZY_SPEED": {
+  "at": "autoload/game_data.gd:8863",
+  "value": 1.3
+ },
+ "FRENZY_ZENY": {
+  "at": "autoload/game_data.gd:8864",
+  "value": 0.3
+ },
+ "FREYA_EVERY": {
+  "at": "autoload/game_data.gd:7078",
+  "value": 0.25
+ },
+ "FURY_CHAIN_DMG": {
+  "at": "autoload/game_data.gd:3830",
+  "value": 0.5
+ },
+ "FURY_CHAIN_RANGE": {
+  "at": "autoload/game_data.gd:3831",
+  "value": 4.0
+ },
+ "FUSE_COST": {
+  "at": "autoload/game_data.gd:6376",
+  "value": {
+   "boss": 10,
+   "mvp": 20,
+   "normal": 5
+  }
+ },
+ "GACHA": {
+  "at": "autoload/game_data.gd:1020",
+  "value": {
+   "coins": 5,
+   "common": 0.69,
+   "dupe_coins": 1,
+   "epic": 0.075,
+   "epic_pity": 5,
+   "legendary": 0.01,
+   "pity": 12,
+   "rare": 0.22,
+   "zeny": 20000000
+  }
+ },
+ "GAME_FAST_SPEED": {
+  "at": "autoload/game_data.gd:8866",
+  "value": 2.0
+ },
+ "GEAR_GRADE_COST": {
+  "at": "autoload/game_data.gd:4400",
+  "value": {
+   "acc": 0.25,
+   "weapon": 1.0
+  }
+ },
+ "GEAR_GRADE_COST_DEFAULT": {
+  "at": "autoload/game_data.gd:4401",
+  "value": 0.5
+ },
+ "GEM_BOUNCE_TIER": {
+  "at": "autoload/game_data.gd:6767",
+  "value": 2
+ },
+ "GEM_DING_DB": {
+  "at": "autoload/game_data.gd:6768",
+  "value": -13.0
+ },
+ "GEM_DING_GAP": {
+  "at": "autoload/game_data.gd:6769",
+  "value": 0.075
+ },
+ "GEM_DING_RESET": {
+  "at": "autoload/game_data.gd:6771",
+  "value": 0.6
+ },
+ "GOLDEN_AXE_RUN_MAX": {
+  "at": "autoload/game_data.gd:6079",
+  "value": 3.0
+ },
+ "GOLD_PORING_COIN": {
+  "at": "autoload/game_data.gd:6856",
+  "value": 0.05
+ },
+ "GOLD_PORING_CRUMB": {
+  "at": "autoload/game_data.gd:6855",
+  "value": 0.05
+ },
+ "GOLD_PORING_ORES": {
+  "at": "autoload/game_data.gd:6854",
+  "value": 3
+ },
+ "GOSPEL_HIT_PROC": {
+  "at": "autoload/game_data.gd:3826",
+  "value": 0.5
+ },
+ "GRADE_CHANCE_MAX": {
+  "at": "autoload/game_data.gd:4403",
+  "value": 0.75
+ },
+ "GRADE_MIN_REFINE": {
+  "at": "autoload/game_data.gd:4391",
+  "value": 10
+ },
+ "GRADE_PITY": {
+  "at": "autoload/game_data.gd:4402",
+  "value": 0.025
+ },
+ "GRADE_PITY_MAX": {
+  "at": "autoload/game_data.gd:4404",
+  "value": 40
+ },
+ "GRYPHON_GUARD_CD": {
+  "at": "autoload/game_data.gd:5850",
+  "value": 0.5
+ },
+ "GRYPHON_GUARD_MAX": {
+  "at": "autoload/game_data.gd:5851",
+  "value": 0.3
+ },
+ "GUNGNIR_MULT": {
+  "at": "autoload/game_data.gd:3746",
+  "value": 1.5
+ },
+ "GUNGNIR_RADIUS": {
+  "at": "autoload/game_data.gd:3747",
+  "value": 3.0
+ },
+ "GUNGNIR_SEEK": {
+  "at": "autoload/game_data.gd:3748",
+  "value": 1.4
+ },
+ "HAIR_COLORS": {
+  "at": "autoload/game_data.gd:779",
+  "value": 9
+ },
+ "HAIR_STYLES": {
+  "at": "autoload/game_data.gd:774",
+  "value": 43
+ },
+ "HARD": {
+  "at": "autoload/game_data.gd:6060",
+  "value": {
+   "dmg": 1.5,
+   "elite_extra": 1,
+   "hp": 1.2,
+   "loot": 1.5,
+   "raid_every": 0.8,
+   "raid_hp": 1.15,
+   "rate": 1.3,
+   "small_chest": 1.5,
+   "speed": 1.12
+  }
+ },
+ "HARMONY_MIN_PIECES": {
+  "at": "autoload/game_data.gd:4406",
+  "value": 5
+ },
+ "HARMONY_SLOTS": {
+  "at": "autoload/game_data.gd:4405",
+  "value": [
+   "armor",
+   "shield",
+   "garment",
+   "shoes",
+   "head",
+   "acc1",
+   "acc2"
+  ]
+ },
+ "HASTE_SOFT": {
+  "at": "autoload/game_data.gd:3667",
+  "value": 4.0
+ },
+ "HD_BONUS": {
+  "at": "autoload/game_data.gd:4474",
+  "value": 0.55
+ },
+ "HEAL_HP_PCT": {
+  "at": "autoload/game_data.gd:6921",
+  "value": 0.001
+ },
+ "HEAL_NUMBER_GAP": {
+  "at": "autoload/game_data.gd:6909",
+  "value": 0.6
+ },
+ "HEAL_ZONE_PCT": {
+  "at": "autoload/game_data.gd:6922",
+  "value": 0.0012
+ },
+ "HEAT_COOL": {
+  "at": "autoload/game_data.gd:7051",
+  "value": 0.8
+ },
+ "HEAT_DELAY": {
+  "at": "autoload/game_data.gd:7049",
+  "value": 0.35
+ },
+ "HEAT_RAMP": {
+  "at": "autoload/game_data.gd:7050",
+  "value": 2.5
+ },
+ "HEAT_STILL_MAX": {
+  "at": "autoload/game_data.gd:7052",
+  "value": 2.0
+ },
+ "HELL_BLOCK_MULT": {
+  "at": "autoload/game_data.gd:3780",
+  "value": 0.25
+ },
+ "HELL_DMG": {
+  "at": "autoload/game_data.gd:7651",
+  "value": 1.5
+ },
+ "HELL_DMG_LATE": {
+  "at": "autoload/game_data.gd:7656",
+  "value": 1.6
+ },
+ "HELL_EGG_STEP": {
+  "at": "autoload/game_data.gd:7969",
+  "value": 0.05
+ },
+ "HELL_FOG_FIRST": {
+  "at": "autoload/game_data.gd:7728",
+  "value": 60.0
+ },
+ "HELL_FOG_HEAL": {
+  "at": "autoload/game_data.gd:7737",
+  "value": 0.5
+ },
+ "HELL_FOG_MAX": {
+  "at": "autoload/game_data.gd:7736",
+  "value": 0.12
+ },
+ "HELL_FOG_MOVE": {
+  "at": "autoload/game_data.gd:7733",
+  "value": 22.0
+ },
+ "HELL_FOG_OFF": {
+  "at": "autoload/game_data.gd:7730",
+  "value": 55.0
+ },
+ "HELL_FOG_ON": {
+  "at": "autoload/game_data.gd:7729",
+  "value": 25.0
+ },
+ "HELL_FOG_PCT": {
+  "at": "autoload/game_data.gd:7734",
+  "value": 0.03
+ },
+ "HELL_FOG_RADIUS": {
+  "at": "autoload/game_data.gd:7727",
+  "value": 17.0
+ },
+ "HELL_FOG_RAMP": {
+  "at": "autoload/game_data.gd:7735",
+  "value": 0.015
+ },
+ "HELL_FOG_SHRINK": {
+  "at": "autoload/game_data.gd:7732",
+  "value": 8.0
+ },
+ "HELL_FOG_STAY": {
+  "at": "autoload/game_data.gd:7731",
+  "value": 9.0
+ },
+ "HELL_HEAL": {
+  "at": "autoload/game_data.gd:7814",
+  "value": 0.5
+ },
+ "HELL_HERALD_CHEST": {
+  "at": "autoload/game_data.gd:7795",
+  "value": 1
+ },
+ "HELL_HERALD_EVERY": {
+  "at": "autoload/game_data.gd:7790",
+  "value": 45.0
+ },
+ "HELL_HERALD_FIRE": {
+  "at": "autoload/game_data.gd:7792",
+  "value": 3.0
+ },
+ "HELL_HERALD_HEAL": {
+  "at": "autoload/game_data.gd:7796",
+  "value": 0.2
+ },
+ "HELL_HERALD_HP": {
+  "at": "autoload/game_data.gd:7791",
+  "value": 4.0
+ },
+ "HELL_HERALD_PCT": {
+  "at": "autoload/game_data.gd:7794",
+  "value": 0.12
+ },
+ "HELL_HERALD_SIZE": {
+  "at": "autoload/game_data.gd:7793",
+  "value": 2.6
+ },
+ "HELL_HIT_STEP": {
+  "at": "autoload/game_data.gd:3802",
+  "value": 0.1
+ },
+ "HELL_HP": {
+  "at": "autoload/game_data.gd:7650",
+  "value": 2.0
+ },
+ "HELL_HP_LATE": {
+  "at": "autoload/game_data.gd:7653",
+  "value": 2.15
+ },
+ "HELL_HP_TRIM": {
+  "at": "autoload/game_data.gd:7655",
+  "value": 0.9
+ },
+ "HELL_HP_TRIM_FROM": {
+  "at": "autoload/game_data.gd:7654",
+  "value": 10
+ },
+ "HELL_LATE_FROM": {
+  "at": "autoload/game_data.gd:7652",
+  "value": 11
+ },
+ "HELL_LEGEND_EACH": {
+  "at": "autoload/game_data.gd:7970",
+  "value": 0.0008
+ },
+ "HELL_LEGEND_STEP": {
+  "at": "autoload/game_data.gd:7972",
+  "value": 0.0008
+ },
+ "HELL_METEOR_CAST": {
+  "at": "autoload/game_data.gd:7803",
+  "value": 1.5
+ },
+ "HELL_METEOR_EVERY": {
+  "at": "autoload/game_data.gd:7800",
+  "value": 14.0
+ },
+ "HELL_METEOR_LINES": {
+  "at": "autoload/game_data.gd:7801",
+  "value": 3
+ },
+ "HELL_METEOR_PCT": {
+  "at": "autoload/game_data.gd:7804",
+  "value": 0.18
+ },
+ "HELL_METEOR_WIDTH": {
+  "at": "autoload/game_data.gd:7802",
+  "value": 1.6
+ },
+ "HELL_PAYS_FROM": {
+  "at": "autoload/game_data.gd:7971",
+  "value": 5
+ },
+ "HELL_PROFANE_HP": {
+  "at": "autoload/game_data.gd:7725",
+  "value": 3.0
+ },
+ "HELL_PROFANE_SPEED": {
+  "at": "autoload/game_data.gd:7726",
+  "value": 1.25
+ },
+ "HELL_PROFANE_TANK": {
+  "at": "autoload/game_data.gd:7686",
+  "value": 10.0
+ },
+ "HELL_RAIN_CAST": {
+  "at": "autoload/game_data.gd:7824",
+  "value": 1.3
+ },
+ "HELL_RAIN_COUNT": {
+  "at": "autoload/game_data.gd:7823",
+  "value": 4
+ },
+ "HELL_RAIN_EVERY": {
+  "at": "autoload/game_data.gd:7815",
+  "value": 9.0
+ },
+ "HELL_RAIN_PCT": {
+  "at": "autoload/game_data.gd:7826",
+  "value": 0.15
+ },
+ "HELL_RAIN_SIZE": {
+  "at": "autoload/game_data.gd:7825",
+  "value": 2.0
+ },
+ "HELL_RAMP": {
+  "at": "autoload/game_data.gd:7660",
+  "value": 300.0
+ },
+ "HELL_RATE": {
+  "at": "autoload/game_data.gd:7658",
+  "value": 0.15
+ },
+ "HELL_REVENGE_CAST": {
+  "at": "autoload/game_data.gd:7810",
+  "value": 1.0
+ },
+ "HELL_REVENGE_CHANCE": {
+  "at": "autoload/game_data.gd:7809",
+  "value": 0.06
+ },
+ "HELL_REVENGE_GAP": {
+  "at": "autoload/game_data.gd:7813",
+  "value": 0.25
+ },
+ "HELL_REVENGE_PCT": {
+  "at": "autoload/game_data.gd:7812",
+  "value": 0.08
+ },
+ "HELL_REVENGE_SIZE": {
+  "at": "autoload/game_data.gd:7811",
+  "value": 1.6
+ },
+ "HELL_RING_COUNT": {
+  "at": "autoload/game_data.gd:7788",
+  "value": 22
+ },
+ "HELL_RING_EVERY": {
+  "at": "autoload/game_data.gd:7787",
+  "value": 32.0
+ },
+ "HELL_RING_RADIUS": {
+  "at": "autoload/game_data.gd:7789",
+  "value": 10.0
+ },
+ "HELL_RISE_CHANCE": {
+  "at": "autoload/game_data.gd:7805",
+  "value": 0.12
+ },
+ "HELL_RISE_GAP": {
+  "at": "autoload/game_data.gd:7806",
+  "value": 0.15
+ },
+ "HELL_RISE_HP": {
+  "at": "autoload/game_data.gd:7807",
+  "value": 0.6
+ },
+ "HELL_RISE_SPEED": {
+  "at": "autoload/game_data.gd:7808",
+  "value": 1.3
+ },
+ "HELL_SHADOW_CARD": {
+  "at": "autoload/game_data.gd:7684",
+  "value": 0.25
+ },
+ "HELL_SHADOW_CAST_EVERY": {
+  "at": "autoload/game_data.gd:7681",
+  "value": 5.0
+ },
+ "HELL_SHADOW_EVERY": {
+  "at": "autoload/game_data.gd:7679",
+  "value": 80.0
+ },
+ "HELL_SHADOW_FIRST": {
+  "at": "autoload/game_data.gd:7678",
+  "value": 60.0
+ },
+ "HELL_SHADOW_HEAL": {
+  "at": "autoload/game_data.gd:7683",
+  "value": 0.15
+ },
+ "HELL_SHADOW_HP": {
+  "at": "autoload/game_data.gd:7680",
+  "value": 0.15
+ },
+ "HELL_SHADOW_MECHS": {
+  "at": "autoload/game_data.gd:7687",
+  "value": [
+   "cone",
+   "rain",
+   "slam",
+   "charge",
+   "spokes"
+  ]
+ },
+ "HELL_SHADOW_PCT": {
+  "at": "autoload/game_data.gd:7682",
+  "value": 0.1
+ },
+ "HELL_SHADOW_TANK": {
+  "at": "autoload/game_data.gd:7685",
+  "value": 20.0
+ },
+ "HELL_SHIELD_PIERCE": {
+  "at": "autoload/game_data.gd:3781",
+  "value": 0.6
+ },
+ "HELL_SPEED": {
+  "at": "autoload/game_data.gd:7659",
+  "value": 0.06
+ },
+ "HELL_STAGGER_ELITE": {
+  "at": "autoload/game_data.gd:7688",
+  "value": 0.4
+ },
+ "HELL_STILL_DIST": {
+  "at": "autoload/game_data.gd:3782",
+  "value": 2.5
+ },
+ "HELL_STILL_MAX": {
+  "at": "autoload/game_data.gd:3785",
+  "value": 4
+ },
+ "HELL_STILL_STEP": {
+  "at": "autoload/game_data.gd:3784",
+  "value": 0.5
+ },
+ "HELL_STILL_TIME": {
+  "at": "autoload/game_data.gd:3783",
+  "value": 25.0
+ },
+ "HELL_TIDE_EVERY": {
+  "at": "autoload/game_data.gd:7797",
+  "value": 55.0
+ },
+ "HELL_TIDE_RATE": {
+  "at": "autoload/game_data.gd:7799",
+  "value": 3.0
+ },
+ "HELL_TIDE_TIME": {
+  "at": "autoload/game_data.gd:7798",
+  "value": 12.0
+ },
+ "HELL_UNIQUE_STEP": {
+  "at": "autoload/game_data.gd:7973",
+  "value": 0.25
+ },
+ "HEL_CAMP_LINES": {
+  "at": "autoload/game_data.gd:309",
+  "value": [
+   "Respira un poco... Aqu\u00ed abajo hasta el silencio pesa.",
+   "Mira esas llamas azules. Son almas que no encontraron el camino.",
+   "Todav\u00eda puedo o\u00edr la escalera crujir. Sigamos, despacio."
+  ]
+ },
+ "HEL_FOG_FROM": {
+  "at": "autoload/game_data.gd:63",
+  "value": 24.0
+ },
+ "HEL_FOG_TO": {
+  "at": "autoload/game_data.gd:64",
+  "value": 7.0
+ },
+ "HEL_LUCILE_ASK": {
+  "at": "autoload/game_data.gd:300",
+  "value": [
+   "\u00bfLa Torre de Hel...? Espera. Eso no sube: baja, hasta Niflheim.",
+   "All\u00ed abajo no hay puntos de control. Si caes, volvemos a empezar desde el piso 1.",
+   "Y cada diez pisos Hel cambia las reglas... \u00bfDe verdad quieres bajar?"
+  ]
+ },
+ "HEL_LUCILE_LINES": {
+  "at": "autoload/game_data.gd:305",
+  "value": [
+   "No te separes de m\u00ed. La niebla de abajo no perdona.",
+   "Hel guarda lo que cae en su reino... y a veces lo devuelve, si bajas lo bastante.",
+   "Huele a ceniza y a hielo. Ya estamos cerca de Niflheim.",
+   "Cuanto m\u00e1s bajamos, m\u00e1s brillan las Star Crumbs. Y m\u00e1s fr\u00edo hace."
+  ]
+ },
+ "HEL_MARK_DMG": {
+  "at": "autoload/game_data.gd:6807",
+  "value": 1.08
+ },
+ "HEL_MARK_FOE_DMG": {
+  "at": "autoload/game_data.gd:6808",
+  "value": 1.06
+ },
+ "HEL_NAGHT": {
+  "at": "autoload/game_data.gd:87",
+  "value": {
+   "judge_every": 32.0,
+   "judge_first": 20.0,
+   "judge_from": 1,
+   "judge_pct": 0.45,
+   "judge_time": 5.0,
+   "soul_block": 1.3,
+   "soul_dmg": 0.06,
+   "soul_dmg_max": 10,
+   "soul_first": 8.0,
+   "soul_heal": 0.03,
+   "soul_speed": 1.4,
+   "ward_full": 0.05,
+   "ward_max": 0.15,
+   "ward_window": 3.0
+  }
+ },
+ "HEL_PACT_DMG": {
+  "at": "autoload/game_data.gd:6840",
+  "value": 0.5
+ },
+ "HEL_PACT_KILL_HEAL": {
+  "at": "autoload/game_data.gd:6842",
+  "value": 0.02
+ },
+ "HEL_PACT_TAKEN": {
+  "at": "autoload/game_data.gd:6841",
+  "value": 0.2
+ },
+ "HEL_PORTALS": {
+  "at": "autoload/game_data.gd:65",
+  "value": 2
+ },
+ "HEL_PORTALS_MORE": {
+  "at": "autoload/game_data.gd:66",
+  "value": 50
+ },
+ "HEL_PORTAL_BATCH": {
+  "at": "autoload/game_data.gd:68",
+  "value": 2
+ },
+ "HEL_PORTAL_CLOSE": {
+  "at": "autoload/game_data.gd:70",
+  "value": 3.0
+ },
+ "HEL_PORTAL_EVERY": {
+  "at": "autoload/game_data.gd:67",
+  "value": 2.5
+ },
+ "HEL_PORTAL_REACH": {
+  "at": "autoload/game_data.gd:69",
+  "value": 1.8
+ },
+ "HEL_PORTAL_SHARE": {
+  "at": "autoload/game_data.gd:71",
+  "value": 0.15
+ },
+ "HEL_TOWER_COSMETIC_TEARS": {
+  "at": "autoload/game_data.gd:82",
+  "value": 2
+ },
+ "HEL_TOWER_CRUMB": {
+  "at": "autoload/game_data.gd:75",
+  "value": 0.0013
+ },
+ "HEL_TOWER_CRUMB_OATH": {
+  "at": "autoload/game_data.gd:77",
+  "value": 1.3e-05
+ },
+ "HEL_TOWER_CRUMB_STEP": {
+  "at": "autoload/game_data.gd:76",
+  "value": 2e-05
+ },
+ "HEL_TOWER_FEROZ": {
+  "at": "autoload/game_data.gd:73",
+  "value": 30.0
+ },
+ "HEL_TOWER_FROM": {
+  "at": "autoload/game_data.gd:46",
+  "value": 100
+ },
+ "HEL_TOWER_NO_OATHS": {
+  "at": "autoload/game_data.gd:74",
+  "value": [
+   "hellfire"
+  ]
+ },
+ "HEL_TOWER_OPENS_AT": {
+  "at": "autoload/game_data.gd:47",
+  "value": 1795024800
+ },
+ "HEL_TOWER_PACE": {
+  "at": "autoload/game_data.gd:48",
+  "value": 5.0
+ },
+ "HEL_TOWER_RULE_EVERY": {
+  "at": "autoload/game_data.gd:50",
+  "value": 10
+ },
+ "HEL_WINGS_KEEP": {
+  "at": "autoload/game_data.gd:5570",
+  "value": [
+   "count"
+  ]
+ },
+ "HEL_WINGS_MULT": {
+  "at": "autoload/game_data.gd:5569",
+  "value": 1.5
+ },
+ "HERO_FX_PRIORITY": {
+  "at": "autoload/game_data.gd:8797",
+  "value": 13
+ },
+ "HERO_PRIORITY": {
+  "at": "autoload/game_data.gd:8796",
+  "value": 12
+ },
+ "HEXES": {
+  "at": "autoload/game_data.gd:6843",
+  "value": {
+   "duration": 15.0,
+   "haste": -0.35
+  }
+ },
+ "HIGHER_STAT_SKILLS": {
+  "at": "autoload/game_data.gd:3707",
+  "value": [
+   "falcon_assault",
+   "blitz_beat",
+   "land_mine",
+   "ankle_snare",
+   "sandman",
+   "bio_cannibalize"
+  ]
+ },
+ "HINDSIGHT_CD": {
+  "at": "autoload/game_data.gd:1323",
+  "value": 0.25
+ },
+ "HINDSIGHT_SKILLS": {
+  "at": "autoload/game_data.gd:1322",
+  "value": [
+   "fire_bolt",
+   "cold_bolt",
+   "soul_strike",
+   "heavens_drive",
+   "earth_spike",
+   "frost_diver"
+  ]
+ },
+ "HIT_ICD": {
+  "at": "autoload/game_data.gd:3828",
+  "value": 0.5
+ },
+ "HIT_RESIST_MAX": {
+  "at": "autoload/game_data.gd:3794",
+  "value": 0.5
+ },
+ "HIT_RESIST_VIT": {
+  "at": "autoload/game_data.gd:3793",
+  "value": 0.01
+ },
+ "HOLD_SKILLS": {
+  "at": "autoload/game_data.gd:1333",
+  "value": []
+ },
+ "HOMUNCULI": {
+  "at": "autoload/game_data.gd:1444",
+  "value": {
+   "area": 0.1,
+   "armor": 3.0,
+   "aspd": 0.12,
+   "dmg": 1.1,
+   "every": 1.6,
+   "heal": 0.05,
+   "heal_every": 4.0,
+   "heal_range": 8.0,
+   "hits": 3,
+   "knock": 4.0,
+   "puddle": 2.5,
+   "range": 9.0,
+   "regen": 1.0,
+   "stun": 0.25
+  }
+ },
+ "HOMUN_PER_LEVEL": {
+  "at": "autoload/game_data.gd:1377",
+  "value": 0.25
+ },
+ "HOMUN_POWER": {
+  "at": "autoload/game_data.gd:3844",
+  "value": 1.95
+ },
+ "HP_STAT_DIV": {
+  "at": "autoload/game_data.gd:3672",
+  "value": 2.6
+ },
+ "HP_STAT_POW": {
+  "at": "autoload/game_data.gd:3671",
+  "value": 0.43
+ },
+ "HUNTER_MARK_DMG": {
+  "at": "autoload/game_data.gd:3487",
+  "value": 0.4
+ },
+ "HUNTER_MARK_TIME": {
+  "at": "autoload/game_data.gd:3486",
+  "value": 4.0
+ },
+ "HUNT_MAX": {
+  "at": "autoload/game_data.gd:8870",
+  "value": 20
+ },
+ "HUNT_STEP": {
+  "at": "autoload/game_data.gd:8869",
+  "value": 0.04
+ },
+ "HURT_NUMBER_GAP": {
+  "at": "autoload/game_data.gd:6910",
+  "value": 0.4
+ },
+ "HUUMA_FALL": {
+  "at": "autoload/game_data.gd:8874",
+  "value": 0.35
+ },
+ "HYBRID_TAGS": {
+  "at": "autoload/game_data.gd:3706",
+  "value": [
+   "u_shatter",
+   "u_ankh"
+  ]
+ },
+ "HYPNO_ENDLESS_EVERY": {
+  "at": "autoload/game_data.gd:6372",
+  "value": 180.0
+ },
+ "HYPNO_KEEP": {
+  "at": "autoload/game_data.gd:6375",
+  "value": [
+   "call_homunculus",
+   "call_homunculus_x"
+  ]
+ },
+ "HYPNO_LIFE": {
+  "at": "autoload/game_data.gd:6373",
+  "value": 120.0
+ },
+ "HYPNO_WINDOW": {
+  "at": "autoload/game_data.gd:6374",
+  "value": 60.0
+ },
+ "INTIMIDATE_TIME": {
+  "at": "autoload/game_data.gd:3665",
+  "value": 4.0
+ },
+ "INT_AREA": {
+  "at": "autoload/game_data.gd:3658",
+  "value": 0.06
+ },
+ "INT_DOUBLE": {
+  "at": "autoload/game_data.gd:3659",
+  "value": 0.004
+ },
+ "INT_DOUBLE_DELAY": {
+  "at": "autoload/game_data.gd:3664",
+  "value": 0.2
+ },
+ "INT_DOUBLE_MAX": {
+  "at": "autoload/game_data.gd:3660",
+  "value": 0.25
+ },
+ "INT_SKILL_DMG": {
+  "at": "autoload/game_data.gd:3656",
+  "value": 0.15
+ },
+ "INVENTORY_MAX": {
+  "at": "autoload/game_data.gd:7118",
+  "value": 48
+ },
+ "ITEM_PULL": {
+  "at": "autoload/game_data.gd:7115",
+  "value": 3.0
+ },
+ "ITEM_PULL_SHARE": {
+  "at": "autoload/game_data.gd:7116",
+  "value": 0.5
+ },
+ "ITEM_SELL_BASE": {
+  "at": "autoload/game_data.gd:6057",
+  "value": 20
+ },
+ "ITEM_SELL_LEGENDARY": {
+  "at": "autoload/game_data.gd:6059",
+  "value": 600
+ },
+ "ITEM_SELL_PER_SLOT": {
+  "at": "autoload/game_data.gd:6058",
+  "value": 30
+ },
+ "JOB_ASPD_BONUS": {
+  "at": "autoload/game_data.gd:3629",
+  "value": {
+   "job2": 4.0,
+   "trans": 7.0
+  }
+ },
+ "JOB_CHANGE_LEVEL": {
+  "at": "autoload/game_data.gd:3652",
+  "value": 20
+ },
+ "JOB_EXTRA_PASSIVES": {
+  "at": "autoload/game_data.gd:3632",
+  "value": 1
+ },
+ "JOB_EXTRA_SKILLS": {
+  "at": "autoload/game_data.gd:3653",
+  "value": 1
+ },
+ "JOB_ICON_IDS": {
+  "at": "autoload/game_data.gd:3642",
+  "value": {
+   "Acolyte": 4,
+   "Alchemist": 18,
+   "Archer": 3,
+   "Assassin": 12,
+   "Bard": 19,
+   "Blacksmith": 10,
+   "Champion": 4016,
+   "Clown": 4020,
+   "Creator": 4019,
+   "Crusader": 14,
+   "Dancer": 20,
+   "Gunslinger": 24,
+   "Gypsy": 4021,
+   "Hunter": 11,
+   "Kagerou": 4211,
+   "Knight": 7,
+   "Mage": 2,
+   "Merchant": 5,
+   "Monk": 15,
+   "Ninja": 25,
+   "Novice": 0,
+   "Oboro": 4212,
+   "Paladin": 4015,
+   "Priest": 8,
+   "Professor": 4017,
+   "Rebellion": 4215,
+   "Rogue": 17,
+   "Sage": 16,
+   "Sniper": 4012,
+   "Stalker": 4018,
+   "Summoner": 4218,
+   "Swordsman": 1,
+   "Thief": 6,
+   "Whitesmith": 4011,
+   "Wizard": 9
+  }
+ },
+ "JUDGMENT_FADE": {
+  "at": "autoload/game_data.gd:3684",
+  "value": 6.0
+ },
+ "JUDGMENT_PER": {
+  "at": "autoload/game_data.gd:3682",
+  "value": 0.03
+ },
+ "JUDGMENT_RATE": {
+  "at": "autoload/game_data.gd:3683",
+  "value": 2.0
+ },
+ "KAAHI_CD": {
+  "at": "autoload/game_data.gd:1343",
+  "value": 1.0
+ },
+ "KAAHI_PARTY": {
+  "at": "autoload/game_data.gd:1350",
+  "value": 1.0
+ },
+ "KAFRAS": {
+  "at": "autoload/game_data.gd:4258",
+  "value": [
+   "npc_kafra",
+   "npc_kafra7",
+   "npc_kafra8",
+   "npc_kafra9"
+  ]
+ },
+ "KAIZEL_HP": {
+  "at": "autoload/game_data.gd:1342",
+  "value": 0.4
+ },
+ "KARMA_ALTAR": {
+  "at": "autoload/game_data.gd:6802",
+  "value": 15
+ },
+ "KARMA_ALTAR_FROM": {
+  "at": "autoload/game_data.gd:6816",
+  "value": 90.0
+ },
+ "KARMA_BOX_MULT": {
+  "at": "autoload/game_data.gd:6822",
+  "value": 1.5
+ },
+ "KARMA_BURST_DELAY": {
+  "at": "autoload/game_data.gd:6834",
+  "value": 0.6
+ },
+ "KARMA_BURST_RADIUS": {
+  "at": "autoload/game_data.gd:6833",
+  "value": 2.0
+ },
+ "KARMA_CALM": {
+  "at": "autoload/game_data.gd:6818",
+  "value": 4.0
+ },
+ "KARMA_CHEST": {
+  "at": "autoload/game_data.gd:6801",
+  "value": 20
+ },
+ "KARMA_DEMONS": {
+  "at": "autoload/game_data.gd:6805",
+  "value": [
+   "baphomet_jr",
+   "dark_priest",
+   "marionette",
+   "whisper"
+  ]
+ },
+ "KARMA_DEMON_FROM": {
+  "at": "autoload/game_data.gd:6803",
+  "value": 120.0
+ },
+ "KARMA_ELITE_MULT": {
+  "at": "autoload/game_data.gd:6821",
+  "value": 1.5
+ },
+ "KARMA_LOOK_FROM": {
+  "at": "autoload/game_data.gd:6819",
+  "value": 25
+ },
+ "KARMA_MAX": {
+  "at": "autoload/game_data.gd:6800",
+  "value": 100
+ },
+ "KARMA_RICH": {
+  "at": "autoload/game_data.gd:6820",
+  "value": 50
+ },
+ "KARMA_ROUTES": {
+  "at": "autoload/game_data.gd:6823",
+  "value": {
+   "foe_burst": 0.06,
+   "foe_dmg": 1.35,
+   "foe_hp": 1.15,
+   "foe_speed": 1.15
+  }
+ },
+ "KARMA_UNIQUE_CHANCE": {
+  "at": "autoload/game_data.gd:5611",
+  "value": 0.017
+ },
+ "KEEP_COST_LEGENDARY": {
+  "at": "autoload/game_data.gd:4325",
+  "value": 4000
+ },
+ "KEEP_KNEE": {
+  "anchor": true,
+  "at": "core/player.gd:1733",
+  "value": 0.8
+ },
+ "KEEP_SLOPE": {
+  "anchor": true,
+  "at": "core/player.gd:1733",
+  "value": 5.0
+ },
+ "KEEP_WIN": {
+  "at": "autoload/game_data.gd:4326",
+  "value": 3
+ },
+ "KEEP_ZENY_SHARE_LEGENDARY": {
+  "at": "autoload/game_data.gd:4328",
+  "value": 0.15
+ },
+ "KEEP_ZENY_SHARE_UNIQUE": {
+  "at": "autoload/game_data.gd:4329",
+  "value": 0.25
+ },
+ "KICK_CAP_FISTS": {
+  "at": "autoload/game_data.gd:8868",
+  "value": 10
+ },
+ "KICK_FURY_BOSS": {
+  "at": "autoload/game_data.gd:8877",
+  "value": 2.0
+ },
+ "KICK_FURY_MAX": {
+  "at": "autoload/game_data.gd:8867",
+  "value": 20
+ },
+ "KICK_FURY_TIME": {
+  "at": "autoload/game_data.gd:8876",
+  "value": 6.0
+ },
+ "KNOCK_MIN_CAP": {
+  "at": "autoload/game_data.gd:3809",
+  "value": 3.0
+ },
+ "KNOCK_STACK": {
+  "at": "autoload/game_data.gd:3808",
+  "value": 1.5
+ },
+ "KUNAI_JOBS": {
+  "at": "autoload/game_data.gd:1400",
+  "value": [
+   "kagerou"
+  ]
+ },
+ "KUNAI_MAX": {
+  "at": "autoload/game_data.gd:1401",
+  "value": 6
+ },
+ "KUNAI_TIME": {
+  "at": "autoload/game_data.gd:1402",
+  "value": 6.0
+ },
+ "LAST_STAND_HP": {
+  "at": "autoload/game_data.gd:7070",
+  "value": 0.3
+ },
+ "LAST_STAND_TIME": {
+  "at": "autoload/game_data.gd:7071",
+  "value": 3.0
+ },
+ "LEGENDARY_CHANCE": {
+  "at": "autoload/game_data.gd:5840",
+  "value": 0.0075
+ },
+ "LEGENDARY_MIN_TIME": {
+  "at": "autoload/game_data.gd:5891",
+  "value": 200.0
+ },
+ "LEGENDARY_WEAPON_SHARE": {
+  "at": "autoload/game_data.gd:5852",
+  "value": 0.3
+ },
+ "LEGEND_COINS": {
+  "at": "autoload/game_data.gd:4342",
+  "value": {
+   "legendary": 1,
+   "unique": 3
+  }
+ },
+ "LEGEND_POWERS": {
+  "at": "autoload/game_data.gd:7017",
+  "value": {
+   "aspd": 0.25,
+   "dmg": 0.5,
+   "move": 0.8
+  }
+ },
+ "LEGEND_SOUL_PRICE": {
+  "at": "autoload/game_data.gd:5608",
+  "value": 10
+ },
+ "LETHAL_CRIT_AT": {
+  "at": "autoload/game_data.gd:3735",
+  "value": 5.0
+ },
+ "LETHAL_CRIT_BONUS": {
+  "at": "autoload/game_data.gd:3737",
+  "value": 1.5
+ },
+ "LETHAL_CRIT_CHANCE": {
+  "at": "autoload/game_data.gd:3736",
+  "value": 0.25
+ },
+ "LETHAL_FX_CD": {
+  "at": "autoload/game_data.gd:3741",
+  "value": 0.25
+ },
+ "LETHAL_SPLASH": {
+  "at": "autoload/game_data.gd:3738",
+  "value": 0.4
+ },
+ "LETHAL_SPLASH_RADIUS": {
+  "at": "autoload/game_data.gd:3739",
+  "value": 2.5
+ },
+ "LEVEL_UP_PUSH": {
+  "at": "autoload/game_data.gd:6760",
+  "value": 12.0
+ },
+ "LEVEL_UP_PUSH_RADIUS": {
+  "at": "autoload/game_data.gd:6759",
+  "value": 4.0
+ },
+ "LEX_BASIC_EVERY": {
+  "at": "autoload/game_data.gd:3681",
+  "value": 4
+ },
+ "LG_BACKSTAB_EVOLVED": {
+  "at": "autoload/game_data.gd:5854",
+  "value": 12
+ },
+ "LG_BACKSTAB_HITS": {
+  "at": "autoload/game_data.gd:5853",
+  "value": 5
+ },
+ "LG_BACKSTAB_REPEAT": {
+  "at": "autoload/game_data.gd:5857",
+  "value": 0.8
+ },
+ "LG_BASH_AT": {
+  "at": "autoload/game_data.gd:5861",
+  "value": 300.0
+ },
+ "LG_BASH_POW": {
+  "at": "autoload/game_data.gd:5862",
+  "value": 0.5
+ },
+ "LG_DS_BOUNCES": {
+  "at": "autoload/game_data.gd:5869",
+  "value": 5
+ },
+ "LG_DS_GROW": {
+  "at": "autoload/game_data.gd:5870",
+  "value": 1.18
+ },
+ "LG_FALKEN_ANGLE": {
+  "at": "autoload/game_data.gd:5875",
+  "value": 0.35
+ },
+ "LG_FALKEN_SIDE": {
+  "at": "autoload/game_data.gd:5876",
+  "value": 0.6
+ },
+ "LG_FKICK_BOUNCES": {
+  "at": "autoload/game_data.gd:5883",
+  "value": 3
+ },
+ "LG_FKICK_GROW": {
+  "at": "autoload/game_data.gd:5884",
+  "value": 1.25
+ },
+ "LG_FURY_MAX": {
+  "at": "autoload/game_data.gd:5886",
+  "value": 20
+ },
+ "LG_FURY_REACH": {
+  "at": "autoload/game_data.gd:5889",
+  "value": 1.5
+ },
+ "LG_FURY_START": {
+  "at": "autoload/game_data.gd:5888",
+  "value": 1.5
+ },
+ "LG_FURY_STEP": {
+  "at": "autoload/game_data.gd:5885",
+  "value": 0.05
+ },
+ "LG_FURY_TAGS": {
+  "at": "autoload/game_data.gd:5890",
+  "value": [
+   "triple_attack",
+   "chain_combo",
+   "combo_finish",
+   "chain_crush",
+   "chain_crush_x"
+  ]
+ },
+ "LG_FURY_WINDOW": {
+  "at": "autoload/game_data.gd:5887",
+  "value": 6.0
+ },
+ "LG_HEAL_DMG": {
+  "at": "autoload/game_data.gd:5877",
+  "value": 3.0
+ },
+ "LG_HEAL_RADIUS": {
+  "at": "autoload/game_data.gd:5878",
+  "value": 4.5
+ },
+ "LG_LYRE_CUT": {
+  "at": "autoload/game_data.gd:1503",
+  "value": 1.0
+ },
+ "LG_LYRE_PROCS": {
+  "at": "autoload/game_data.gd:1504",
+  "value": 2.0
+ },
+ "LG_MAMMON_ZENY": {
+  "at": "autoload/game_data.gd:5879",
+  "value": 4
+ },
+ "LG_MIRROR_DMG": {
+  "at": "autoload/game_data.gd:5880",
+  "value": 0.6
+ },
+ "LG_RING_DMG": {
+  "at": "autoload/game_data.gd:5868",
+  "value": 1.5
+ },
+ "LG_RING_RADIUS": {
+  "at": "autoload/game_data.gd:5866",
+  "value": 3.2
+ },
+ "LG_RING_SEGMENTS": {
+  "at": "autoload/game_data.gd:5865",
+  "value": 6
+ },
+ "LG_RING_TIME": {
+  "at": "autoload/game_data.gd:5867",
+  "value": 1.0
+ },
+ "LG_RUDRA_HEAL": {
+  "at": "autoload/game_data.gd:5873",
+  "value": 0.006
+ },
+ "LG_RUDRA_MAX": {
+  "at": "autoload/game_data.gd:5874",
+  "value": 6
+ },
+ "LG_RUDRA_WAVE": {
+  "at": "autoload/game_data.gd:5872",
+  "value": 0.4
+ },
+ "LG_RUDRA_WAVES": {
+  "at": "autoload/game_data.gd:5871",
+  "value": 3
+ },
+ "LG_TRACK_JUMP": {
+  "at": "autoload/game_data.gd:5882",
+  "value": 9.0
+ },
+ "LG_TRACK_TIME": {
+  "at": "autoload/game_data.gd:5881",
+  "value": 8.0
+ },
+ "LG_WHIP_AREA": {
+  "at": "autoload/game_data.gd:1506",
+  "value": 2.2
+ },
+ "LG_WHIP_AREA_PER": {
+  "at": "autoload/game_data.gd:1507",
+  "value": 0.6
+ },
+ "LG_WHIP_BIS": {
+  "at": "autoload/game_data.gd:1505",
+  "value": 0.25
+ },
+ "LG_WHIP_KNOCK": {
+  "at": "autoload/game_data.gd:1508",
+  "value": 2.5
+ },
+ "LOADOUT_BASE": {
+  "at": "autoload/game_data.gd:4320",
+  "value": 2
+ },
+ "LOADOUT_FREE_SLOTS": {
+  "at": "autoload/game_data.gd:355",
+  "value": [
+   "mid",
+   "low",
+   "wings",
+   "soul"
+  ]
+ },
+ "LOADOUT_MAX_LEGENDARY": {
+  "at": "autoload/game_data.gd:4321",
+  "value": 1
+ },
+ "LOADOUT_MAX_UNIQUE": {
+  "at": "autoload/game_data.gd:4323",
+  "value": 1
+ },
+ "LOOT": {
+  "at": "autoload/game_data.gd:4076",
+  "value": {
+   "chance": 1.0,
+   "zeny": 150
+  }
+ },
+ "LUCILE_INTRO": {
+  "at": "autoload/game_data.gd:294",
+  "value": [
+   "\u00a1Hola, hola! Soy Lucile, la gu\u00eda de la Endless Tower.",
+   "Nadie ha visto su cima... dicen que no tiene. Cada piso es m\u00e1s duro que el anterior.",
+   "Trae una build guardada de tus partidas y subimos juntos. Yo te cuido la espalda.",
+   "Y cada diez pisos te tengo un regalo. \u00bfEmpezamos?"
+  ]
+ },
+ "LUCILE_LINES": {
+  "at": "autoload/game_data.gd:312",
+  "value": [
+   "\u00a1Llegaste! Hoy siento que vamos a llegar m\u00e1s alto que nunca.",
+   "Dicen que Naght Sieger espera en el piso 100... \u00bfle damos una visita?",
+   "Yo me encargo de las trampas. T\u00fa enc\u00e1rgate de todo lo dem\u00e1s, \u00bfs\u00ed?",
+   "Cada diez pisos te tengo un regalito. \u00a1No te los pierdas!",
+   "Si te caes, te levanto. Para eso estoy aqu\u00ed."
+  ]
+ },
+ "LUK_CRIT": {
+  "at": "autoload/game_data.gd:3726",
+  "value": 0.03
+ },
+ "LUK_CRIT_DMG": {
+  "at": "autoload/game_data.gd:3725",
+  "value": 0.025
+ },
+ "LUK_PERFECT_DODGE": {
+  "at": "autoload/game_data.gd:3811",
+  "value": 0.01
+ },
+ "MAGIC_TAGS": {
+  "at": "autoload/game_data.gd:3704",
+  "value": [
+   "wiz_combo",
+   "spirit_of_sea",
+   "u_volcano"
+  ]
+ },
+ "MAMMONITE_BROKE": {
+  "at": "autoload/game_data.gd:6071",
+  "value": 0.85
+ },
+ "MARK_EVERY": {
+  "at": "autoload/game_data.gd:7739",
+  "value": 30.0
+ },
+ "MARK_FIRST": {
+  "at": "autoload/game_data.gd:7738",
+  "value": 30.0
+ },
+ "MARK_FOLLOW": {
+  "at": "autoload/game_data.gd:7740",
+  "value": 4.0
+ },
+ "MARK_LOCK": {
+  "at": "autoload/game_data.gd:7741",
+  "value": 1.0
+ },
+ "MARK_PCT": {
+  "at": "autoload/game_data.gd:7743",
+  "value": 0.3
+ },
+ "MARK_POOL_MAX": {
+  "at": "autoload/game_data.gd:7745",
+  "value": 12
+ },
+ "MARK_POOL_PCT": {
+  "at": "autoload/game_data.gd:7746",
+  "value": 0.05
+ },
+ "MARK_POOL_TIME": {
+  "at": "autoload/game_data.gd:7744",
+  "value": 30.0
+ },
+ "MARK_RADIUS": {
+  "at": "autoload/game_data.gd:7742",
+  "value": 3.2
+ },
+ "MASA_CALM": {
+  "at": "autoload/game_data.gd:5728",
+  "value": 0.25
+ },
+ "MASA_CALM_STACKS": {
+  "at": "autoload/game_data.gd:5729",
+  "value": 4
+ },
+ "MASA_IAI": {
+  "at": "autoload/game_data.gd:5725",
+  "value": 2.5
+ },
+ "MASA_IAI_CD": {
+  "at": "autoload/game_data.gd:5726",
+  "value": 0.3
+ },
+ "MASA_IAI_RADIUS": {
+  "at": "autoload/game_data.gd:5727",
+  "value": 3.2
+ },
+ "MAX_CHEST_ROLLS": {
+  "at": "autoload/game_data.gd:7120",
+  "value": 5
+ },
+ "MAX_ENEMIES_COOP": {
+  "at": "autoload/game_data.gd:7040",
+  "value": 200
+ },
+ "MAX_ENEMIES_DESKTOP": {
+  "at": "autoload/game_data.gd:7141",
+  "value": 160
+ },
+ "MAX_ENEMIES_WEB": {
+  "at": "autoload/game_data.gd:7152",
+  "value": 160
+ },
+ "MAX_GROUND_CHESTS": {
+  "at": "autoload/game_data.gd:7108",
+  "value": 12
+ },
+ "MAX_PACTS": {
+  "at": "autoload/game_data.gd:4602",
+  "value": 3
+ },
+ "MAX_PASSIVES": {
+  "at": "autoload/game_data.gd:3631",
+  "value": 2
+ },
+ "MAX_REFINE": {
+  "at": "autoload/game_data.gd:6047",
+  "value": 10
+ },
+ "MAX_SKILLS": {
+  "at": "autoload/game_data.gd:3630",
+  "value": 5
+ },
+ "MAX_SKILL_LEVEL": {
+  "at": "autoload/game_data.gd:3478",
+  "value": 5
+ },
+ "MAX_STAT": {
+  "at": "autoload/game_data.gd:3654",
+  "value": 10
+ },
+ "MAX_SWING_HITS": {
+  "at": "autoload/game_data.gd:3623",
+  "value": 2
+ },
+ "MECH_BLOCK_MULT": {
+  "at": "autoload/game_data.gd:3778",
+  "value": 0.35
+ },
+ "MELEE_BOSS_REACH": {
+  "at": "autoload/game_data.gd:6927",
+  "value": 0.6
+ },
+ "MELT_TIME": {
+  "at": "autoload/game_data.gd:1439",
+  "value": 3.0
+ },
+ "MERCHANT_BANK_DMG": {
+  "at": "autoload/game_data.gd:6081",
+  "value": 0.12
+ },
+ "MERCHANT_BANK_FROM": {
+  "at": "autoload/game_data.gd:6080",
+  "value": 10000.0
+ },
+ "MERCHANT_BANK_MAX": {
+  "at": "autoload/game_data.gd:6082",
+  "value": 0.4
+ },
+ "METEOR_WINDUP": {
+  "at": "autoload/game_data.gd:7055",
+  "value": 0.18
+ },
+ "MIN_ATTACK_DELAY": {
+  "at": "autoload/game_data.gd:3622",
+  "value": 0.08
+ },
+ "MIN_ELEMENT_MULT": {
+  "at": "autoload/game_data.gd:1277",
+  "value": 0.1
+ },
+ "MOB_COIN_CHANCE": {
+  "at": "autoload/game_data.gd:4486",
+  "value": 4e-05
+ },
+ "MOB_COIN_MAX": {
+  "at": "autoload/game_data.gd:4487",
+  "value": 3
+ },
+ "MOB_HIT_ENDLESS_STEP": {
+  "at": "autoload/game_data.gd:3800",
+  "value": 0.025
+ },
+ "MOB_HIT_FROM": {
+  "at": "autoload/game_data.gd:3790",
+  "value": 0.15
+ },
+ "MOB_HIT_MID": {
+  "at": "autoload/game_data.gd:3791",
+  "value": 0.5
+ },
+ "MOB_HIT_TOUGH": {
+  "at": "autoload/game_data.gd:3792",
+  "value": 1.5
+ },
+ "MOB_HIT_TOWER_FLOOR": {
+  "at": "autoload/game_data.gd:3795",
+  "value": 100
+ },
+ "MOLTEN_IGNITE": {
+  "at": "autoload/game_data.gd:1435",
+  "value": 1.0
+ },
+ "MOLTEN_PER": {
+  "at": "autoload/game_data.gd:1436",
+  "value": 0.15
+ },
+ "MOLTEN_RADIUS": {
+  "at": "autoload/game_data.gd:1434",
+  "value": 2.6
+ },
+ "MOLTEN_STAGGER": {
+  "at": "autoload/game_data.gd:1437",
+  "value": 2.0
+ },
+ "MOLTEN_TIME": {
+  "at": "autoload/game_data.gd:1433",
+  "value": 5.0
+ },
+ "MORROC": {
+  "at": "autoload/game_data.gd:6928",
+  "value": {
+   "angle": 2.4,
+   "cast": 1.0,
+   "chance": 0.35,
+   "chest": 5,
+   "coins": 16,
+   "count": 3,
+   "crash_extra": 0.08,
+   "crash_pct": 0.22,
+   "crash_size": 4.5,
+   "dmg": 1.3,
+   "endless_chance": 0.3,
+   "endless_every": 150.0,
+   "endless_gap": 300.0,
+   "enrage": 1.25,
+   "every": 16.0,
+   "first": 4.0,
+   "from": 300.0,
+   "gems": 14,
+   "heal": 0.06,
+   "hp": 0.045,
+   "impact": 4.0,
+   "impact_pct": 0.3,
+   "min_danger": 5,
+   "min_hp": 12000.0,
+   "min_radius": 10.0,
+   "mvp_gap": 100.0,
+   "omen": 20.0,
+   "out": 8.0,
+   "pct": 0.3,
+   "pool": 16.0,
+   "pool_pct": 0.045,
+   "pools": 3,
+   "pull": 0.45,
+   "radius": 7.5,
+   "rain_every": 2.6,
+   "rain_size": 2.6,
+   "retry": 5.0,
+   "safe": 3.2,
+   "search": 8.0,
+   "size": 3.2,
+   "stagger": 6.5,
+   "tank": 65.0,
+   "time": 5.0,
+   "vuln": 0.5,
+   "wave": 0.9,
+   "width": 2.8,
+   "window": 60.0,
+   "ymir_at": 20.0,
+   "zeny": 2600
+  }
+ },
+ "MORROC_DANCE_GRACE": {
+  "at": "autoload/game_data.gd:7757",
+  "value": 3.0
+ },
+ "MORROC_DANCE_SIZE": {
+  "at": "autoload/game_data.gd:7755",
+  "value": 3.6
+ },
+ "MORROC_FINALE": {
+  "at": "autoload/game_data.gd:6860",
+  "value": {
+   "angle": 2.0,
+   "at": 2400.0,
+   "breath": 4.0,
+   "cast": 0.9,
+   "chest": 8,
+   "coins": 30,
+   "count": 3,
+   "crash_extra": 0.08,
+   "crash_pct": 0.22,
+   "crash_size": 4.5,
+   "dmg": 1.3,
+   "enrage": 1.35,
+   "every": 16.0,
+   "fall": 1.4,
+   "far": 7.0,
+   "first": 11.0,
+   "force_after": 20.0,
+   "gap": 0.14,
+   "grow_time": 2.4,
+   "heal": 0.06,
+   "hit": 1.1,
+   "hp": 0.04,
+   "impact": 4.0,
+   "impact_pct": 0.3,
+   "min_hp": 40000.0,
+   "min_radius": 15.0,
+   "near": 2.2,
+   "omen": 24.0,
+   "out": 8.0,
+   "pct": 0.3,
+   "pool": 16.0,
+   "pool_pct": 0.045,
+   "pools": 3,
+   "poring_coins": 5,
+   "pull": 0.45,
+   "radius": 8.5,
+   "rain_every": 2.4,
+   "rain_size": 2.6,
+   "retry": 3.0,
+   "safe": 3.2,
+   "search": 20.0,
+   "size": 3.2,
+   "spin": 1.5,
+   "stagger": 6.5,
+   "tank": 160.0,
+   "time": 5.0,
+   "title_hell": 10,
+   "vuln": 0.5,
+   "warm": 1.0,
+   "wave": 0.9,
+   "width": 2.8,
+   "ymir_at": 45.0,
+   "zeny": 8000
+  }
+ },
+ "MORROC_GAMES": {
+  "at": "autoload/game_data.gd:7758",
+  "value": [
+   "skulls",
+   "dance",
+   "seals",
+   "hop"
+  ]
+ },
+ "MORROC_GAME_CLEAR": {
+  "at": "autoload/game_data.gd:7756",
+  "value": 7.0
+ },
+ "MORROC_GAME_EVERY": {
+  "at": "autoload/game_data.gd:7748",
+  "value": 170.0
+ },
+ "MORROC_GAME_FIRST": {
+  "at": "autoload/game_data.gd:7747",
+  "value": 90.0
+ },
+ "MORROC_GAME_TIME": {
+  "at": "autoload/game_data.gd:7749",
+  "value": 10.0
+ },
+ "MORROC_HOP_SIZE": {
+  "at": "autoload/game_data.gd:7754",
+  "value": 1.5
+ },
+ "MORROC_HOP_TIME": {
+  "at": "autoload/game_data.gd:7752",
+  "value": 12.0
+ },
+ "MORROC_HP_EASE": {
+  "at": "autoload/game_data.gd:6926",
+  "value": 0.2
+ },
+ "MORROC_LEVELS": {
+  "at": "autoload/game_data.gd:6859",
+  "value": 5
+ },
+ "MORROC_SEAL_GAME_TIME": {
+  "at": "autoload/game_data.gd:7750",
+  "value": 14.0
+ },
+ "MORROC_SEAL_SIZE": {
+  "at": "autoload/game_data.gd:7753",
+  "value": 1.8
+ },
+ "MORROC_SEAL_TIME": {
+  "at": "autoload/game_data.gd:7751",
+  "value": 1.5
+ },
+ "MORROC_TOYS": {
+  "at": "autoload/game_data.gd:7759",
+  "value": {
+   "max": 1,
+   "wing_fill": 0.25
+  }
+ },
+ "MOUNT_LANCE": {
+  "at": "autoload/game_data.gd:3744",
+  "value": 1.2
+ },
+ "MOVE_SPEED_MAX": {
+  "at": "autoload/game_data.gd:3814",
+  "value": 12.0
+ },
+ "MOVE_SPEED_MAX_MOUNTED": {
+  "at": "autoload/game_data.gd:3815",
+  "value": 15.0
+ },
+ "MPT_BREAK": {
+  "at": "autoload/game_data.gd:1432",
+  "value": 0.5
+ },
+ "MPT_CAP": {
+  "at": "autoload/game_data.gd:1430",
+  "value": 8.0
+ },
+ "MPT_MIN": {
+  "at": "autoload/game_data.gd:1428",
+  "value": 3.0
+ },
+ "MPT_PER": {
+  "at": "autoload/game_data.gd:1429",
+  "value": 0.125
+ },
+ "MPT_TIME": {
+  "at": "autoload/game_data.gd:1431",
+  "value": 15.0
+ },
+ "MULTI_CAST_MAX": {
+  "at": "autoload/game_data.gd:3662",
+  "value": 3
+ },
+ "MULTI_CAST_TRIPLE_AT": {
+  "at": "autoload/game_data.gd:3661",
+  "value": 1.0
+ },
+ "MUTATION_AURA": {
+  "at": "autoload/game_data.gd:1442",
+  "value": 1.5
+ },
+ "MUTATION_PACK": {
+  "at": "autoload/game_data.gd:1441",
+  "value": 0.15
+ },
+ "MUTATION_POWER": {
+  "at": "autoload/game_data.gd:1440",
+  "value": 0.3
+ },
+ "MUTATION_SPECIAL": {
+  "at": "autoload/game_data.gd:1443",
+  "value": 7.0
+ },
+ "MVP_BLOCK_MULT": {
+  "at": "autoload/game_data.gd:3779",
+  "value": 0.5
+ },
+ "MVP_CARD_CHANCE": {
+  "at": "autoload/game_data.gd:6964",
+  "value": 0.285
+ },
+ "MVP_CAST_BASE": {
+  "at": "autoload/game_data.gd:8888",
+  "value": 0.05
+ },
+ "MVP_CAST_ENDLESS": {
+  "at": "autoload/game_data.gd:8890",
+  "value": 0.05
+ },
+ "MVP_CAST_MAX": {
+  "at": "autoload/game_data.gd:8889",
+  "value": 0.2
+ },
+ "MVP_COIN_CHANCE": {
+  "at": "autoload/game_data.gd:4485",
+  "value": 0.03
+ },
+ "MVP_ENRICHED": {
+  "at": "autoload/game_data.gd:4483",
+  "value": 1
+ },
+ "MVP_FIGHT_CARD_CHANCE": {
+  "at": "autoload/game_data.gd:6963",
+  "value": 0.3
+ },
+ "MVP_FLEE_IGNORE": {
+  "at": "autoload/game_data.gd:3776",
+  "value": 0.9
+ },
+ "MVP_FX_PRIORITY": {
+  "at": "autoload/game_data.gd:8794",
+  "value": 13
+ },
+ "MVP_HD_CHANCE": {
+  "at": "autoload/game_data.gd:4484",
+  "value": 0.05
+ },
+ "MVP_HP_HIGH": {
+  "at": "autoload/game_data.gd:7950",
+  "value": 2.0
+ },
+ "MVP_HP_LOW": {
+  "at": "autoload/game_data.gd:7949",
+  "value": 1.5
+ },
+ "MVP_PET_DMG": {
+  "at": "autoload/game_data.gd:1183",
+  "value": 1.6
+ },
+ "MVP_PET_LEVEL_DMG": {
+  "at": "autoload/game_data.gd:1182",
+  "value": 0.06
+ },
+ "MVP_PET_SCALE": {
+  "at": "autoload/game_data.gd:1184",
+  "value": 0.6
+ },
+ "MVP_PRIORITY": {
+  "at": "autoload/game_data.gd:8795",
+  "value": 15
+ },
+ "MVP_RADIUS": {
+  "at": "autoload/game_data.gd:8792",
+  "value": 1.15
+ },
+ "MVP_RAID_DMG": {
+  "at": "autoload/game_data.gd:1228",
+  "value": 1.15
+ },
+ "MVP_RAID_HP": {
+  "at": "autoload/game_data.gd:1221",
+  "value": 1.3
+ },
+ "MVP_SCALE": {
+  "at": "autoload/game_data.gd:8791",
+  "value": 1.3
+ },
+ "MVP_SHIELD_PIERCE": {
+  "at": "autoload/game_data.gd:3777",
+  "value": 0.65
+ },
+ "MVP_SPEED_MAX": {
+  "at": "autoload/game_data.gd:8887",
+  "value": 0.6
+ },
+ "MVP_SUMMON_CARD_PITY": {
+  "at": "autoload/game_data.gd:6962",
+  "value": 25
+ },
+ "MVP_TIME": {
+  "at": "autoload/game_data.gd:5",
+  "value": 480.0
+ },
+ "MVP_UNDER_PRIORITY": {
+  "at": "autoload/game_data.gd:8793",
+  "value": 11
+ },
+ "NAGHT": {
+  "at": "autoload/game_data.gd:8743",
+  "value": {
+   "at": 2,
+   "count": 3,
+   "dmg": 1.25,
+   "echo_gap": 8.0,
+   "echo_hp": 0.07,
+   "enrage": 480.0,
+   "enrage_dmg": 6.0,
+   "from": 2,
+   "hp": 2.6,
+   "shrink_time": 70.0,
+   "shrink_to": 0.62,
+   "size": 2.2,
+   "speed": 4.2,
+   "time": 50.0,
+   "warn": 1.5,
+   "width": 2.2
+  }
+ },
+ "NAME_MAX": {
+  "at": "autoload/game_data.gd:781",
+  "value": 23
+ },
+ "NO_TOGGLE": {
+  "at": "autoload/game_data.gd:4316",
+  "value": [
+   "kafra_storage",
+   "kafra_cart"
+  ]
+ },
+ "NUMBER_HERO_ABOVE": {
+  "at": "autoload/game_data.gd:6919",
+  "value": 3.5
+ },
+ "NUMBER_HERO_GAP": {
+  "at": "autoload/game_data.gd:6917",
+  "value": 3.6
+ },
+ "NUMBER_HERO_LIFT": {
+  "at": "autoload/game_data.gd:6920",
+  "value": 1.2
+ },
+ "NUMBER_HERO_SIDE": {
+  "at": "autoload/game_data.gd:6918",
+  "value": 3.0
+ },
+ "OATH_AFFIXES": {
+  "at": "autoload/game_data.gd:7866",
+  "value": {
+   "count": 3,
+   "every": 12.0,
+   "far": 7.0,
+   "heal": 0.12
+  }
+ },
+ "OATH_CURSE_GAP": {
+  "at": "autoload/game_data.gd:7861",
+  "value": 1.0
+ },
+ "OATH_CURSE_HOLD": {
+  "at": "autoload/game_data.gd:7862",
+  "value": 15.0
+ },
+ "OATH_HIT_STEP": {
+  "at": "autoload/game_data.gd:3801",
+  "value": 0.04
+ },
+ "OATH_KYRIE": {
+  "at": "autoload/game_data.gd:7865",
+  "value": 0.3
+ },
+ "OATH_MATS": {
+  "at": "autoload/game_data.gd:4379",
+  "value": 0.03
+ },
+ "OATH_SILENCE": {
+  "at": "autoload/game_data.gd:7863",
+  "value": 2.0
+ },
+ "OATH_SILENCE_CHANCE": {
+  "at": "autoload/game_data.gd:7864",
+  "value": 0.3
+ },
+ "OATH_UNLUCKY_FLEE": {
+  "at": "autoload/game_data.gd:4382",
+  "value": 0.5
+ },
+ "OATH_ZENY": {
+  "at": "autoload/game_data.gd:4378",
+  "value": 0.02
+ },
+ "OFFHAND_KINDS": {
+  "at": "autoload/game_data.gd:4610",
+  "value": [
+   "dagger",
+   "sword",
+   "axe"
+  ]
+ },
+ "OFFHAND_SHARE": {
+  "at": "autoload/game_data.gd:4737",
+  "value": 0.5
+ },
+ "OPENING_DANGER": {
+  "at": "autoload/game_data.gd:8846",
+  "value": 2
+ },
+ "OPENING_DMG": {
+  "at": "autoload/game_data.gd:8848",
+  "value": 0.6
+ },
+ "OPENING_RATE": {
+  "at": "autoload/game_data.gd:8847",
+  "value": 0.7
+ },
+ "OPENING_TIME": {
+  "at": "autoload/game_data.gd:8845",
+  "value": 180.0
+ },
+ "ORBIT_SIZE_MAX": {
+  "at": "autoload/game_data.gd:3860",
+  "value": 1.6
+ },
+ "ORBIT_SIZE_POW": {
+  "at": "autoload/game_data.gd:3859",
+  "value": 1.4
+ },
+ "ORE_DROP_CHANCE": {
+  "at": "autoload/game_data.gd:6056",
+  "value": 0.002
+ },
+ "OUTFIT_NO_SIT": {
+  "at": "autoload/game_data.gd:6736",
+  "value": [
+   "outfit_oktoberfest"
+  ]
+ },
+ "OVERLEVEL_FIELDS": {
+  "at": "autoload/game_data.gd:3474",
+  "value": [
+   "damage",
+   "amount",
+   "heal_amount",
+   "frail",
+   "crit",
+   "crit_dmg",
+   "proc_power",
+   "aspd",
+   "dmg",
+   "hp_dmg",
+   "duration",
+   "mult"
+  ]
+ },
+ "OVERLEVEL_FULL": {
+  "at": "autoload/game_data.gd:3472",
+  "value": 5
+ },
+ "OVERLEVEL_HALF": {
+  "at": "autoload/game_data.gd:3473",
+  "value": 145
+ },
+ "OVERLEVEL_NEVER": {
+  "at": "autoload/game_data.gd:3475",
+  "value": [
+   "spheres",
+   "coins",
+   "count",
+   "pierce",
+   "guard",
+   "status_chance",
+   "kaizel"
+  ]
+ },
+ "OVERLEVEL_SHRINK": {
+  "at": "autoload/game_data.gd:3476",
+  "value": [
+   "kaizel"
+  ]
+ },
+ "OVERLEVEL_STEP": {
+  "at": "autoload/game_data.gd:3471",
+  "value": 0.1
+ },
+ "OVERLEVEL_WEIGHT": {
+  "at": "autoload/game_data.gd:3477",
+  "value": 0.7
+ },
+ "OVERSTAT_EFF": {
+  "at": "autoload/game_data.gd:3742",
+  "value": 0.5
+ },
+ "PACTS": {
+  "at": "autoload/game_data.gd:4509",
+  "value": {
+   "area": 0.5,
+   "auto_blitz": 0.15,
+   "auto_counter": 0.25,
+   "basic_dmg": 0.12,
+   "bleed_hit": 0.3,
+   "burn_hit": 0.25,
+   "burn_power": 0.6,
+   "chance": 0.6,
+   "grace_buff": 0.4,
+   "grace_heal": 0.4,
+   "grace_shield": 0.4,
+   "haste": 0.08,
+   "homun_extra": 1.0,
+   "per": 0.08,
+   "poison_hit": 0.3,
+   "skill_dmg": 0.2,
+   "song_dmg": 0.8,
+   "stagger_debuff": 2.0,
+   "stagger_hit": 0.5,
+   "status_chance": 0.15,
+   "status_time": 0.5,
+   "summon_boss": 0.6,
+   "summon_count": 1.0,
+   "summon_dmg": 0.25,
+   "targets": 1,
+   "time": 6.0,
+   "unlock": 7,
+   "wing_break_cd": 0.2,
+   "wing_broken": 0.5,
+   "wing_fill": 0.6,
+   "wing_stun": 1.0
+  }
+ },
+ "PARTY_BUFFS": {
+  "at": "autoload/game_data.gd:1456",
+  "value": {
+   "adrenaline_rush": 0.66,
+   "angelus": 1.0,
+   "assassin_cross_sunset": 1.0,
+   "blessing": 1.0,
+   "bunch_of_shrimp": 1.0,
+   "bunch_of_shrimp_x": 1.0,
+   "chemical_protection": 1.0,
+   "increase_agi": 1.0,
+   "magnificat": 1.0,
+   "ninja_aura": 1.0,
+   "ninja_aura_x": 1.0,
+   "over_thrust": 0.5,
+   "over_thrust_x": 0.5,
+   "poem_of_bragi": 1.0
+  }
+ },
+ "PARTY_BUFF_GRACE": {
+  "at": "autoload/game_data.gd:1509",
+  "value": 3.0
+ },
+ "PARTY_BUFF_RANGE": {
+  "at": "autoload/game_data.gd:1458",
+  "value": 10.0
+ },
+ "PARTY_HEAL_RANGE": {
+  "at": "autoload/game_data.gd:1513",
+  "value": 7.0
+ },
+ "PARTY_HEAL_SKILLS": {
+  "at": "autoload/game_data.gd:1510",
+  "value": [
+   "heal",
+   "potion_pitcher",
+   "tuna_belly",
+   "tuna_belly_x"
+  ]
+ },
+ "PARTY_SHIELD_SKILLS": {
+  "at": "autoload/game_data.gd:1511",
+  "value": [
+   "kyrie_eleison",
+   "assumptio",
+   "tuna_party",
+   "assumptio_x",
+   "tuna_party_x",
+   "kaite",
+   "kaite_x"
+  ]
+ },
+ "PERFECT_DODGE_CAP": {
+  "at": "autoload/game_data.gd:3812",
+  "value": 0.25
+ },
+ "PERM_STAT_MAX": {
+  "at": "autoload/game_data.gd:742",
+  "value": 5
+ },
+ "PETS": {
+  "at": "autoload/game_data.gd:848",
+  "value": {
+   "armor": 3.0,
+   "arrow_dmg": 0.15,
+   "aspd": 0.06,
+   "basic_dmg": 0.12,
+   "bleed_hit": 0.08,
+   "burn_hit": 0.1,
+   "coins": 1.0,
+   "count": 5,
+   "crit": 0.04,
+   "dmg": 210.0,
+   "drop": 0.03,
+   "duration": 0.15,
+   "every": 8.0,
+   "execute": 0.2,
+   "frail": 0.15,
+   "judge": 3,
+   "kill_heal": 0.004,
+   "lifesteal": 0.02,
+   "loot": 0.3,
+   "mark": 2.0,
+   "max_hp_pct": 0.08,
+   "move": 0.06,
+   "pct": 0.05,
+   "pull": 7.0,
+   "push": 4.0,
+   "radius": 5.5,
+   "range": 9.0,
+   "rate": 0.75,
+   "skill_dmg": 0.06,
+   "splash": 2.0,
+   "status_time": 2.0,
+   "stun_hit": 0.05,
+   "summon_dmg": 0.3,
+   "time": 6.0,
+   "vs_undead": 0.2
+  }
+ },
+ "PET_COIN_CHANCE": {
+  "at": "autoload/game_data.gd:1187",
+  "value": 0.6
+ },
+ "PET_DOT_POISON_TIME": {
+  "at": "autoload/game_data.gd:1188",
+  "value": 5.0
+ },
+ "PET_ECHO_TYPES": {
+  "at": "autoload/game_data.gd:1189",
+  "value": [
+   "aoe_target",
+   "projectile",
+   "aoe_self",
+   "bolt",
+   "line",
+   "radial",
+   "jupitel",
+   "sightrasher",
+   "ground",
+   "melee_arc",
+   "soul_strike"
+  ]
+ },
+ "PET_FETCH_DIST": {
+  "at": "autoload/game_data.gd:7110",
+  "value": 20.0
+ },
+ "PET_FETCH_MAX": {
+  "at": "autoload/game_data.gd:7112",
+  "value": 10.0
+ },
+ "PET_FETCH_SPEED": {
+  "at": "autoload/game_data.gd:7111",
+  "value": 40.0
+ },
+ "PET_FRAIL_TIME": {
+  "at": "autoload/game_data.gd:1186",
+  "value": 5.0
+ },
+ "PET_MARK_TIME": {
+  "at": "autoload/game_data.gd:1185",
+  "value": 6.0
+ },
+ "PET_POWERS": {
+  "at": "autoload/game_data.gd:1190",
+  "value": {
+   "aspd": 0.25
+  }
+ },
+ "PICKUP_CAP": {
+  "at": "autoload/game_data.gd:6772",
+  "value": {
+   "loot": 80,
+   "potion": 12,
+   "xp": 200
+  }
+ },
+ "PICKUP_MERGE_CELL": {
+  "at": "autoload/game_data.gd:6774",
+  "value": 2.5
+ },
+ "PICKUP_MERGE_EVERY": {
+  "at": "autoload/game_data.gd:6773",
+  "value": 0.5
+ },
+ "PIXEL_SIZE": {
+  "at": "autoload/game_data.gd:2",
+  "value": 0.027
+ },
+ "PLAGIARISM_ACTIVE": {
+  "at": "autoload/game_data.gd:1516",
+  "value": 3
+ },
+ "PLAGIARISM_ANY": {
+  "at": "autoload/game_data.gd:1517",
+  "value": 1
+ },
+ "PLANT_CHAIN": {
+  "at": "autoload/game_data.gd:3847",
+  "value": 1
+ },
+ "PLANT_CHAIN_RANGE": {
+  "at": "autoload/game_data.gd:3849",
+  "value": 4.0
+ },
+ "PLANT_CHAIN_SHARE": {
+  "at": "autoload/game_data.gd:3848",
+  "value": 0.6
+ },
+ "POISON_BURST_GROW_MAX": {
+  "at": "autoload/game_data.gd:1283",
+  "value": 4.0
+ },
+ "POISON_CORRODE": {
+  "at": "autoload/game_data.gd:1284",
+  "value": 0.01
+ },
+ "POISON_DPS": {
+  "at": "autoload/game_data.gd:1278",
+  "value": 0.3
+ },
+ "POISON_FLAT": {
+  "at": "autoload/game_data.gd:1287",
+  "value": 2.0
+ },
+ "POISON_FUME_AT": {
+  "at": "autoload/game_data.gd:1290",
+  "value": 8
+ },
+ "POISON_GROWTH": {
+  "at": "autoload/game_data.gd:1280",
+  "value": 1.066
+ },
+ "POISON_GROW_MAX": {
+  "at": "autoload/game_data.gd:1281",
+  "value": 12.0
+ },
+ "POISON_GROW_PER_CAP": {
+  "at": "autoload/game_data.gd:1282",
+  "value": 0.5
+ },
+ "POISON_HIT_TIME": {
+  "at": "autoload/game_data.gd:1288",
+  "value": 6.0
+ },
+ "POISON_MAX_STACKS": {
+  "at": "autoload/game_data.gd:1279",
+  "value": 40
+ },
+ "POISON_SPILL_MAX": {
+  "at": "autoload/game_data.gd:1286",
+  "value": 2
+ },
+ "POISON_SPILL_RANGE": {
+  "at": "autoload/game_data.gd:1285",
+  "value": 3.5
+ },
+ "POTENTIAL_LOCK_COST": {
+  "at": "autoload/game_data.gd:4351",
+  "value": 3
+ },
+ "POTENTIAL_PERFECT": {
+  "at": "autoload/game_data.gd:4350",
+  "value": 0.2
+ },
+ "POTENTIAL_SAME": {
+  "at": "autoload/game_data.gd:4349",
+  "value": 0.2
+ },
+ "POTION_DROP_CHANCE": {
+  "at": "autoload/game_data.gd:6967",
+  "value": 0.006
+ },
+ "POTION_HEAL": {
+  "at": "autoload/game_data.gd:6968",
+  "value": 0.25
+ },
+ "POTION_HOME_AT": {
+  "at": "autoload/game_data.gd:6970",
+  "value": 6
+ },
+ "POTION_SPRITES": {
+  "at": "autoload/game_data.gd:6969",
+  "value": [
+   "item_potion",
+   "item_potion_orange",
+   "item_potion_yellow",
+   "item_potion_white"
+  ]
+ },
+ "POWER_DROPS": {
+  "at": "autoload/game_data.gd:6971",
+  "value": {
+   "aspd": 0.5,
+   "chance": 0.00035,
+   "dmg": 1.0,
+   "duration": 6.0,
+   "haste": 0.6,
+   "loot": 1.0,
+   "radius": 22.0
+  }
+ },
+ "POWER_ELITE_CHANCE": {
+  "at": "autoload/game_data.gd:7097",
+  "value": 0.15
+ },
+ "PRESERVE_CD": {
+  "at": "autoload/game_data.gd:4612",
+  "value": 0.4
+ },
+ "PRIDE_CARD": {
+  "at": "autoload/game_data.gd:4303",
+  "value": 2.0
+ },
+ "PRIDE_DROP": {
+  "at": "autoload/game_data.gd:4304",
+  "value": 0.08
+ },
+ "PRIDE_HIT": {
+  "at": "autoload/game_data.gd:4301",
+  "value": 0.1
+ },
+ "PRIDE_MIN": {
+  "at": "autoload/game_data.gd:4302",
+  "value": 0.01
+ },
+ "PRIDE_TIME": {
+  "at": "autoload/game_data.gd:4299",
+  "value": 60.0
+ },
+ "PRIDE_YMIR": {
+  "at": "autoload/game_data.gd:4305",
+  "value": 20.0
+ },
+ "PROC_DMG": {
+  "at": "autoload/game_data.gd:3821",
+  "value": 1.25
+ },
+ "PROC_GAP_MS": {
+  "at": "autoload/game_data.gd:6915",
+  "value": 100
+ },
+ "PROC_GROUND_GAP_MS": {
+  "at": "autoload/game_data.gd:6916",
+  "value": 600
+ },
+ "PROC_HIT_HP_ROOT": {
+  "at": "autoload/game_data.gd:3819",
+  "value": 0.01
+ },
+ "PROC_LEVEL_DMG": {
+  "at": "autoload/game_data.gd:3816",
+  "value": 0.025
+ },
+ "PROC_LEVEL_DMG_LATE": {
+  "at": "autoload/game_data.gd:3818",
+  "value": 0.01
+ },
+ "PROC_LEVEL_SOFT": {
+  "at": "autoload/game_data.gd:3817",
+  "value": 100
+ },
+ "PROC_POWER_CASTS_MAX": {
+  "at": "autoload/game_data.gd:3626",
+  "value": 12
+ },
+ "PROC_SKILL_DMG": {
+  "at": "autoload/game_data.gd:3822",
+  "value": {
+   "meteor_storm": 0.4
+  }
+ },
+ "PROJECTILES_DRAWN_MAX": {
+  "at": "autoload/game_data.gd:3761",
+  "value": 150
+ },
+ "PROJ_SPEED_BASE": {
+  "at": "autoload/game_data.gd:3858",
+  "value": 1.5
+ },
+ "PROJ_SPEED_MAX": {
+  "at": "autoload/game_data.gd:3861",
+  "value": 1.8
+ },
+ "PROPS": {
+  "at": "autoload/game_data.gd:7104",
+  "value": {
+   "potion": 0.5,
+   "power": 0.18
+  }
+ },
+ "PROP_COUNT": {
+  "at": "autoload/game_data.gd:7098",
+  "value": 8
+ },
+ "PROP_DESPAWN_DIST": {
+  "at": "autoload/game_data.gd:7101",
+  "value": 60.0
+ },
+ "PROP_MAX_DIST": {
+  "at": "autoload/game_data.gd:7100",
+  "value": 30.0
+ },
+ "PROP_MIN_DIST": {
+  "at": "autoload/game_data.gd:7099",
+  "value": 12.0
+ },
+ "PROP_RESPAWN": {
+  "at": "autoload/game_data.gd:7102",
+  "value": 5.0
+ },
+ "PROP_STEEL_CHANCE": {
+  "at": "autoload/game_data.gd:7103",
+  "value": 0.2
+ },
+ "PUNISH_DMG": {
+  "at": "autoload/game_data.gd:7689",
+  "value": 1.5
+ },
+ "QUESTS": {
+  "at": "autoload/game_data.gd:6390",
+  "value": {
+   "batch": 1.5,
+   "circles": 4,
+   "duration": 0.85,
+   "every": 4.0,
+   "hair": 5,
+   "hair_color": 1,
+   "hits": 0.7,
+   "hold": 1.3,
+   "speed": 4.4
+  }
+ },
+ "QUEST_AT": {
+  "at": "autoload/game_data.gd:6386",
+  "value": 60.0
+ },
+ "QUEST_SEAL_RADIUS": {
+  "at": "autoload/game_data.gd:6655",
+  "value": 1.8
+ },
+ "QUEST_TALK_RANGE": {
+  "at": "autoload/game_data.gd:6388",
+  "value": 2.6
+ },
+ "RAGING_LINE": {
+  "at": "autoload/game_data.gd:1363",
+  "value": 4.5
+ },
+ "RAGING_LINE_SHARE": {
+  "at": "autoload/game_data.gd:1365",
+  "value": 0.6
+ },
+ "RAGING_LINE_WIDTH": {
+  "at": "autoload/game_data.gd:1364",
+  "value": 1.2
+ },
+ "RAID_ANCHOR_KINDS": {
+  "at": "autoload/game_data.gd:8781",
+  "value": [
+   "towers",
+   "tether",
+   "hazard",
+   "holy"
+  ]
+ },
+ "RAID_ANCHOR_MECHS": {
+  "at": "autoload/game_data.gd:8780",
+  "value": [
+   "towers",
+   "tether",
+   "platforms",
+   "los",
+   "cleanse"
+  ]
+ },
+ "RAID_BRAND_GRACE": {
+  "at": "autoload/game_data.gd:8786",
+  "value": 1.0
+ },
+ "RAID_CAST_GAP": {
+  "at": "autoload/game_data.gd:8779",
+  "value": 0.8
+ },
+ "RAID_ENRAGE_DMG": {
+  "at": "autoload/game_data.gd:1237",
+  "value": 1.2
+ },
+ "RAID_FLAT_STEP": {
+  "at": "autoload/game_data.gd:1227",
+  "value": 1.2
+ },
+ "RAID_GENTLE_BOSS_DMG": {
+  "at": "autoload/game_data.gd:8852",
+  "value": 0.8
+ },
+ "RAID_GENTLE_CAST": {
+  "at": "autoload/game_data.gd:8850",
+  "value": 1.25
+ },
+ "RAID_GENTLE_DMG": {
+  "at": "autoload/game_data.gd:8849",
+  "value": 0.6
+ },
+ "RAID_GENTLE_HP": {
+  "at": "autoload/game_data.gd:8851",
+  "value": 0.8
+ },
+ "RAID_HIT_PCT": {
+  "at": "autoload/game_data.gd:8788",
+  "value": 0.1
+ },
+ "RAID_HIT_PCT_DANGER": {
+  "at": "autoload/game_data.gd:8789",
+  "value": 0.03
+ },
+ "RAID_HP_BASE": {
+  "at": "autoload/game_data.gd:1222",
+  "value": 6.75
+ },
+ "RAID_MECH_DMG": {
+  "at": "autoload/game_data.gd:8790",
+  "value": 1.3
+ },
+ "RAID_ORB_SPEED": {
+  "at": "autoload/game_data.gd:8800",
+  "value": 0.8
+ },
+ "RAID_ORB_VULN": {
+  "at": "autoload/game_data.gd:8801",
+  "value": 0.5
+ },
+ "RAID_ORB_VULN_TIME": {
+  "at": "autoload/game_data.gd:8802",
+  "value": 6.0
+ },
+ "RAID_PILLAR_HITS": {
+  "at": "autoload/game_data.gd:8772",
+  "value": 2
+ },
+ "RAID_PLATFORM_RADIUS": {
+  "at": "autoload/game_data.gd:8803",
+  "value": 1.8
+ },
+ "RAID_SHIELD_RADIUS": {
+  "at": "autoload/game_data.gd:8798",
+  "value": 2.3
+ },
+ "RAID_TANK": {
+  "at": "autoload/game_data.gd:1223",
+  "value": 45.0
+ },
+ "RAID_YMIR_CAST_MAX": {
+  "at": "autoload/game_data.gd:8778",
+  "value": 1.5
+ },
+ "RAID_YMIR_CD_MAX": {
+  "at": "autoload/game_data.gd:8784",
+  "value": 2.0
+ },
+ "RAID_YMIR_ENDLESS_STEP": {
+  "at": "autoload/game_data.gd:8774",
+  "value": 15.0
+ },
+ "RAID_YMIR_HERO_CD": {
+  "at": "autoload/game_data.gd:8783",
+  "value": 0.03
+ },
+ "RAID_YMIR_HERO_DMG": {
+  "at": "autoload/game_data.gd:8782",
+  "value": 0.08
+ },
+ "RAID_YMIR_MIN": {
+  "at": "autoload/game_data.gd:8775",
+  "value": 40.0
+ },
+ "RAID_YMIR_MVP_CAST": {
+  "at": "autoload/game_data.gd:8777",
+  "value": 0.02
+ },
+ "RAID_YMIR_MVP_DMG": {
+  "at": "autoload/game_data.gd:8776",
+  "value": 0.05
+ },
+ "RAID_YMIR_TICK_MAX": {
+  "at": "autoload/game_data.gd:8785",
+  "value": 2.0
+ },
+ "RAID_YMIR_TIME": {
+  "at": "autoload/game_data.gd:8773",
+  "value": 40.0
+ },
+ "RAID_YMIR_WARN": {
+  "at": "autoload/game_data.gd:8787",
+  "value": 40.0
+ },
+ "RAID_ZONE_RADIUS": {
+  "at": "autoload/game_data.gd:8799",
+  "value": 2.0
+ },
+ "RANGED_MISS_WALK": {
+  "at": "autoload/game_data.gd:1236",
+  "value": 2
+ },
+ "RANK_STEP": {
+  "at": "autoload/game_data.gd:5892",
+  "value": 180.0
+ },
+ "REACH_MELEE": {
+  "at": "autoload/game_data.gd:3769",
+  "value": 0.15
+ },
+ "REACH_RANGED": {
+  "at": "autoload/game_data.gd:3768",
+  "value": 0.5
+ },
+ "REACH_SUMMON": {
+  "at": "autoload/game_data.gd:3771",
+  "value": 0.5
+ },
+ "REACH_SWEEP": {
+  "at": "autoload/game_data.gd:3770",
+  "value": 0.4
+ },
+ "REBIRTH_CLASS_MAX_LEVEL": {
+  "at": "autoload/game_data.gd:3637",
+  "value": 50
+ },
+ "REBIRTH_FRAGMENTS": {
+  "at": "autoload/game_data.gd:3635",
+  "value": 4
+ },
+ "REBIRTH_LEGEND_SLOTS": {
+  "at": "autoload/game_data.gd:4322",
+  "value": 1
+ },
+ "REBIRTH_LV_MAX": {
+  "at": "autoload/game_data.gd:748",
+  "value": 10
+ },
+ "REBIRTH_LV_RUN_SHARE": {
+  "at": "autoload/game_data.gd:750",
+  "value": 0.24
+ },
+ "REBIRTH_STAT_BONUS": {
+  "at": "autoload/game_data.gd:3639",
+  "value": 2
+ },
+ "RECIPES": {
+  "at": "autoload/game_data.gd:6659",
+  "value": {
+   "aspd": 0.1,
+   "basic_dmg": 0.12,
+   "bleed_dmg": 0.5,
+   "burn_power": 0.5,
+   "cap": 0.75,
+   "counter": 1.5,
+   "crit": 0.04,
+   "crit_chest": 0.03,
+   "crit_chest_cd": 30.0,
+   "dodge": 0.08,
+   "extra_roll": 0.25,
+   "fox_count": 3,
+   "fox_every": 2.0,
+   "fox_range": 7.0,
+   "full_kills": 1500,
+   "glue": 2.0,
+   "haste": 0.06,
+   "heal": 0.15,
+   "heal_power": 0.4,
+   "homun_power": 0.5,
+   "move": 0.05,
+   "per_kill": 1.0,
+   "poison_dmg": 0.5,
+   "push": 16.0,
+   "radius": 3.5,
+   "reflect": 0.3,
+   "skill_dmg": 0.08,
+   "status_time": 0.25,
+   "step": 0.03,
+   "summon_dmg": 0.5,
+   "window": 3.0
+  }
+ },
+ "RECYCLE_AFTER": {
+  "at": "autoload/game_data.gd:7151",
+  "value": 6.0
+ },
+ "RECYCLE_DIST": {
+  "at": "autoload/game_data.gd:7150",
+  "value": 34.0
+ },
+ "REFINE_AUTO_MIN": {
+  "at": "autoload/game_data.gd:4477",
+  "value": 0.5
+ },
+ "REFINE_FEE": {
+  "at": "autoload/game_data.gd:4478",
+  "value": {
+   "armor": 500,
+   "w1": 100,
+   "w2": 300,
+   "w3": 600,
+   "w4": 1000
+  }
+ },
+ "REFINE_FEE_GROWTH": {
+  "at": "autoload/game_data.gd:4481",
+  "value": 1.4
+ },
+ "REFINE_FEE_MULT": {
+  "at": "autoload/game_data.gd:4480",
+  "value": 5.0
+ },
+ "REFINE_OVER_DMG": {
+  "at": "autoload/game_data.gd:6051",
+  "value": 0.05
+ },
+ "REFINE_PROTECT_MULT": {
+  "at": "autoload/game_data.gd:4479",
+  "value": 5.0
+ },
+ "REFINE_RICH_FROM": {
+  "at": "autoload/game_data.gd:4475",
+  "value": 7
+ },
+ "REFINE_SAFE": {
+  "at": "autoload/game_data.gd:6050",
+  "value": {
+   "armor": 4,
+   "weapon": 7
+  }
+ },
+ "REFINE_SLOW_GROWTH": {
+  "at": "autoload/game_data.gd:6049",
+  "value": {
+   "crit_dmg": 0.3333333333333333
+  }
+ },
+ "REFINE_STAT_STEP": {
+  "at": "autoload/game_data.gd:6048",
+  "value": 0.15
+ },
+ "REFLECT_OVER_SOFT": {
+  "at": "autoload/game_data.gd:3796",
+  "value": 8.0
+ },
+ "REGIONS": {
+  "at": "autoload/game_data.gd:7622",
+  "value": {
+   "min_danger": 13
+  }
+ },
+ "REROLL_REFILL_EVERY": {
+  "at": "autoload/game_data.gd:4489",
+  "value": 50
+ },
+ "REROLL_REFILL_FROM": {
+  "at": "autoload/game_data.gd:4488",
+  "value": 100
+ },
+ "ROGUE_JOBS": {
+  "at": "autoload/game_data.gd:1454",
+  "value": [
+   "rogue",
+   "stalker"
+  ]
+ },
+ "RO_STAT_PER_PICK": {
+  "at": "autoload/game_data.gd:3628",
+  "value": 6
+ },
+ "RUNNER": {
+  "at": "autoload/game_data.gd:6852",
+  "value": {
+   "box": 0.18,
+   "catch_coins": 14,
+   "catch_zeny": 2000,
+   "chance": 0.06,
+   "check": 30.0,
+   "drop_share": 0.06,
+   "from": 70.0,
+   "life": 40.0,
+   "min_hp": 400.0,
+   "scale": 2.1,
+   "speed": 0.78,
+   "tank": 13.0,
+   "zeny": 90
+  }
+ },
+ "RUN_FAV_MAX": {
+  "at": "autoload/game_data.gd:4505",
+  "value": 2
+ },
+ "RUN_FAV_WEIGHT": {
+  "at": "autoload/game_data.gd:4506",
+  "value": 2.0
+ },
+ "SAGE_DOUBLE_COPIED": {
+  "at": "autoload/game_data.gd:3663",
+  "value": 0.5
+ },
+ "SAGE_DOUBLE_PROF": {
+  "at": "autoload/game_data.gd:1325",
+  "value": 1.5
+ },
+ "SAGE_DOUBLE_SKILLS": {
+  "at": "autoload/game_data.gd:1324",
+  "value": [
+   "fire_bolt",
+   "cold_bolt",
+   "frost_diver",
+   "earth_spike",
+   "heavens_drive",
+   "thunder_storm",
+   "spider_web"
+  ]
+ },
+ "SAGE_UPGRADES": {
+  "at": "autoload/game_data.gd:4490",
+  "value": {
+   "cost": 4000,
+   "max": 5,
+   "per_level": 200
+  }
+ },
+ "SATAN_LEGEND_CHANCE": {
+  "at": "autoload/game_data.gd:1368",
+  "value": 0.06
+ },
+ "SEA_WAVE_RADIUS": {
+  "at": "autoload/game_data.gd:1512",
+  "value": 3.2
+ },
+ "SEP_BACK_CUT": {
+  "at": "autoload/game_data.gd:1234",
+  "value": 0.85
+ },
+ "SEP_MAX_SHARE": {
+  "at": "autoload/game_data.gd:1235",
+  "value": 1.2
+ },
+ "SETS": {
+  "at": "autoload/game_data.gd:5893",
+  "value": {
+   "armor": 3.0,
+   "aspd": 0.06,
+   "bleed_at": 1.0,
+   "buff_power": 0.5,
+   "burn_power": 0.6,
+   "crit": 0.06,
+   "dmg": 0.4,
+   "dodge": 0.05,
+   "falcon_dmg": 0.5,
+   "haste": 0.06,
+   "hit_proc": 0.5,
+   "homun_power": 0.75,
+   "max_hp_pct": 0.2,
+   "move": 0.08,
+   "poison_growth": 0.02,
+   "proc_dmg": 0.5,
+   "regen": 1.5,
+   "skill_dmg": 0.12,
+   "stagger_hit": 0.4,
+   "status_time": 0.5,
+   "summon_count": 1.0,
+   "summon_dmg": 0.75,
+   "thor_bolt": 6.0,
+   "wing_fill": 0.25
+  }
+ },
+ "SHADOW_ABSORB_CUT": {
+  "at": "autoload/game_data.gd:8873",
+  "value": 0.5
+ },
+ "SHADOW_ABSORB_MAX": {
+  "at": "autoload/game_data.gd:8872",
+  "value": 0.25
+ },
+ "SHADOW_STRIKE": {
+  "at": "autoload/game_data.gd:8871",
+  "value": 0.2
+ },
+ "SHARP_LENGTH_MAX": {
+  "at": "autoload/game_data.gd:6912",
+  "value": 30.0
+ },
+ "SHARP_TRAP_MULT": {
+  "at": "autoload/game_data.gd:6913",
+  "value": 2.0
+ },
+ "SHIELD_BURST_RADIUS": {
+  "at": "autoload/game_data.gd:8886",
+  "value": 5.0
+ },
+ "SHIELD_CLASSES": {
+  "at": "autoload/game_data.gd:4608",
+  "value": [
+   "swordsman",
+   "mage",
+   "thief",
+   "acolyte",
+   "merchant",
+   "super_novice",
+   "doram",
+   "taekwon"
+  ]
+ },
+ "SHIELD_NO_JOBS": {
+  "at": "autoload/game_data.gd:4738",
+  "value": [
+   "blacksmith",
+   "whitesmith"
+  ]
+ },
+ "SHIELD_RANK_DMG": {
+  "at": "autoload/game_data.gd:4741",
+  "value": 0.15
+ },
+ "SHIELD_X": {
+  "at": "autoload/game_data.gd:8878",
+  "value": {
+   "burst": 1.5,
+   "heal": 0.1,
+   "hit_proc": 1.0,
+   "reflect": 1.0
+  }
+ },
+ "SHRINK_SIZE": {
+  "at": "autoload/game_data.gd:1351",
+  "value": 0.55
+ },
+ "SIGNUM_UNDEAD": {
+  "at": "autoload/game_data.gd:3501",
+  "value": 2.0
+ },
+ "SKILL_BURST_DMG": {
+  "at": "autoload/game_data.gd:5843",
+  "value": 0.6
+ },
+ "SKILL_BURST_RADIUS": {
+  "at": "autoload/game_data.gd:5842",
+  "value": 1.6
+ },
+ "SKILL_DMG_MULT": {
+  "at": "autoload/game_data.gd:3657",
+  "value": 0.5
+ },
+ "SKILL_POWERS": {
+  "at": "autoload/game_data.gd:6983",
+  "value": {
+   "armor": 4.0,
+   "aspd": 0.2,
+   "crit": 0.12,
+   "dmg": 0.15,
+   "haste": 0.25,
+   "loot": 0.3,
+   "move": 0.2,
+   "regen": 3.0
+  }
+ },
+ "SKILL_SCALE": {
+  "at": "autoload/game_data.gd:3686",
+  "value": {
+   "int": 0.5,
+   "str": 0.5
+  }
+ },
+ "SLEEP_CRIT_DMG": {
+  "at": "autoload/game_data.gd:3481",
+  "value": 0.6
+ },
+ "SLEEP_HITS": {
+  "at": "autoload/game_data.gd:3480",
+  "value": 3
+ },
+ "SMALL_CHEST_CHANCE": {
+  "at": "autoload/game_data.gd:6778",
+  "value": 0.0015
+ },
+ "SMALL_CHEST_ZENY": {
+  "at": "autoload/game_data.gd:6779",
+  "value": 25
+ },
+ "SMITH_REFINE_LUCK": {
+  "at": "autoload/game_data.gd:1438",
+  "value": 0.15
+ },
+ "SN_CART_SKILLS": {
+  "at": "autoload/game_data.gd:661",
+  "value": [
+   "cart_revolution",
+   "pushcart"
+  ]
+ },
+ "SN_CLASSES": {
+  "at": "autoload/game_data.gd:658",
+  "value": [
+   "swordsman",
+   "mage",
+   "archer",
+   "thief",
+   "acolyte",
+   "merchant",
+   "gunslinger",
+   "ninja",
+   "taekwon"
+  ]
+ },
+ "SN_MULT_FIELDS": {
+  "at": "autoload/game_data.gd:687",
+  "value": [
+   "dmg",
+   "basic_dmg",
+   "skill_dmg",
+   "crit_dmg",
+   "double",
+   "kick_fury",
+   "vs_boss",
+   "throw_dmg",
+   "arrow_dmg",
+   "aura_blade",
+   "melt"
+  ]
+ },
+ "SN_MULT_MAX": {
+  "at": "autoload/game_data.gd:686",
+  "value": 2
+ },
+ "SOCKET_MAX_EXTRA": {
+  "at": "autoload/game_data.gd:6380",
+  "value": 1
+ },
+ "SOCKET_MAX_LEGENDARY": {
+  "at": "autoload/game_data.gd:6381",
+  "value": 2
+ },
+ "SOLITUDE_FREE_TYPES": {
+  "at": "autoload/game_data.gd:4598",
+  "value": [
+   "buff",
+   "heal",
+   "shield",
+   "steal",
+   "mirror",
+   "lex",
+   "signum",
+   "fury",
+   "mild_wind",
+   "steel_body",
+   "union",
+   "sacrifice",
+   "heat"
+  ]
+ },
+ "SONG_AURAS": {
+  "at": "autoload/game_data.gd:1462",
+  "value": {
+   "spin": 1.6
+  }
+ },
+ "SONG_LINGER": {
+  "at": "autoload/game_data.gd:1460",
+  "value": 3.0
+ },
+ "SONG_ORDER": {
+  "at": "autoload/game_data.gd:1461",
+  "value": [
+   "dissonance",
+   "poem_of_bragi",
+   "assassin_cross_sunset",
+   "service_for_you",
+   "scream"
+  ]
+ },
+ "SONG_PARTY_RANGE": {
+  "at": "autoload/game_data.gd:1459",
+  "value": 6.0
+ },
+ "SOUL_BOND_DMG": {
+  "at": "autoload/game_data.gd:1349",
+  "value": 0.03
+ },
+ "SOUL_BOND_MAX": {
+  "at": "autoload/game_data.gd:1347",
+  "value": 10
+ },
+ "SOUL_COMBO_GAP": {
+  "at": "autoload/game_data.gd:1396",
+  "value": 0.5
+ },
+ "SOUL_COMBO_MULT": {
+  "at": "autoload/game_data.gd:1395",
+  "value": 0.6
+ },
+ "SOUL_LINK_RANGE": {
+  "at": "autoload/game_data.gd:1346",
+  "value": 8.0
+ },
+ "SOUL_POSSESS_DMG": {
+  "at": "autoload/game_data.gd:1398",
+  "value": 0.25
+ },
+ "SOUL_POSSESS_TIME": {
+  "at": "autoload/game_data.gd:1397",
+  "value": 3.0
+ },
+ "SOUL_SPIRITS": {
+  "at": "autoload/game_data.gd:1344",
+  "value": [
+   "knight",
+   "wizard",
+   "priest",
+   "hunter",
+   "assassin",
+   "monk",
+   "crusader",
+   "sage",
+   "rogue",
+   "blacksmith",
+   "alchemist",
+   "bard",
+   "star"
+  ]
+ },
+ "SOUL_SPIRIT_DIM": {
+  "at": "autoload/game_data.gd:1348",
+  "value": 0.6
+ },
+ "SPEAR_LANCE": {
+  "at": "autoload/game_data.gd:3745",
+  "value": 1.2
+ },
+ "SPECIAL_KINDS": {
+  "at": "autoload/game_data.gd:6786",
+  "value": {
+   "dmg": 1.5,
+   "hp": 6.0,
+   "scale": 2.0,
+   "speed": 1.0,
+   "w": 0.0
+  }
+ },
+ "SPECIAL_SPEED_MAX": {
+  "at": "autoload/game_data.gd:6785",
+  "value": 6.5
+ },
+ "SPHERE_ASPD": {
+  "at": "autoload/game_data.gd:6064",
+  "value": 0.02
+ },
+ "SPHERE_GAIN_CD": {
+  "at": "autoload/game_data.gd:6063",
+  "value": 0.35
+ },
+ "SPHERE_HITS": {
+  "at": "autoload/game_data.gd:6062",
+  "value": 14.0
+ },
+ "SPLASH_FX_GAP": {
+  "at": "autoload/game_data.gd:6908",
+  "value": 0.18
+ },
+ "STAGES": {
+  "at": "autoload/game_data.gd:7551",
+  "value": {
+   "dmg_mult": 2.15,
+   "hp_mult": 3.35,
+   "mvp_time": 650.0,
+   "rate_mult": 1.4,
+   "tier": 10
+  }
+ },
+ "STANCE_BEAT": {
+  "at": "autoload/game_data.gd:1339",
+  "value": 0.16
+ },
+ "STANCE_REST": {
+  "at": "autoload/game_data.gd:1340",
+  "value": 0.15
+ },
+ "START_EXCLUDED_TYPES": {
+  "at": "autoload/game_data.gd:3502",
+  "value": [
+   "passive",
+   "shield",
+   "heal",
+   "buff",
+   "steal"
+  ]
+ },
+ "STAR_CRUMB_FESTIVAL": {
+  "at": "autoload/game_data.gd:4380",
+  "value": 0.02
+ },
+ "STAR_CRUMB_HELL": {
+  "at": "autoload/game_data.gd:4375",
+  "value": 7.5e-05
+ },
+ "STAR_CRUMB_HELL_FROM": {
+  "at": "autoload/game_data.gd:4374",
+  "value": 10
+ },
+ "STAR_CRUMB_HELL_STEP": {
+  "at": "autoload/game_data.gd:4376",
+  "value": 4e-05
+ },
+ "STAR_CRUMB_KILL": {
+  "at": "autoload/game_data.gd:4372",
+  "value": 0.00085
+ },
+ "STAR_CRUMB_MVP": {
+  "at": "autoload/game_data.gd:4373",
+  "value": 0.035
+ },
+ "STAR_CRUMB_OATH_STEP": {
+  "at": "autoload/game_data.gd:4377",
+  "value": 1.5e-05
+ },
+ "STATUS_MAX_TIME": {
+  "at": "autoload/game_data.gd:3479",
+  "value": 4.0
+ },
+ "STATUS_RESIST_TIME": {
+  "at": "autoload/game_data.gd:3496",
+  "value": 3.0
+ },
+ "STATUS_SHATTER": {
+  "at": "autoload/game_data.gd:3500",
+  "value": 1.3
+ },
+ "STAT_HARD_CAP": {
+  "at": "autoload/game_data.gd:3743",
+  "value": 999
+ },
+ "STAT_RESET_COST": {
+  "at": "autoload/game_data.gd:743",
+  "value": 400
+ },
+ "STEEL_GUARD_MAX": {
+  "at": "autoload/game_data.gd:3714",
+  "value": 0.75
+ },
+ "STEEL_HIT_PROC": {
+  "at": "autoload/game_data.gd:3827",
+  "value": 1.0
+ },
+ "STEEL_MIN_SPHERES": {
+  "at": "autoload/game_data.gd:3832",
+  "value": 3
+ },
+ "STEEL_PER_SPHERE": {
+  "at": "autoload/game_data.gd:3833",
+  "value": 0.8
+ },
+ "STILL_SKILLS": {
+  "at": "autoload/game_data.gd:1334",
+  "value": [
+   "heat_barrel"
+  ]
+ },
+ "STORAGE_BASE": {
+  "at": "autoload/game_data.gd:4318",
+  "value": 20
+ },
+ "STORAGE_PER_LEVEL": {
+  "at": "autoload/game_data.gd:4319",
+  "value": 10
+ },
+ "STORM_BOLTS": {
+  "at": "autoload/game_data.gd:7818",
+  "value": 3
+ },
+ "STORM_CAST": {
+  "at": "autoload/game_data.gd:7820",
+  "value": 0.9
+ },
+ "STORM_EVERY": {
+  "at": "autoload/game_data.gd:7817",
+  "value": 12.0
+ },
+ "STORM_FROM": {
+  "at": "autoload/game_data.gd:7816",
+  "value": 10
+ },
+ "STORM_GAP": {
+  "at": "autoload/game_data.gd:7819",
+  "value": 0.55
+ },
+ "STORM_PCT": {
+  "at": "autoload/game_data.gd:7822",
+  "value": 0.08
+ },
+ "STORM_SIZE": {
+  "at": "autoload/game_data.gd:7821",
+  "value": 1.5
+ },
+ "STR_DMG": {
+  "at": "autoload/game_data.gd:3655",
+  "value": 0.07
+ },
+ "SUMMON_ASPD_MIN": {
+  "at": "autoload/game_data.gd:3842",
+  "value": 0.6
+ },
+ "SUMMON_BOSS_DMG": {
+  "at": "autoload/game_data.gd:3845",
+  "value": 0.5
+ },
+ "SUMMON_LEECH_PER_S": {
+  "at": "autoload/game_data.gd:3850",
+  "value": 5.0
+ },
+ "SUMMON_MOVE_MAX": {
+  "at": "autoload/game_data.gd:3843",
+  "value": 2.0
+ },
+ "SUMMON_OVERFLOW_POW": {
+  "at": "autoload/game_data.gd:3846",
+  "value": 0.35
+ },
+ "SUMMON_POWER": {
+  "at": "autoload/game_data.gd:3841",
+  "value": 1.5
+ },
+ "SUMMON_RANGE": {
+  "at": "autoload/game_data.gd:3836",
+  "value": 7.0
+ },
+ "SUMMON_SHOT_SPEED": {
+  "at": "autoload/game_data.gd:3840",
+  "value": 22.0
+ },
+ "SUMMON_TAGS": {
+  "at": "autoload/game_data.gd:3851",
+  "value": [
+   "bio_cannibalize",
+   "bio_cannibalize_x",
+   "picky_peck",
+   "picky_peck_x",
+   "scar_of_tarou",
+   "scar_of_tarou_x",
+   "arclouse_dash",
+   "arclouse_dash_x",
+   "lunatic_carrot_beat",
+   "lunatic_carrot_beat_x"
+  ]
+ },
+ "SUPPORT_TYPES": {
+  "at": "autoload/game_data.gd:3729",
+  "value": [
+   "buff",
+   "heal",
+   "shield"
+  ]
+ },
+ "SURVIVE_CD": {
+  "at": "autoload/game_data.gd:3789",
+  "value": 4.0
+ },
+ "SURVIVE_FROM": {
+  "at": "autoload/game_data.gd:3786",
+  "value": 0.5
+ },
+ "SURVIVE_GRACE": {
+  "at": "autoload/game_data.gd:3788",
+  "value": 0.8
+ },
+ "SURVIVE_HP": {
+  "at": "autoload/game_data.gd:3787",
+  "value": 0.01
+ },
+ "SWING_SOFT_FROM": {
+  "at": "autoload/game_data.gd:3624",
+  "value": 20.0
+ },
+ "SWING_SOFT_POW": {
+  "at": "autoload/game_data.gd:3625",
+  "value": 0.7
+ },
+ "TAROT_CARDS": {
+  "at": "autoload/game_data.gd:1474",
+  "value": {
+   "w": 6.0
+  }
+ },
+ "TAROT_CONFUSE": {
+  "at": "autoload/game_data.gd:1486",
+  "value": 4.0
+ },
+ "TAROT_DEVIL_DMG": {
+  "at": "autoload/game_data.gd:1487",
+  "value": 2.0
+ },
+ "TAROT_DEVIL_FRAIL": {
+  "at": "autoload/game_data.gd:1488",
+  "value": 0.3
+ },
+ "TAROT_DEVIL_TIME": {
+  "at": "autoload/game_data.gd:1489",
+  "value": 6.0
+ },
+ "TAROT_FREEZE": {
+  "at": "autoload/game_data.gd:1483",
+  "value": 2.5
+ },
+ "TAROT_REACH": {
+  "at": "autoload/game_data.gd:1482",
+  "value": 6.0
+ },
+ "TAROT_SUN_TIME": {
+  "at": "autoload/game_data.gd:1490",
+  "value": 6.0
+ },
+ "TAROT_TOWER_AREA": {
+  "at": "autoload/game_data.gd:1485",
+  "value": 2.6
+ },
+ "TAROT_TOWER_DMG": {
+  "at": "autoload/game_data.gd:1484",
+  "value": 5.0
+ },
+ "TAUNT_BOSS": {
+  "at": "autoload/game_data.gd:3810",
+  "value": 0.75
+ },
+ "TEMPER_BOSS": {
+  "at": "autoload/game_data.gd:1423",
+  "value": 12.0
+ },
+ "TEMPER_ELEMENTS": {
+  "at": "autoload/game_data.gd:1421",
+  "value": [
+   "fire",
+   "water",
+   "wind",
+   "earth"
+  ]
+ },
+ "TEMPER_ELITE": {
+  "at": "autoload/game_data.gd:1424",
+  "value": 3.0
+ },
+ "TEMPER_RANGE": {
+  "at": "autoload/game_data.gd:1422",
+  "value": 16.0
+ },
+ "TEMPER_TIME": {
+  "at": "autoload/game_data.gd:1420",
+  "value": 20.0
+ },
+ "THOR_MAX": {
+  "at": "autoload/game_data.gd:7075",
+  "value": 40
+ },
+ "THOR_STACK": {
+  "at": "autoload/game_data.gd:7074",
+  "value": 0.01
+ },
+ "THOR_TIME": {
+  "at": "autoload/game_data.gd:7076",
+  "value": 6.0
+ },
+ "THROWN_BIG_DRAWN": {
+  "at": "autoload/game_data.gd:3762",
+  "value": 14
+ },
+ "TITLES": {
+  "at": "autoload/game_data.gd:6191",
+  "value": {
+   "goal": 25,
+   "icon_scale": 0.85
+  }
+ },
+ "TITLE_BARE_HELL": {
+  "at": "autoload/game_data.gd:6260",
+  "value": 8
+ },
+ "TITLE_BREAKS": {
+  "at": "autoload/game_data.gd:6262",
+  "value": 8
+ },
+ "TITLE_CLOSE_HP": {
+  "at": "autoload/game_data.gd:6263",
+  "value": 0.01
+ },
+ "TITLE_EMPERIUMS": {
+  "at": "autoload/game_data.gd:6261",
+  "value": 70
+ },
+ "TITLE_FAST": {
+  "at": "autoload/game_data.gd:6259",
+  "value": 540.0
+ },
+ "TITLE_HELL": {
+  "at": "autoload/game_data.gd:6257",
+  "value": 10
+ },
+ "TITLE_HELL_TOP": {
+  "at": "autoload/game_data.gd:6258",
+  "value": 15
+ },
+ "TITLE_PHOENIX_FALLS": {
+  "at": "autoload/game_data.gd:6264",
+  "value": 3
+ },
+ "TOGGLE_SKILLS": {
+  "at": "autoload/game_data.gd:1332",
+  "value": [
+   "flying_kick",
+   "asura_strike",
+   "back_stab",
+   "shadow_slash",
+   "charge_attack"
+  ]
+ },
+ "TOUCH_EVERY": {
+  "at": "autoload/game_data.gd:3829",
+  "value": 1.5
+ },
+ "TOWER_AMBUSH_STUCK": {
+  "at": "autoload/game_data.gd:125",
+  "value": 30.0
+ },
+ "TOWER_AMBUSH_WAVES": {
+  "at": "autoload/game_data.gd:123",
+  "value": 3
+ },
+ "TOWER_AMBUSH_WAVE_TIME": {
+  "at": "autoload/game_data.gd:124",
+  "value": 14.0
+ },
+ "TOWER_BLESSINGS": {
+  "at": "autoload/game_data.gd:337",
+  "value": {
+   "armor": 2.0,
+   "crit": 0.05
+  }
+ },
+ "TOWER_BLESS_FLOOR": {
+  "at": "autoload/game_data.gd:336",
+  "value": 5
+ },
+ "TOWER_BOSS_FLOOR_TIME": {
+  "at": "autoload/game_data.gd:22",
+  "value": 15.0
+ },
+ "TOWER_BUILD_MIN_LEVEL": {
+  "at": "autoload/game_data.gd:40",
+  "value": 20
+ },
+ "TOWER_CAMP_LINES": {
+  "at": "autoload/game_data.gd:264",
+  "value": [
+   "\u00a1Uf, un respiro! Si\u00e9ntate un momento, que yo vigilo.",
+   "Diez pisos m\u00e1s... \u00a1vas mucho mejor de lo que pensaba!",
+   "Bebe algo, revisa tu equipo. Arriba no esperan.",
+   "Desde aqu\u00ed ya se ve m\u00e1s cielo que suelo. \u00bfSeguimos?"
+  ]
+ },
+ "TOWER_CAMP_REACH": {
+  "at": "autoload/game_data.gd:38",
+  "value": 2.2
+ },
+ "TOWER_CARRY_COLLECT": {
+  "at": "autoload/game_data.gd:3489",
+  "value": [
+   "xp",
+   "loot",
+   "ore",
+   "card",
+   "tame"
+  ]
+ },
+ "TOWER_CROWD": {
+  "at": "autoload/game_data.gd:26",
+  "value": 32
+ },
+ "TOWER_CROWD_MAX": {
+  "at": "autoload/game_data.gd:27",
+  "value": 80
+ },
+ "TOWER_CYCLE_CROWD": {
+  "at": "autoload/game_data.gd:322",
+  "value": 8
+ },
+ "TOWER_CYCLE_SPEED": {
+  "at": "autoload/game_data.gd:321",
+  "value": 0.1
+ },
+ "TOWER_DMG_STEP": {
+  "at": "autoload/game_data.gd:23",
+  "value": 1.035
+ },
+ "TOWER_DUEL_HP": {
+  "at": "autoload/game_data.gd:239",
+  "value": 0.4
+ },
+ "TOWER_EMPERIUM_CHECKS": {
+  "at": "autoload/game_data.gd:138",
+  "value": 5
+ },
+ "TOWER_EMPERIUM_DPS": {
+  "at": "autoload/game_data.gd:136",
+  "value": 7.0
+ },
+ "TOWER_EMPERIUM_GROW": {
+  "at": "autoload/game_data.gd:137",
+  "value": 1.7
+ },
+ "TOWER_EMPERIUM_TIME": {
+  "at": "autoload/game_data.gd:135",
+  "value": 10.0
+ },
+ "TOWER_EVENT_AT": {
+  "at": "autoload/game_data.gd:117",
+  "value": 5
+ },
+ "TOWER_EVENT_FROM": {
+  "at": "autoload/game_data.gd:118",
+  "value": 5
+ },
+ "TOWER_EVENT_SIGN": {
+  "at": "autoload/game_data.gd:122",
+  "value": 2.0
+ },
+ "TOWER_FACE_CHANCE": {
+  "at": "autoload/game_data.gd:347",
+  "value": 0.12
+ },
+ "TOWER_FACE_LEGEND": {
+  "at": "autoload/game_data.gd:349",
+  "value": 0.025
+ },
+ "TOWER_FACE_LEGEND_FROM": {
+  "at": "autoload/game_data.gd:352",
+  "value": 21
+ },
+ "TOWER_FACE_LEGEND_MAX": {
+  "at": "autoload/game_data.gd:351",
+  "value": 0.22
+ },
+ "TOWER_FACE_LEGEND_STEP": {
+  "at": "autoload/game_data.gd:350",
+  "value": 0.0025
+ },
+ "TOWER_FACE_STEP": {
+  "at": "autoload/game_data.gd:348",
+  "value": 0.003
+ },
+ "TOWER_FLOORS": {
+  "at": "autoload/game_data.gd:16",
+  "value": 100
+ },
+ "TOWER_FLOOR_DMG": {
+  "at": "autoload/game_data.gd:45",
+  "value": 1.02
+ },
+ "TOWER_FLOOR_TIME": {
+  "at": "autoload/game_data.gd:21",
+  "value": 5.0
+ },
+ "TOWER_GATE": {
+  "at": "autoload/game_data.gd:6",
+  "value": {
+   "dir": 0,
+   "radius": 40.0
+  }
+ },
+ "TOWER_GEAR_TOP": {
+  "at": "autoload/game_data.gd:17",
+  "value": 200
+ },
+ "TOWER_HP_STEP": {
+  "at": "autoload/game_data.gd:20",
+  "value": 1.06
+ },
+ "TOWER_KILLS": {
+  "at": "autoload/game_data.gd:18",
+  "value": 30
+ },
+ "TOWER_KILLS_STEP": {
+  "at": "autoload/game_data.gd:19",
+  "value": 1.0
+ },
+ "TOWER_LIVES_MULT": {
+  "at": "autoload/game_data.gd:353",
+  "value": 2
+ },
+ "TOWER_MVP_DMG_STEP": {
+  "at": "autoload/game_data.gd:320",
+  "value": 1.025
+ },
+ "TOWER_MVP_HP_STEP": {
+  "at": "autoload/game_data.gd:319",
+  "value": 1.035
+ },
+ "TOWER_OPENING": {
+  "at": "autoload/game_data.gd:30",
+  "value": 14
+ },
+ "TOWER_PAST_DOUBLE": {
+  "at": "autoload/game_data.gd:252",
+  "value": 150
+ },
+ "TOWER_PAST_MECH": {
+  "at": "autoload/game_data.gd:247",
+  "value": 0.01
+ },
+ "TOWER_PAST_TRAP_EVERY_MIN": {
+  "at": "autoload/game_data.gd:249",
+  "value": 2.0
+ },
+ "TOWER_PAST_TRAP_EVERY_STEP": {
+  "at": "autoload/game_data.gd:248",
+  "value": 0.015
+ },
+ "TOWER_PAST_TRAP_PCT_MAX": {
+  "at": "autoload/game_data.gd:251",
+  "value": 0.3
+ },
+ "TOWER_PAST_TRAP_PCT_STEP": {
+  "at": "autoload/game_data.gd:250",
+  "value": 0.0014
+ },
+ "TOWER_PAST_TRIPLE": {
+  "at": "autoload/game_data.gd:253",
+  "value": 250
+ },
+ "TOWER_POWER": {
+  "at": "autoload/game_data.gd:44",
+  "value": 0.1
+ },
+ "TOWER_REST": {
+  "at": "autoload/game_data.gd:32",
+  "value": 3.0
+ },
+ "TOWER_REST_HEAL": {
+  "at": "autoload/game_data.gd:39",
+  "value": 0.3
+ },
+ "TOWER_RULES": {
+  "at": "autoload/game_data.gd:324",
+  "value": {
+   "crowd": 0.45,
+   "dmg": 1.4,
+   "elites": 4,
+   "hp": 3.2,
+   "kills": 0.45,
+   "loot": 2.0,
+   "speed": 1.3
+  }
+ },
+ "TOWER_SPAWN_BATCH": {
+  "at": "autoload/game_data.gd:29",
+  "value": 4
+ },
+ "TOWER_SPAWN_EVERY": {
+  "at": "autoload/game_data.gd:28",
+  "value": 0.35
+ },
+ "TOWER_SPEED_MAX": {
+  "at": "autoload/game_data.gd:25",
+  "value": 0.5
+ },
+ "TOWER_SPEED_STEP": {
+  "at": "autoload/game_data.gd:24",
+  "value": 0.004
+ },
+ "TOWER_STAGE": {
+  "at": "autoload/game_data.gd:12",
+  "value": {
+   "tier": 10
+  }
+ },
+ "TOWER_STAIRS_DIST": {
+  "at": "autoload/game_data.gd:33",
+  "value": 5.0
+ },
+ "TOWER_STAIRS_HOLD": {
+  "at": "autoload/game_data.gd:35",
+  "value": 1.5
+ },
+ "TOWER_STAIRS_REACH": {
+  "at": "autoload/game_data.gd:34",
+  "value": 1.4
+ },
+ "TOWER_SURVIVE_TIME": {
+  "at": "autoload/game_data.gd:126",
+  "value": 20.0
+ },
+ "TOWER_TIERS": {
+  "at": "autoload/game_data.gd:14",
+  "value": [
+   "prontera",
+   "culvert",
+   "payon",
+   "pyramid",
+   "orc",
+   "clock_tower",
+   "glast",
+   "niflheim",
+   "thanatos",
+   "biolab"
+  ]
+ },
+ "TOWER_TIER_FLOORS": {
+  "at": "autoload/game_data.gd:15",
+  "value": 10
+ },
+ "TOWER_TRAP_EVERY": {
+  "at": "autoload/game_data.gd:241",
+  "value": 8.0
+ },
+ "TOWER_TRAP_EVERY_MIN": {
+  "at": "autoload/game_data.gd:243",
+  "value": 3.5
+ },
+ "TOWER_TRAP_EVERY_STEP": {
+  "at": "autoload/game_data.gd:242",
+  "value": 0.1
+ },
+ "TOWER_TRAP_FROM": {
+  "at": "autoload/game_data.gd:240",
+  "value": 5
+ },
+ "TOWER_TRAP_PCT": {
+  "at": "autoload/game_data.gd:244",
+  "value": 0.05
+ },
+ "TOWER_TRAP_PCT_MAX": {
+  "at": "autoload/game_data.gd:246",
+  "value": 0.16
+ },
+ "TOWER_TRAP_PCT_STEP": {
+  "at": "autoload/game_data.gd:245",
+  "value": 0.0015
+ },
+ "TOWER_TREASURE_DPS_SECS": {
+  "at": "autoload/game_data.gd:120",
+  "value": 2.5
+ },
+ "TOWER_TREASURE_HITS": {
+  "at": "autoload/game_data.gd:121",
+  "value": 2.0
+ },
+ "TOWER_TREASURE_TIME": {
+  "at": "autoload/game_data.gd:119",
+  "value": 30.0
+ },
+ "TOWER_UP_PAUSE": {
+  "at": "autoload/game_data.gd:37",
+  "value": 1.0
+ },
+ "TOWER_WHEEL_SPINS": {
+  "at": "autoload/game_data.gd:225",
+  "value": 4
+ },
+ "TOWER_WHEEL_TURN_WAIT": {
+  "at": "autoload/game_data.gd:226",
+  "value": 25.0
+ },
+ "TOWER_WIND_TIME": {
+  "at": "autoload/game_data.gd:36",
+  "value": 20.0
+ },
+ "TOWN_BABY": {
+  "at": "autoload/game_data.gd:6265",
+  "value": {
+   "chance": 0.08,
+   "close": 1.6,
+   "gap": 10,
+   "scale": 0.72,
+   "speed": 5.0,
+   "time": 45.0
+  }
+ },
+ "TOWN_WALK_SPEED": {
+  "at": "autoload/game_data.gd:6758",
+  "value": 4.8
+ },
+ "TOY_BONES_EVERY": {
+  "at": "autoload/game_data.gd:7782",
+  "value": 8.0
+ },
+ "TOY_BONES_SHIELD": {
+  "at": "autoload/game_data.gd:7783",
+  "value": 0.06
+ },
+ "TOY_BROKEN_DMG": {
+  "at": "autoload/game_data.gd:7785",
+  "value": 0.03
+ },
+ "TOY_GIFT_STACKS": {
+  "at": "autoload/game_data.gd:7786",
+  "value": 10
+ },
+ "TOY_LAUGH_RADIUS": {
+  "at": "autoload/game_data.gd:7784",
+  "value": 4.0
+ },
+ "TOY_RAIN_DMG": {
+  "at": "autoload/game_data.gd:7778",
+  "value": 6.0
+ },
+ "TOY_RAIN_EVERY": {
+  "at": "autoload/game_data.gd:7777",
+  "value": 4.0
+ },
+ "TOY_RIFT_CHANCE": {
+  "at": "autoload/game_data.gd:7779",
+  "value": 0.15
+ },
+ "TOY_RIFT_DMG": {
+  "at": "autoload/game_data.gd:7780",
+  "value": 5.0
+ },
+ "TOY_RIFT_GAP": {
+  "at": "autoload/game_data.gd:7781",
+  "value": 0.12
+ },
+ "TRAINING_BAG_SPARE": {
+  "at": "autoload/game_data.gd:7119",
+  "value": 16
+ },
+ "TRAINING_DUMMY_HP": {
+  "at": "autoload/game_data.gd:1379",
+  "value": 1000000000000000.0
+ },
+ "TRAINING_GROUP": {
+  "at": "autoload/game_data.gd:1380",
+  "value": 20
+ },
+ "TRAIT_ROLL_CHEAP": {
+  "at": "autoload/game_data.gd:6014",
+  "value": 5
+ },
+ "TRANS_EXTRA_PASSIVES": {
+  "at": "autoload/game_data.gd:3641",
+  "value": 1
+ },
+ "TRANS_EXTRA_SKILLS": {
+  "at": "autoload/game_data.gd:3640",
+  "value": 0
+ },
+ "TRAPPED_TIME": {
+  "at": "autoload/game_data.gd:3485",
+  "value": 4.0
+ },
+ "TRAP_DMG_MULT": {
+  "at": "autoload/game_data.gd:3491",
+  "value": 1.8
+ },
+ "TRAP_LEVEL_SHARE": {
+  "at": "autoload/game_data.gd:3488",
+  "value": 1.0
+ },
+ "TRAP_LIFE": {
+  "at": "autoload/game_data.gd:3482",
+  "value": 20.0
+ },
+ "TRAP_MAX": {
+  "at": "autoload/game_data.gd:3484",
+  "value": 14
+ },
+ "TRAP_TRIGGER": {
+  "at": "autoload/game_data.gd:3483",
+  "value": 0.9
+ },
+ "TWO_HANDED_BONUS": {
+  "at": "autoload/game_data.gd:4694",
+  "value": 0.5
+ },
+ "TWO_HANDED_KINDS": {
+  "at": "autoload/game_data.gd:4611",
+  "value": [
+   "bow",
+   "instrument",
+   "gun",
+   "katar",
+   "huuma",
+   "axe2",
+   "sword2"
+  ]
+ },
+ "ULTRA_CRIT_AT": {
+  "at": "autoload/game_data.gd:3732",
+  "value": 2.5
+ },
+ "ULTRA_CRIT_BONUS": {
+  "at": "autoload/game_data.gd:3733",
+  "value": 1.25
+ },
+ "UNION_DRAIN": {
+  "at": "autoload/game_data.gd:1341",
+  "value": 0.012
+ },
+ "UNIQUE_BOSS_CHANCE": {
+  "at": "autoload/game_data.gd:5610",
+  "value": 0.0012
+ },
+ "UNIQUE_COST_MULT": {
+  "at": "autoload/game_data.gd:5614",
+  "value": 2.0
+ },
+ "UNIQUE_HELL_MULT": {
+  "at": "autoload/game_data.gd:5612",
+  "value": 2.0
+ },
+ "UNIQUE_MVP_CHANCE": {
+  "at": "autoload/game_data.gd:5609",
+  "value": 0.017
+ },
+ "UNIQUE_OWNED_MULT": {
+  "at": "autoload/game_data.gd:5613",
+  "value": 0.2
+ },
+ "UNIQUE_SELL": {
+  "at": "autoload/game_data.gd:5615",
+  "value": 2000
+ },
+ "UPGRADES": {
+  "at": "autoload/game_data.gd:4259",
+  "value": {
+   "cost": 300000,
+   "loot": 0.15,
+   "max": 1
+  }
+ },
+ "UPGRADE_COST_MULT": {
+  "at": "autoload/game_data.gd:8807",
+  "value": 1.4
+ },
+ "UPGRADE_COST_POW": {
+  "at": "autoload/game_data.gd:8806",
+  "value": 1.35
+ },
+ "U_AEGIS_CD": {
+  "at": "autoload/game_data.gd:5803",
+  "value": 1.0
+ },
+ "U_AEGIS_DMG": {
+  "at": "autoload/game_data.gd:5801",
+  "value": 20.0
+ },
+ "U_AEGIS_RADIUS": {
+  "at": "autoload/game_data.gd:5802",
+  "value": 4.5
+ },
+ "U_ANKH_AURA_DMG": {
+  "at": "autoload/game_data.gd:5779",
+  "value": 8.0
+ },
+ "U_ANKH_AURA_EVERY": {
+  "at": "autoload/game_data.gd:5780",
+  "value": 0.5
+ },
+ "U_ANKH_AURA_RADIUS": {
+  "at": "autoload/game_data.gd:5778",
+  "value": 4.0
+ },
+ "U_ANKH_DMG": {
+  "at": "autoload/game_data.gd:5775",
+  "value": 25.0
+ },
+ "U_ANKH_INVULN": {
+  "at": "autoload/game_data.gd:5776",
+  "value": 5.0
+ },
+ "U_ANKH_RADIUS": {
+  "at": "autoload/game_data.gd:5774",
+  "value": 9.0
+ },
+ "U_ANKH_RECHARGE": {
+  "at": "autoload/game_data.gd:5777",
+  "value": 150.0
+ },
+ "U_BASE": {
+  "at": "autoload/game_data.gd:3823",
+  "value": 20.0
+ },
+ "U_BISHOP_CD": {
+  "at": "autoload/game_data.gd:5654",
+  "value": 0.5
+ },
+ "U_BISHOP_HEAL_CAP": {
+  "at": "autoload/game_data.gd:5659",
+  "value": 0.2
+ },
+ "U_BISHOP_MIN": {
+  "at": "autoload/game_data.gd:5657",
+  "value": 6.0
+ },
+ "U_BISHOP_PRAYER": {
+  "at": "autoload/game_data.gd:5656",
+  "value": 3.5
+ },
+ "U_BISHOP_PRAYER_HEAL": {
+  "at": "autoload/game_data.gd:5658",
+  "value": 0.04
+ },
+ "U_BISHOP_RADIUS": {
+  "at": "autoload/game_data.gd:5655",
+  "value": 5.0
+ },
+ "U_BLOOD_CD": {
+  "at": "autoload/game_data.gd:5809",
+  "value": 1.0
+ },
+ "U_BLOOD_DMG": {
+  "at": "autoload/game_data.gd:5804",
+  "value": 4.0
+ },
+ "U_BLOOD_HEAL": {
+  "at": "autoload/game_data.gd:5807",
+  "value": 0.005
+ },
+ "U_BLOOD_HEAL_MAX": {
+  "at": "autoload/game_data.gd:5808",
+  "value": 0.03
+ },
+ "U_BLOOD_RADIUS": {
+  "at": "autoload/game_data.gd:5805",
+  "value": 2.4
+ },
+ "U_BLOOD_TICKS": {
+  "at": "autoload/game_data.gd:5806",
+  "value": 6
+ },
+ "U_BONE_DMG": {
+  "at": "autoload/game_data.gd:5653",
+  "value": 2.4
+ },
+ "U_BONE_MAX": {
+  "at": "autoload/game_data.gd:5651",
+  "value": 8
+ },
+ "U_BONE_TIME": {
+  "at": "autoload/game_data.gd:5652",
+  "value": 15.0
+ },
+ "U_BW_BANDS": {
+  "at": "autoload/game_data.gd:5752",
+  "value": 5
+ },
+ "U_BW_CORE": {
+  "at": "autoload/game_data.gd:5748",
+  "value": 3.0
+ },
+ "U_BW_CORE_MULT": {
+  "at": "autoload/game_data.gd:5749",
+  "value": 1.5
+ },
+ "U_BW_GAP": {
+  "at": "autoload/game_data.gd:5743",
+  "value": 0.15
+ },
+ "U_BW_IDLE": {
+  "at": "autoload/game_data.gd:5744",
+  "value": 2.0
+ },
+ "U_BW_RADIUS": {
+  "at": "autoload/game_data.gd:5746",
+  "value": 6.0
+ },
+ "U_BW_RADIUS_STAGE": {
+  "at": "autoload/game_data.gd:5747",
+  "value": 1.0
+ },
+ "U_BW_STAGES": {
+  "at": "autoload/game_data.gd:5740",
+  "value": 6
+ },
+ "U_BW_STAGGER": {
+  "at": "autoload/game_data.gd:5753",
+  "value": 6.0
+ },
+ "U_BW_WAVE_TIME": {
+  "at": "autoload/game_data.gd:5751",
+  "value": 0.32
+ },
+ "U_BW_WEIGHT": {
+  "at": "autoload/game_data.gd:5742",
+  "value": {
+   "absorb": 2.0,
+   "aegis": 4.0,
+   "evade": 3.0,
+   "guard": 3.0,
+   "hit": 1.0,
+   "lucky": 3.0,
+   "miss": 2.0
+  }
+ },
+ "U_BW_WINDUP": {
+  "at": "autoload/game_data.gd:5750",
+  "value": 0.38
+ },
+ "U_CLONE_AGAIN": {
+  "at": "autoload/game_data.gd:5797",
+  "value": 0.35
+ },
+ "U_CLONE_SKILLS": {
+  "at": "autoload/game_data.gd:5796",
+  "value": [
+   "bowling_bash",
+   "sonic_blow",
+   "cart_termination",
+   "heal",
+   "sharp_shooting",
+   "storm_gust"
+  ]
+ },
+ "U_COMA_BOSS_CD": {
+  "at": "autoload/game_data.gd:5786",
+  "value": 3.0
+ },
+ "U_COMA_BOSS_MULT": {
+  "at": "autoload/game_data.gd:5782",
+  "value": 2.0
+ },
+ "U_COMA_BOSS_TIME": {
+  "at": "autoload/game_data.gd:5785",
+  "value": 4.0
+ },
+ "U_COMA_HIT_MULT": {
+  "at": "autoload/game_data.gd:5783",
+  "value": 8.0
+ },
+ "U_COSMOS_COOLDOWN": {
+  "at": "autoload/game_data.gd:5617",
+  "value": 0.5
+ },
+ "U_COSMOS_DURATION": {
+  "at": "autoload/game_data.gd:5616",
+  "value": 3.0
+ },
+ "U_EX_AIM_DIRS": {
+  "at": "autoload/game_data.gd:5737",
+  "value": 32
+ },
+ "U_EX_AIM_RANGE": {
+  "at": "autoload/game_data.gd:5736",
+  "value": 30.0
+ },
+ "U_EX_BURN": {
+  "at": "autoload/game_data.gd:5724",
+  "value": 0.12
+ },
+ "U_EX_CAST_GAP": {
+  "at": "autoload/game_data.gd:5763",
+  "value": 0.25
+ },
+ "U_EX_FLARE": {
+  "at": "autoload/game_data.gd:5734",
+  "value": 0.07
+ },
+ "U_EX_HALF": {
+  "at": "autoload/game_data.gd:5733",
+  "value": 1.1
+ },
+ "U_EX_HALF_MAX": {
+  "at": "autoload/game_data.gd:5735",
+  "value": 6.0
+ },
+ "U_EX_PEAK_WINDOW": {
+  "at": "autoload/game_data.gd:5764",
+  "value": 0.3
+ },
+ "U_EX_SEGMENT": {
+  "at": "autoload/game_data.gd:5738",
+  "value": 3.5
+ },
+ "U_EX_SPEED": {
+  "at": "autoload/game_data.gd:5731",
+  "value": 70.0
+ },
+ "U_EX_SWORDS": {
+  "at": "autoload/game_data.gd:5762",
+  "value": 24
+ },
+ "U_EX_TRAVEL_MAX": {
+  "at": "autoload/game_data.gd:5732",
+  "value": 0.9
+ },
+ "U_EX_WINDUP": {
+  "at": "autoload/game_data.gd:5730",
+  "value": 0.7
+ },
+ "U_FLY_BROOD_TIME": {
+  "at": "autoload/game_data.gd:5670",
+  "value": 8.0
+ },
+ "U_FLY_DMG": {
+  "at": "autoload/game_data.gd:5665",
+  "value": 3.0
+ },
+ "U_FLY_EVERY": {
+  "at": "autoload/game_data.gd:5667",
+  "value": 0.4
+ },
+ "U_FLY_HEAL": {
+  "at": "autoload/game_data.gd:5668",
+  "value": 0.1
+ },
+ "U_FLY_MAX": {
+  "at": "autoload/game_data.gd:5669",
+  "value": 12
+ },
+ "U_FLY_RADIUS": {
+  "at": "autoload/game_data.gd:5664",
+  "value": 1.8
+ },
+ "U_FLY_REACH": {
+  "at": "autoload/game_data.gd:5666",
+  "value": 6.0
+ },
+ "U_GIFT_CD": {
+  "at": "autoload/game_data.gd:5787",
+  "value": 0.8
+ },
+ "U_GIFT_DMG": {
+  "at": "autoload/game_data.gd:5788",
+  "value": 25.0
+ },
+ "U_GIFT_EVERY": {
+  "at": "autoload/game_data.gd:5789",
+  "value": 3.0
+ },
+ "U_GIFT_HEAL": {
+  "at": "autoload/game_data.gd:5791",
+  "value": 0.01
+ },
+ "U_GIFT_RADIUS": {
+  "at": "autoload/game_data.gd:5790",
+  "value": 2.2
+ },
+ "U_GLOOM_BOSS": {
+  "at": "autoload/game_data.gd:5837",
+  "value": 0.15
+ },
+ "U_GLOOM_EVERY": {
+  "at": "autoload/game_data.gd:5831",
+  "value": 15.0
+ },
+ "U_GLOOM_FIRST": {
+  "at": "autoload/game_data.gd:5830",
+  "value": 4.0
+ },
+ "U_GLOOM_FRAIL": {
+  "at": "autoload/game_data.gd:5836",
+  "value": 0.35
+ },
+ "U_GLOOM_KILL": {
+  "at": "autoload/game_data.gd:5835",
+  "value": 0.5
+ },
+ "U_GLOOM_MAX": {
+  "at": "autoload/game_data.gd:5833",
+  "value": 12.0
+ },
+ "U_GLOOM_RADIUS": {
+  "at": "autoload/game_data.gd:5834",
+  "value": 6.0
+ },
+ "U_GLOOM_TIME": {
+  "at": "autoload/game_data.gd:5832",
+  "value": 6.0
+ },
+ "U_GOLDBUG_CD": {
+  "at": "autoload/game_data.gd:5663",
+  "value": 1.0
+ },
+ "U_GOLDBUG_RADIUS": {
+  "at": "autoload/game_data.gd:5662",
+  "value": 4.0
+ },
+ "U_GOLDBUG_REFLECT": {
+  "at": "autoload/game_data.gd:5660",
+  "value": 3.0
+ },
+ "U_GOLDBUG_WAVE": {
+  "at": "autoload/game_data.gd:5661",
+  "value": 12.0
+ },
+ "U_MAYA_BURST": {
+  "at": "autoload/game_data.gd:5682",
+  "value": 6.0
+ },
+ "U_MAYA_BURST_RADIUS": {
+  "at": "autoload/game_data.gd:5683",
+  "value": 2.5
+ },
+ "U_MAYA_DMG": {
+  "at": "autoload/game_data.gd:5685",
+  "value": 3.0
+ },
+ "U_MAYA_EVERY": {
+  "at": "autoload/game_data.gd:5681",
+  "value": 2.5
+ },
+ "U_MAYA_TIME": {
+  "at": "autoload/game_data.gd:5684",
+  "value": 18.0
+ },
+ "U_MOON_DMG": {
+  "at": "autoload/game_data.gd:5648",
+  "value": 6.0
+ },
+ "U_ORC_MAX": {
+  "at": "autoload/game_data.gd:5649",
+  "value": 0.8
+ },
+ "U_ORC_RADIUS": {
+  "at": "autoload/game_data.gd:5650",
+  "value": 4.5
+ },
+ "U_OV_BURSTS": {
+  "at": "autoload/game_data.gd:5717",
+  "value": 16
+ },
+ "U_OV_GAUGE_H": {
+  "at": "autoload/game_data.gd:5711",
+  "value": 13.0
+ },
+ "U_OV_HITSTOP": {
+  "at": "autoload/game_data.gd:7067",
+  "value": 0.05
+ },
+ "U_OV_HITSTOP_STAGE": {
+  "at": "autoload/game_data.gd:7069",
+  "value": 0.012
+ },
+ "U_OV_LENGTH": {
+  "at": "autoload/game_data.gd:5714",
+  "value": 22.0
+ },
+ "U_OV_LENGTH_MAX": {
+  "at": "autoload/game_data.gd:5715",
+  "value": 500.0
+ },
+ "U_OV_MUZZLE_AHEAD": {
+  "at": "autoload/game_data.gd:5720",
+  "value": 0.55
+ },
+ "U_OV_MUZZLE_UP": {
+  "at": "autoload/game_data.gd:5719",
+  "value": 0.45
+ },
+ "U_OV_NUMBERS": {
+  "at": "autoload/game_data.gd:7068",
+  "value": 2
+ },
+ "U_OV_RANGE": {
+  "at": "autoload/game_data.gd:5713",
+  "value": 18.0
+ },
+ "U_OV_STAGES": {
+  "at": "autoload/game_data.gd:5708",
+  "value": 8
+ },
+ "U_OV_SWING_GAP": {
+  "at": "autoload/game_data.gd:5710",
+  "value": 0.12
+ },
+ "U_OV_WIDTH": {
+  "at": "autoload/game_data.gd:5716",
+  "value": 2.0
+ },
+ "U_OV_WINDUP": {
+  "at": "autoload/game_data.gd:5718",
+  "value": 0.35
+ },
+ "U_OWL_CD": {
+  "at": "autoload/game_data.gd:5696",
+  "value": 0.2
+ },
+ "U_OWL_CHAIN": {
+  "at": "autoload/game_data.gd:5699",
+  "value": 3
+ },
+ "U_OWL_CHAIN_DMG": {
+  "at": "autoload/game_data.gd:5701",
+  "value": 0.75
+ },
+ "U_OWL_CHAIN_RANGE": {
+  "at": "autoload/game_data.gd:5700",
+  "value": 5.0
+ },
+ "U_OWL_HELD": {
+  "at": "autoload/game_data.gd:5697",
+  "value": 0.1
+ },
+ "U_OWL_HELD_MAX": {
+  "at": "autoload/game_data.gd:5698",
+  "value": 20
+ },
+ "U_OWL_LONE": {
+  "at": "autoload/game_data.gd:5702",
+  "value": 2
+ },
+ "U_PLAGUE_DEPTH": {
+  "at": "autoload/game_data.gd:5678",
+  "value": 12
+ },
+ "U_PLAGUE_DMG": {
+  "at": "autoload/game_data.gd:5674",
+  "value": 30.0
+ },
+ "U_PLAGUE_JUMPS": {
+  "at": "autoload/game_data.gd:5673",
+  "value": 3
+ },
+ "U_PLAGUE_MARKS": {
+  "at": "autoload/game_data.gd:5679",
+  "value": 40
+ },
+ "U_PLAGUE_PER_FRAME": {
+  "at": "autoload/game_data.gd:5676",
+  "value": 3
+ },
+ "U_PLAGUE_PER_SEC": {
+  "at": "autoload/game_data.gd:5675",
+  "value": 10.0
+ },
+ "U_PLAGUE_QUEUE": {
+  "at": "autoload/game_data.gd:5677",
+  "value": 20
+ },
+ "U_PLAGUE_REACH": {
+  "at": "autoload/game_data.gd:5672",
+  "value": 5.0
+ },
+ "U_PLAGUE_TIME": {
+  "at": "autoload/game_data.gd:5671",
+  "value": 6.0
+ },
+ "U_QUAKE_DMG": {
+  "at": "autoload/game_data.gd:5632",
+  "value": 3.5
+ },
+ "U_QUAKE_FISSURES": {
+  "at": "autoload/game_data.gd:5638",
+  "value": 4
+ },
+ "U_QUAKE_FISSURE_DMG": {
+  "at": "autoload/game_data.gd:5641",
+  "value": 2.5
+ },
+ "U_QUAKE_FISSURE_LEN": {
+  "at": "autoload/game_data.gd:5639",
+  "value": 7.0
+ },
+ "U_QUAKE_FISSURE_W": {
+  "at": "autoload/game_data.gd:5640",
+  "value": 1.3
+ },
+ "U_QUAKE_FX_GAP": {
+  "at": "autoload/game_data.gd:5633",
+  "value": 0.9
+ },
+ "U_QUAKE_GREAT_FISSURES": {
+  "at": "autoload/game_data.gd:5646",
+  "value": 8
+ },
+ "U_QUAKE_GREAT_K": {
+  "at": "autoload/game_data.gd:5644",
+  "value": 4.0
+ },
+ "U_QUAKE_GREAT_R": {
+  "at": "autoload/game_data.gd:5643",
+  "value": 1.8
+ },
+ "U_QUAKE_GREAT_STUN": {
+  "at": "autoload/game_data.gd:5645",
+  "value": 1.5
+ },
+ "U_QUAKE_LAVA_BURN": {
+  "at": "autoload/game_data.gd:5647",
+  "value": 3.0
+ },
+ "U_QUAKE_RADIUS": {
+  "at": "autoload/game_data.gd:5636",
+  "value": 5.0
+ },
+ "U_QUAKE_RAGE": {
+  "at": "autoload/game_data.gd:5642",
+  "value": 5
+ },
+ "U_QUAKE_STUN": {
+  "at": "autoload/game_data.gd:5637",
+  "value": 0.5
+ },
+ "U_QUEEN_CHARGE": {
+  "at": "autoload/game_data.gd:5686",
+  "value": 20
+ },
+ "U_QUEEN_DMG": {
+  "at": "autoload/game_data.gd:5692",
+  "value": 10.0
+ },
+ "U_QUEEN_HITS": {
+  "at": "autoload/game_data.gd:5693",
+  "value": 40
+ },
+ "U_QUEEN_RADIUS": {
+  "at": "autoload/game_data.gd:5691",
+  "value": 6.0
+ },
+ "U_QUEEN_STEP": {
+  "at": "autoload/game_data.gd:5687",
+  "value": 0.5
+ },
+ "U_QUEEN_STORM": {
+  "at": "autoload/game_data.gd:5689",
+  "value": 3.0
+ },
+ "U_QUEEN_TICK": {
+  "at": "autoload/game_data.gd:5690",
+  "value": 0.25
+ },
+ "U_QUEEN_WIND_GAP": {
+  "at": "autoload/game_data.gd:5688",
+  "value": 0.5
+ },
+ "U_RAIL_CD": {
+  "at": "autoload/game_data.gd:5705",
+  "value": 0.12
+ },
+ "U_RAIL_LENGTH": {
+  "at": "autoload/game_data.gd:5703",
+  "value": 14.0
+ },
+ "U_RAIL_SOUND_CD": {
+  "at": "autoload/game_data.gd:5707",
+  "value": 0.5
+ },
+ "U_RAIL_SPARKS": {
+  "at": "autoload/game_data.gd:5706",
+  "value": 5
+ },
+ "U_RAIL_WIDTH": {
+  "at": "autoload/game_data.gd:5704",
+  "value": 0.9
+ },
+ "U_REAPER_CD": {
+  "at": "autoload/game_data.gd:5794",
+  "value": 3.0
+ },
+ "U_REAPER_DMG": {
+  "at": "autoload/game_data.gd:5793",
+  "value": 22.0
+ },
+ "U_REAPER_RADIUS": {
+  "at": "autoload/game_data.gd:5795",
+  "value": 5.5
+ },
+ "U_SB_BURST": {
+  "at": "autoload/game_data.gd:7059",
+  "value": 2.0
+ },
+ "U_SB_CUTS": {
+  "at": "autoload/game_data.gd:7056",
+  "value": 8
+ },
+ "U_SB_DMG": {
+  "at": "autoload/game_data.gd:7063",
+  "value": 15.0
+ },
+ "U_SB_HITSTOP": {
+  "at": "autoload/game_data.gd:7064",
+  "value": 0.06
+ },
+ "U_SB_MARK_TIME": {
+  "at": "autoload/game_data.gd:7058",
+  "value": 6.0
+ },
+ "U_SB_PER_CAST": {
+  "at": "autoload/game_data.gd:7057",
+  "value": 2
+ },
+ "U_SB_RADIUS": {
+  "at": "autoload/game_data.gd:7062",
+  "value": 3.5
+ },
+ "U_SB_SPREAD": {
+  "at": "autoload/game_data.gd:7061",
+  "value": 0.4
+ },
+ "U_SB_TICKS_MAX": {
+  "at": "autoload/game_data.gd:7060",
+  "value": 60.0
+ },
+ "U_SCYTHE_BOSS_SOULS": {
+  "at": "autoload/game_data.gd:5628",
+  "value": 4
+ },
+ "U_SCYTHE_DMG": {
+  "at": "autoload/game_data.gd:5624",
+  "value": 7.0
+ },
+ "U_SCYTHE_HEAL": {
+  "at": "autoload/game_data.gd:5625",
+  "value": 0.01
+ },
+ "U_SCYTHE_MOON_GAP": {
+  "at": "autoload/game_data.gd:5631",
+  "value": 0.22
+ },
+ "U_SCYTHE_MOON_K": {
+  "at": "autoload/game_data.gd:5630",
+  "value": 2.0
+ },
+ "U_SCYTHE_RADIUS": {
+  "at": "autoload/game_data.gd:5626",
+  "value": 4.5
+ },
+ "U_SCYTHE_SOULS": {
+  "at": "autoload/game_data.gd:5627",
+  "value": 20
+ },
+ "U_SCYTHE_SOUL_DMG": {
+  "at": "autoload/game_data.gd:5629",
+  "value": 0.04
+ },
+ "U_SHATTER_BOSS_CD": {
+  "at": "autoload/game_data.gd:5829",
+  "value": 2.0
+ },
+ "U_SHATTER_CHAIN": {
+  "at": "autoload/game_data.gd:5828",
+  "value": 0.45
+ },
+ "U_SHATTER_DMG": {
+  "at": "autoload/game_data.gd:5826",
+  "value": 7.0
+ },
+ "U_SHATTER_FREEZE": {
+  "at": "autoload/game_data.gd:5823",
+  "value": 0.06
+ },
+ "U_SHATTER_FREEZE_TIME": {
+  "at": "autoload/game_data.gd:5825",
+  "value": 2.0
+ },
+ "U_SHATTER_GAP": {
+  "at": "autoload/game_data.gd:5824",
+  "value": 0.08
+ },
+ "U_SHATTER_RADIUS": {
+  "at": "autoload/game_data.gd:5827",
+  "value": 2.6
+ },
+ "U_SHATTER_WATER": {
+  "at": "autoload/game_data.gd:5822",
+  "value": 0.2
+ },
+ "U_SOUL_DMG": {
+  "at": "autoload/game_data.gd:5792",
+  "value": 0.03
+ },
+ "U_SPEAR_DMG": {
+  "at": "autoload/game_data.gd:5810",
+  "value": 16.0
+ },
+ "U_SPEAR_RADIUS": {
+  "at": "autoload/game_data.gd:5811",
+  "value": 2.6
+ },
+ "U_TIGER_CD": {
+  "at": "autoload/game_data.gd:5765",
+  "value": 0.5
+ },
+ "U_TIGER_ENDURE": {
+  "at": "autoload/game_data.gd:5770",
+  "value": 0.15
+ },
+ "U_TIGER_FURY_DMG": {
+  "at": "autoload/game_data.gd:5768",
+  "value": 0.05
+ },
+ "U_TIGER_FURY_MAX": {
+  "at": "autoload/game_data.gd:5766",
+  "value": 10
+ },
+ "U_TIGER_FURY_TIME": {
+  "at": "autoload/game_data.gd:5767",
+  "value": 6.0
+ },
+ "U_TIGER_ROAR": {
+  "at": "autoload/game_data.gd:5771",
+  "value": 15.0
+ },
+ "U_TIGER_ROAR_EVERY": {
+  "at": "autoload/game_data.gd:5769",
+  "value": 5
+ },
+ "U_TIGER_ROAR_RADIUS": {
+  "at": "autoload/game_data.gd:5772",
+  "value": 4.5
+ },
+ "U_VOLCANO_BURN": {
+  "at": "autoload/game_data.gd:5815",
+  "value": 4.0
+ },
+ "U_VOLCANO_DMG": {
+  "at": "autoload/game_data.gd:5813",
+  "value": 30.0
+ },
+ "U_VOLCANO_FURY_HEAT": {
+  "at": "autoload/game_data.gd:5821",
+  "value": 2.0
+ },
+ "U_VOLCANO_FURY_TIME": {
+  "at": "autoload/game_data.gd:5819",
+  "value": 6.0
+ },
+ "U_VOLCANO_GAP": {
+  "at": "autoload/game_data.gd:5812",
+  "value": 0.3
+ },
+ "U_VOLCANO_HASTE": {
+  "at": "autoload/game_data.gd:5820",
+  "value": 0.5
+ },
+ "U_VOLCANO_LAVA": {
+  "at": "autoload/game_data.gd:5817",
+  "value": 4.0
+ },
+ "U_VOLCANO_LAVA_DMG": {
+  "at": "autoload/game_data.gd:5818",
+  "value": 3.0
+ },
+ "U_VOLCANO_RADIUS": {
+  "at": "autoload/game_data.gd:5814",
+  "value": 6.0
+ },
+ "U_VOLCANO_TICKS": {
+  "at": "autoload/game_data.gd:5816",
+  "value": 16
+ },
+ "VALHALLA_DMG": {
+  "at": "autoload/game_data.gd:6839",
+  "value": 0.2
+ },
+ "VALHALLA_HP": {
+  "at": "autoload/game_data.gd:6838",
+  "value": 0.2
+ },
+ "VALHALLA_POTION_TIME": {
+  "at": "autoload/game_data.gd:7033",
+  "value": 20.0
+ },
+ "VALHALLA_REGEN": {
+  "at": "autoload/game_data.gd:6836",
+  "value": 0.02
+ },
+ "VALHALLA_REVIVES": {
+  "at": "autoload/game_data.gd:6835",
+  "value": 1
+ },
+ "VALHALLA_TIME": {
+  "at": "autoload/game_data.gd:7032",
+  "value": 5.0
+ },
+ "VALHALLA_XP": {
+  "at": "autoload/game_data.gd:6837",
+  "value": 0.15
+ },
+ "VALKYRIE_LEGEND_CHANCE": {
+  "at": "autoload/game_data.gd:1369",
+  "value": 0.017
+ },
+ "VIT_DMG_CUT": {
+  "at": "autoload/game_data.gd:3723",
+  "value": 0.005
+ },
+ "VIT_DMG_CUT_MAX": {
+  "at": "autoload/game_data.gd:3724",
+  "value": 0.25
+ },
+ "VIT_FLAT_HP": {
+  "at": "autoload/game_data.gd:3720",
+  "value": 50.0
+ },
+ "VIT_HEAL": {
+  "at": "autoload/game_data.gd:3722",
+  "value": 0.03
+ },
+ "VIT_HP_PCT": {
+  "at": "autoload/game_data.gd:3719",
+  "value": 0.03
+ },
+ "VIT_SHIELD": {
+  "at": "autoload/game_data.gd:3721",
+  "value": 0.005
+ },
+ "WB_ARENA_RADIUS": {
+  "at": "autoload/game_data.gd:172",
+  "value": 22.0
+ },
+ "WB_BASE_HP": {
+  "at": "autoload/game_data.gd:161",
+  "value": 5e+21
+ },
+ "WB_CAST_TIME": {
+  "at": "autoload/game_data.gd:153",
+  "value": 0.8
+ },
+ "WB_CHESTS": {
+  "at": "autoload/game_data.gd:176",
+  "value": {
+   "coins": 0.15,
+   "enriched": 1.5,
+   "hd": 0.3,
+   "legend_coin": 0.6,
+   "star_crumb": 1.0
+  }
+ },
+ "WB_DANGER": {
+  "at": "autoload/game_data.gd:162",
+  "value": 25
+ },
+ "WB_DMG_GROWTH": {
+  "at": "autoload/game_data.gd:155",
+  "value": 1.15
+ },
+ "WB_EVERY": {
+  "at": "autoload/game_data.gd:152",
+  "value": 0.65
+ },
+ "WB_FAVOR": {
+  "at": "autoload/game_data.gd:158",
+  "value": 2.0
+ },
+ "WB_GROWTH": {
+  "at": "autoload/game_data.gd:154",
+  "value": 1.5
+ },
+ "WB_LAYERS": {
+  "at": "autoload/game_data.gd:156",
+  "value": 100
+ },
+ "WB_OPENS": {
+  "at": "autoload/game_data.gd:163",
+  "value": 1795392000
+ },
+ "WB_RADIUS": {
+  "at": "autoload/game_data.gd:150",
+  "value": 2.6
+ },
+ "WB_SCALE": {
+  "at": "autoload/game_data.gd:149",
+  "value": 3.0
+ },
+ "WB_SCORE_STEP": {
+  "at": "autoload/game_data.gd:160",
+  "value": 0.1
+ },
+ "WB_SPEED": {
+  "at": "autoload/game_data.gd:151",
+  "value": 1.6
+ },
+ "WB_TIME": {
+  "at": "autoload/game_data.gd:148",
+  "value": 180.0
+ },
+ "WB_UNFAVOR": {
+  "at": "autoload/game_data.gd:159",
+  "value": 0.5
+ },
+ "WB_WEAK": {
+  "at": "autoload/game_data.gd:157",
+  "value": 1.5
+ },
+ "WEAPON_KIND_ATTACK": {
+  "at": "autoload/game_data.gd:4653",
+  "value": {
+   "aspd": 2.0,
+   "dmg": 1.0
+  }
+ },
+ "WEATHER": {
+  "at": "autoload/game_data.gd:284",
+  "value": {
+   "night_k": 1.15
+  }
+ },
+ "WEATHER_DAWN": {
+  "at": "autoload/game_data.gd:273",
+  "value": 20.0
+ },
+ "WEATHER_DAY": {
+  "at": "autoload/game_data.gd:270",
+  "value": 130.0
+ },
+ "WEATHER_DUSK": {
+  "at": "autoload/game_data.gd:271",
+  "value": 25.0
+ },
+ "WEATHER_FADE": {
+  "at": "autoload/game_data.gd:275",
+  "value": 6.0
+ },
+ "WEATHER_GLOW": {
+  "at": "autoload/game_data.gd:281",
+  "value": 0.85
+ },
+ "WEATHER_GLOW_R": {
+  "at": "autoload/game_data.gd:282",
+  "value": 240.0
+ },
+ "WEATHER_GREY": {
+  "at": "autoload/game_data.gd:283",
+  "value": {
+   "clouds": 0.2,
+   "fog": 0.35,
+   "rain": 0.45,
+   "snow": 0.3,
+   "storm": 0.7
+  }
+ },
+ "WEATHER_NIGHT": {
+  "at": "autoload/game_data.gd:272",
+  "value": 70.0
+ },
+ "WEB_ELEMENTS": {
+  "at": "autoload/game_data.gd:1330",
+  "value": [
+   "fire",
+   "water",
+   "earth",
+   "wind"
+  ]
+ },
+ "WEB_FIRE": {
+  "at": "autoload/game_data.gd:1328",
+  "value": 2.0
+ },
+ "WEB_FIRE_TIME": {
+  "at": "autoload/game_data.gd:1329",
+  "value": 6.0
+ },
+ "WEB_HEAT_EVERY": {
+  "at": "autoload/game_data.gd:1299",
+  "value": 0.5
+ },
+ "WIND_STEP_CD": {
+  "at": "autoload/game_data.gd:7077",
+  "value": 0.4
+ },
+ "WING_LEVELS": {
+  "at": "autoload/game_data.gd:5573",
+  "value": [
+   "Tus atributos rinden completos hasta 12",
+   "Aturdimiento del Aguante +1 s",
+   "Cartas de MVP de las alas +15%",
+   "Tus atributos rinden completos hasta 14",
+   "+1 hueco de MVP y creces +50% con Ymir",
+   "Quebrar el Aguante recarga tus habilidades 30%",
+   "Llenas el Aguante un 25% m\u00e1s r\u00e1pido",
+   "Cartas de MVP de las alas +30%",
+   "Jefe aturdido: recibe +20% de tu da\u00f1o",
+   "Tus atributos rinden completos hasta 19"
+  ]
+ },
+ "WING_REFINE_MAX": {
+  "at": "autoload/game_data.gd:5572",
+  "value": 10
+ },
+ "WORLD_FEAT_TITLES": {
+  "at": "autoload/game_data.gd:4300",
+  "value": [
+   "bare_hands",
+   "close_call",
+   "doomed_hel",
+   "bare"
+  ]
+ },
+ "XP_CURVE_STEP": {
+  "at": "autoload/game_data.gd:8859",
+  "value": 40.0
+ },
+ "XP_EARLY_BONUS": {
+  "at": "autoload/game_data.gd:8860",
+  "value": 0.0
+ },
+ "XP_EARLY_UNTIL": {
+  "at": "autoload/game_data.gd:8861",
+  "value": 30
+ },
+ "ZONE_FX_FULL": {
+  "at": "autoload/game_data.gd:1231",
+  "value": 6
+ },
+ "ZONE_FX_MAX": {
+  "at": "autoload/game_data.gd:1233",
+  "value": 20
+ },
+ "ZONE_FX_TILES": {
+  "at": "autoload/game_data.gd:1232",
+  "value": 12
+ },
+ "ZONE_MERGE_DIST": {
+  "at": "autoload/game_data.gd:1327",
+  "value": 0.4
+ },
+ "ZONE_MERGE_TIME": {
+  "at": "autoload/game_data.gd:1326",
+  "value": 1.0
+ },
+ "_SCALE_MAGIC": {
+  "at": "autoload/game_data.gd:3711",
+  "value": {
+   "int": 1.0
+  }
+ },
+ "_SCALE_PHYS": {
+  "at": "autoload/game_data.gd:3710",
+  "value": {
+   "str": 1.0
+  }
+ },
+ "altars.ALTAR_APART": {
+  "at": "core/altars.gd:133",
+  "value": 9.0
+ },
+ "altars.ALTAR_MIN_GAP": {
+  "at": "core/altars.gd:134",
+  "value": 4.6
+ },
+ "boot_guard.SAFE_SECS": {
+  "at": "core/boot_guard.gd:4",
+  "value": 15.0
+ },
+ "bot.DIRS": {
+  "at": "core/bot.gd:3",
+  "value": 16
+ },
+ "bot.LOOK": {
+  "at": "core/bot.gd:4",
+  "value": 2.2
+ },
+ "bot.SENSE": {
+  "at": "core/bot.gd:5",
+  "value": 9.0
+ },
+ "cloud_save.AFTER_RUN": {
+  "at": "core/cloud_save.gd:10",
+  "value": 5.0
+ },
+ "cloud_save.BACKGROUND_GAP": {
+  "at": "core/cloud_save.gd:11",
+  "value": 60.0
+ },
+ "cloud_save.BACKUPS_KEPT": {
+  "at": "core/cloud_save.gd:404",
+  "value": 5
+ },
+ "cloud_save.DEVICE_KEYS": {
+  "at": "core/cloud_save.gd:3",
+  "value": [
+   "music",
+   "sfx",
+   "master",
+   "fullscreen",
+   "vsync",
+   "max_fps",
+   "unfocused_fps",
+   "save_seq",
+   "show_fps",
+   "screen_shake",
+   "no_flash",
+   "weather",
+   "fx_alpha",
+   "fx_alpha_boss",
+   "fx_quality",
+   "num_alpha",
+   "damage_numbers",
+   "mute_unfocused",
+   "camera_turn",
+   "chat_min",
+   "meter_pos",
+   "meter_details_pos",
+   "meter_mode",
+   "feedback_queue",
+   "language",
+   "rlv_backdrop",
+   "hero_hp_bar",
+   "hero_name",
+   "touch_toggle_tip",
+   "window_size",
+   "ui_sharp",
+   "ui_size",
+   "quality",
+   "fsr",
+   "perf_mode",
+   "perf_prev",
+   "fx_alpha_party",
+   "mob_shadows",
+   "rejoin_key"
+  ]
+ },
+ "cloud_save.SENT_KEEP": {
+  "at": "core/cloud_save.gd:302",
+  "value": 8
+ },
+ "cloud_save.SOON": {
+  "at": "core/cloud_save.gd:12",
+  "value": 20.0
+ },
+ "cloud_save.SOON_GAP": {
+  "at": "core/cloud_save.gd:13",
+  "value": 180.0
+ },
+ "cloud_save.START_RETRY": {
+  "at": "core/cloud_save.gd:14",
+  "value": 15.0
+ },
+ "cloud_save.START_TRIES": {
+  "at": "core/cloud_save.gd:15",
+  "value": 6
+ },
+ "cloud_save.SYNC_EVERY": {
+  "at": "core/cloud_save.gd:9",
+  "value": 600.0
+ },
+ "doram.LEASH": {
+  "at": "core/doram.gd:4",
+  "value": 12.0
+ },
+ "doram.LEAVE": {
+  "at": "core/doram.gd:6",
+  "value": 3.0
+ },
+ "doram.MAX_PETS": {
+  "at": "core/doram.gd:3",
+  "value": 14
+ },
+ "doram.SEEK": {
+  "at": "core/doram.gd:5",
+  "value": 9.0
+ },
+ "enemy.RETARGET": {
+  "at": "core/enemy.gd:86",
+  "value": 0.5
+ },
+ "flow_field.BUILD_BUDGET": {
+  "at": "core/flow_field.gd:12",
+  "value": 1400
+ },
+ "flow_field.RADIUS": {
+  "at": "core/flow_field.gd:3",
+  "value": 36
+ },
+ "flow_field.REBUILD_EVERY": {
+  "at": "core/flow_field.gd:4",
+  "value": 0.25
+ },
+ "gamepad.CURSOR_SPEED": {
+  "at": "core/gamepad.gd:4",
+  "value": 820.0
+ },
+ "gamepad.DEAD": {
+  "at": "core/gamepad.gd:3",
+  "value": 0.22
+ },
+ "gamepad.NAV_FIRST": {
+  "at": "core/gamepad.gd:16",
+  "value": 0.38
+ },
+ "gamepad.NAV_REPEAT": {
+  "at": "core/gamepad.gd:17",
+  "value": 0.11
+ },
+ "gamepad.SCROLL_EVERY": {
+  "at": "core/gamepad.gd:7",
+  "value": 0.07
+ },
+ "gamepad.TURN_SPEED": {
+  "at": "core/gamepad.gd:5",
+  "value": 2.4
+ },
+ "gamepad.ZOOM_SPEED": {
+  "at": "core/gamepad.gd:6",
+  "value": 5.0
+ },
+ "gifts.CHECK_EVERY": {
+  "at": "core/gifts.gd:2",
+  "value": 300.0
+ },
+ "gifts.RETRY_AFTER": {
+  "at": "core/gifts.gd:3",
+  "value": 15.0
+ },
+ "hell_late.FOG_CLOSE": {
+  "at": "core/hell_late.gd:519",
+  "value": 8.0
+ },
+ "hell_late.FOG_FROM": {
+  "at": "core/hell_late.gd:518",
+  "value": 3.5
+ },
+ "homun_combo.AREA": {
+  "at": "core/homun_combo.gd:5",
+  "value": 3.6
+ },
+ "homun_combo.EVERY": {
+  "at": "core/homun_combo.gd:2",
+  "value": 10.0
+ },
+ "homun_combo.MULT": {
+  "at": "core/homun_combo.gd:6",
+  "value": 4.0
+ },
+ "homun_combo.REACH": {
+  "at": "core/homun_combo.gd:3",
+  "value": 9.0
+ },
+ "homun_combo.RING": {
+  "at": "core/homun_combo.gd:4",
+  "value": 2.6
+ },
+ "homun_combo.STUN": {
+  "at": "core/homun_combo.gd:7",
+  "value": 1.6
+ },
+ "job_engines.BARD_BIS": {
+  "at": "core/job_engines.gd:12",
+  "value": 2.5
+ },
+ "job_engines.BARD_POWER": {
+  "at": "core/job_engines.gd:11",
+  "value": 1.6
+ },
+ "job_engines.BARD_VULCAN": {
+  "at": "core/job_engines.gd:13",
+  "value": 0.25
+ },
+ "job_engines.SL_POWER": {
+  "at": "core/job_engines.gd:2",
+  "value": 2.4
+ },
+ "job_engines.SL_RES_GAP": {
+  "at": "core/job_engines.gd:5",
+  "value": 0.1
+ },
+ "job_engines.SL_RES_LOSE": {
+  "at": "core/job_engines.gd:6",
+  "value": 2.0
+ },
+ "job_engines.SL_RES_MAX": {
+  "at": "core/job_engines.gd:4",
+  "value": 20
+ },
+ "job_engines.SL_RES_STEP": {
+  "at": "core/job_engines.gd:3",
+  "value": 0.2
+ },
+ "job_engines.SMITH_BROKEN": {
+  "at": "core/job_engines.gd:8",
+  "value": 5.0
+ },
+ "job_engines.SMITH_CART": {
+  "at": "core/job_engines.gd:10",
+  "value": [
+   "cart_termination",
+   "cart_cannon",
+   "cart_revolution",
+   "mammonite"
+  ]
+ },
+ "job_engines.SMITH_HEAT": {
+  "at": "core/job_engines.gd:9",
+  "value": 0.3
+ },
+ "job_engines.SMITH_POWER": {
+  "at": "core/job_engines.gd:7",
+  "value": 2.0
+ },
+ "leaderboard.BIG_MAX": {
+  "at": "core/leaderboard.gd:384",
+  "value": 9e+18
+ },
+ "leaderboard.CALLS_PER_MIN": {
+  "at": "core/leaderboard.gd:259",
+  "value": 30
+ },
+ "leaderboard.HEARTBEAT_EVERY": {
+  "at": "core/leaderboard.gd:129",
+  "value": 120.0
+ },
+ "leaderboard.SCI_FROM": {
+  "at": "core/leaderboard.gd:392",
+  "value": 9.99995e+35
+ },
+ "leaderboard.SECRET_FIELDS": {
+  "at": "core/leaderboard.gd:243",
+  "value": [
+   "p_secret",
+   "p_pass",
+   "p_answers",
+   "p_code"
+  ]
+ },
+ "leaderboard.TIMEOUT": {
+  "at": "core/leaderboard.gd:8",
+  "value": 8.0
+ },
+ "loot_roll.AUTO_MODES": {
+  "at": "core/loot_roll.gd:58",
+  "value": [
+   "",
+   "useful",
+   "all",
+   "pass"
+  ]
+ },
+ "loot_roll.HOLD_MAX": {
+  "at": "core/loot_roll.gd:4",
+  "value": 45.0
+ },
+ "loot_roll.PICK_TIME": {
+  "at": "core/loot_roll.gd:3",
+  "value": 20.0
+ },
+ "lord_knight.APPROACH_EACH": {
+  "at": "core/lord_knight.gd:216",
+  "value": 2.0
+ },
+ "lord_knight.APPROACH_GAP": {
+  "at": "core/lord_knight.gd:217",
+  "value": 0.25
+ },
+ "lord_knight.APPROACH_PUSH": {
+  "at": "core/lord_knight.gd:218",
+  "value": 4.0
+ },
+ "lord_knight.APPROACH_REACH": {
+  "at": "core/lord_knight.gd:215",
+  "value": 2.2
+ },
+ "lord_knight.CHARGE_PER": {
+  "at": "core/lord_knight.gd:5",
+  "value": 0.2
+ },
+ "lord_knight.CREDIT_GAP": {
+  "at": "core/lord_knight.gd:253",
+  "value": 0.12
+ },
+ "lord_knight.EDGE_DMG": {
+  "at": "core/lord_knight.gd:192",
+  "value": 0.02
+ },
+ "lord_knight.EDGE_GUARD": {
+  "at": "core/lord_knight.gd:193",
+  "value": 0.06
+ },
+ "lord_knight.EDGE_KEEP": {
+  "at": "core/lord_knight.gd:191",
+  "value": 6.0
+ },
+ "lord_knight.EDGE_MAX": {
+  "at": "core/lord_knight.gd:190",
+  "value": 10
+ },
+ "lord_knight.HOLD_PUSH": {
+  "at": "core/lord_knight.gd:189",
+  "value": 0.5
+ },
+ "lord_knight.IMP_DMG": {
+  "at": "core/lord_knight.gd:4",
+  "value": 0.06
+ },
+ "lord_knight.IMP_EVERY": {
+  "at": "core/lord_knight.gd:3",
+  "value": 0.5
+ },
+ "lord_knight.IMP_MAX": {
+  "at": "core/lord_knight.gd:2",
+  "value": 10
+ },
+ "lord_knight.PARRY_MAX": {
+  "at": "core/lord_knight.gd:182",
+  "value": 0.75
+ },
+ "lord_knight.PARRY_MECH": {
+  "at": "core/lord_knight.gd:183",
+  "value": 0.5
+ },
+ "lord_knight.PIERCE_GAP": {
+  "at": "core/lord_knight.gd:6",
+  "value": 0.2
+ },
+ "lord_knight.PULL_EVERY": {
+  "at": "core/lord_knight.gd:185",
+  "value": 0.5
+ },
+ "lord_knight.PULL_FORCE": {
+  "at": "core/lord_knight.gd:186",
+  "value": 1.5
+ },
+ "lord_knight.PULL_MIN": {
+  "at": "core/lord_knight.gd:187",
+  "value": 1.6
+ },
+ "lord_knight.PULL_RADIUS": {
+  "at": "core/lord_knight.gd:184",
+  "value": 5.0
+ },
+ "lord_knight.PULL_TAUNT": {
+  "at": "core/lord_knight.gd:188",
+  "value": 1.0
+ },
+ "lord_knight.RIPOSTE_AREA": {
+  "at": "core/lord_knight.gd:196",
+  "value": 3.0
+ },
+ "lord_knight.RIPOSTE_EDGE": {
+  "at": "core/lord_knight.gd:195",
+  "value": 0.1
+ },
+ "lord_knight.RIPOSTE_EVERY": {
+  "at": "core/lord_knight.gd:194",
+  "value": 4
+ },
+ "lord_knight.RIPOSTE_HEAL": {
+  "at": "core/lord_knight.gd:197",
+  "value": 0.02
+ },
+ "lord_knight.SLASH_DMG": {
+  "at": "core/lord_knight.gd:8",
+  "value": 1.2
+ },
+ "lord_knight.SLASH_EVERY": {
+  "at": "core/lord_knight.gd:7",
+  "value": 0.3
+ },
+ "lord_knight.SLASH_FLY": {
+  "at": "core/lord_knight.gd:141",
+  "value": 0.26
+ },
+ "lord_knight.SLASH_LEN": {
+  "at": "core/lord_knight.gd:9",
+  "value": 7.5
+ },
+ "lord_knight.SLASH_TILT": {
+  "at": "core/lord_knight.gd:11",
+  "value": 0.42
+ },
+ "lord_knight.SLASH_W": {
+  "at": "core/lord_knight.gd:10",
+  "value": 2.4
+ },
+ "lord_knight.X_EVERY": {
+  "at": "core/lord_knight.gd:12",
+  "value": 3
+ },
+ "lord_knight.X_MULT": {
+  "at": "core/lord_knight.gd:13",
+  "value": 2.0
+ },
+ "main.ARCHER_FLASH_CD": {
+  "at": "core/main.gd:9901",
+  "value": 0.45
+ },
+ "main.ASURA_CHUNK": {
+  "at": "core/main.gd:11786",
+  "value": 20
+ },
+ "main.BOUNCE_MARKS_ALIVE": {
+  "at": "core/main.gd:8854",
+  "value": 3
+ },
+ "main.BOUNCE_MARKS_MAX": {
+  "at": "core/main.gd:8725",
+  "value": 1
+ },
+ "main.BOUNCE_MARK_EVERY": {
+  "at": "core/main.gd:8855",
+  "value": 1.4
+ },
+ "main.BOUNCE_SPARKS_MAX": {
+  "at": "core/main.gd:8724",
+  "value": 6
+ },
+ "main.BOUNCE_STEP": {
+  "at": "core/main.gd:10130",
+  "value": 0.1
+ },
+ "main.BOUNCE_TRACES_MAX": {
+  "at": "core/main.gd:8723",
+  "value": 6
+ },
+ "main.CELL": {
+  "at": "core/main.gd:4",
+  "value": 2.0
+ },
+ "main.CHIME_FINALE": {
+  "at": "core/main.gd:12434",
+  "value": 8
+ },
+ "main.CHIME_GAP": {
+  "at": "core/main.gd:12430",
+  "value": 0.055
+ },
+ "main.CHIME_GAP_FAST": {
+  "at": "core/main.gd:12431",
+  "value": 0.032
+ },
+ "main.CHIME_QUEUE_MAX": {
+  "at": "core/main.gd:12433",
+  "value": 28
+ },
+ "main.CHIME_RESET": {
+  "at": "core/main.gd:12432",
+  "value": 0.9
+ },
+ "main.CHOOSING_MODES": {
+  "at": "core/main.gd:1705",
+  "value": [
+   "level_up",
+   "level_up_pick",
+   "job_change",
+   "start_skill",
+   "start_skill_pick",
+   "tower_bless",
+   "tower_wheel"
+  ]
+ },
+ "main.CONDUCT_ARC_MS": {
+  "at": "core/main.gd:7278",
+  "value": 120
+ },
+ "main.DROP_HOP_TIME": {
+  "at": "core/main.gd:10285",
+  "value": 0.38
+ },
+ "main.FALCON_DIVE_HIGH": {
+  "at": "core/main.gd:8939",
+  "value": 8.0
+ },
+ "main.FALCON_DIVE_SCALE": {
+  "at": "core/main.gd:8940",
+  "value": 2.0
+ },
+ "main.FAR_TICK_DIST": {
+  "at": "core/main.gd:258",
+  "value": 24.0
+ },
+ "main.FX_CAP": {
+  "at": "core/main.gd:12",
+  "value": 5
+ },
+ "main.FX_CAP_ALLY": {
+  "at": "core/main.gd:13",
+  "value": 2
+ },
+ "main.FX_CAP_ALLY_TOWER": {
+  "at": "core/main.gd:14",
+  "value": 5
+ },
+ "main.ITCH_LOOKS": {
+  "at": "core/main.gd:287",
+  "value": {
+   "hair": 11,
+   "hair_color": 8
+  }
+ },
+ "main.LIFT_MAX": {
+  "at": "core/main.gd:8",
+  "value": 1.9
+ },
+ "main.LIFT_UP_MIN": {
+  "at": "core/main.gd:7",
+  "value": 0.3
+ },
+ "main.LOOK_RAISE": {
+  "at": "core/main.gd:3748",
+  "value": 1.7
+ },
+ "main.MIX_KINDS": {
+  "at": "core/main.gd:4160",
+  "value": 14
+ },
+ "main.MUSIC_DB": {
+  "at": "core/main.gd:11",
+  "value": -14.0
+ },
+ "main.NET_SHOT_KEYS": {
+  "at": "core/main.gd:2117",
+  "value": [
+   "arrow",
+   "color",
+   "tex",
+   "image",
+   "trail_tint",
+   "frames",
+   "sprite",
+   "size",
+   "tex_scale",
+   "sprite_scale",
+   "blend",
+   "streak",
+   "spin",
+   "glow",
+   "speed",
+   "max_life",
+   "pos",
+   "dir",
+   "delay"
+  ]
+ },
+ "main.NUMBER_AVG_K": {
+  "at": "core/main.gd:4786",
+  "value": 0.05
+ },
+ "main.NUMBER_CALM": {
+  "at": "core/main.gd:4779",
+  "value": 12
+ },
+ "main.NUMBER_CRIT_SCALE": {
+  "at": "core/main.gd:4776",
+  "value": 0.8
+ },
+ "main.NUMBER_DRESSED_MS": {
+  "at": "core/main.gd:4807",
+  "value": 70
+ },
+ "main.NUMBER_GROW": {
+  "at": "core/main.gd:4803",
+  "value": 0.12
+ },
+ "main.NUMBER_GROW_MAX": {
+  "at": "core/main.gd:4804",
+  "value": 1.7
+ },
+ "main.NUMBER_HARD_MAX": {
+  "at": "core/main.gd:4787",
+  "value": 48
+ },
+ "main.NUMBER_IMPORTANT": {
+  "at": "core/main.gd:4784",
+  "value": 0.5
+ },
+ "main.NUMBER_LIVE_MAX": {
+  "at": "core/main.gd:4778",
+  "value": 28
+ },
+ "main.NUMBER_MERGE_MS": {
+  "at": "core/main.gd:4775",
+  "value": 420
+ },
+ "main.NUMBER_PEAK_HALF": {
+  "at": "core/main.gd:4781",
+  "value": 1.5
+ },
+ "main.NUMBER_REDRAW_MS": {
+  "at": "core/main.gd:4777",
+  "value": 90
+ },
+ "main.NUMBER_SMALL": {
+  "at": "core/main.gd:4780",
+  "value": 0.12
+ },
+ "main.NUMBER_STANDOUT": {
+  "at": "core/main.gd:4785",
+  "value": 3.0
+ },
+ "main.NUMBER_STARS_MAX": {
+  "at": "core/main.gd:4782",
+  "value": 5
+ },
+ "main.NUMBER_STAR_SHARE": {
+  "at": "core/main.gd:4783",
+  "value": 0.35
+ },
+ "main.NUMBER_TRICKLE_MS": {
+  "at": "core/main.gd:4788",
+  "value": 110
+ },
+ "main.NUM_BURSTS_MAX": {
+  "at": "core/main.gd:6552",
+  "value": 64
+ },
+ "main.NUM_GLYPHS_MAX": {
+  "at": "core/main.gd:6548",
+  "value": 768
+ },
+ "main.NUM_GLYPHS_START": {
+  "at": "core/main.gd:6549",
+  "value": 64
+ },
+ "main.ORBIT_BODY_HALF": {
+  "at": "core/main.gd:8334",
+  "value": 0.4
+ },
+ "main.PERF_MODE": {
+  "at": "core/main.gd:12637",
+  "value": {
+   "fx_alpha_party": 0.3,
+   "fx_quality": 2,
+   "quality": 0
+  }
+ },
+ "main.PIERCE_BURSTS_MAX": {
+  "at": "core/main.gd:8607",
+  "value": 6
+ },
+ "main.PROC_BOLTS_SHOWN": {
+  "at": "core/main.gd:17",
+  "value": 4
+ },
+ "main.RAIN_HIGH": {
+  "at": "core/main.gd:8531",
+  "value": 9.0
+ },
+ "main.RAIN_SLANT": {
+  "at": "core/main.gd:8532",
+  "value": 3.6
+ },
+ "main.RAIN_STUCK": {
+  "at": "core/main.gd:8533",
+  "value": 0.45
+ },
+ "main.REFRESH_EVERY": {
+  "at": "core/main.gd:260",
+  "value": 3
+ },
+ "main.SHADOW_TRACE_GAP": {
+  "at": "core/main.gd:53",
+  "value": 0.07
+ },
+ "main.SHARED_PICKUPS": {
+  "at": "core/main.gd:11265",
+  "value": [
+   "xp",
+   "loot",
+   "ore",
+   "potion",
+   "chest",
+   "card",
+   "power",
+   "tame",
+   "branch"
+  ]
+ },
+ "main.SHOT_TRACERS_MAX": {
+  "at": "core/main.gd:8786",
+  "value": 8
+ },
+ "main.SIDE_WORD_GAP": {
+  "at": "core/main.gd:7399",
+  "value": 0.2
+ },
+ "main.SIDE_WORD_SIZE": {
+  "at": "core/main.gd:7398",
+  "value": 1.3
+ },
+ "main.SKILL_SOUND_CD": {
+  "at": "core/main.gd:22",
+  "value": 0.9
+ },
+ "main.SOUND_DUCK_DB": {
+  "at": "core/main.gd:12943",
+  "value": -10.0
+ },
+ "main.SOUND_DUCK_MS": {
+  "at": "core/main.gd:12942",
+  "value": 900
+ },
+ "main.SPLASH_MERGE_GAP": {
+  "at": "core/main.gd:10080",
+  "value": 0.12
+ },
+ "main.SPRITE_LIFT": {
+  "at": "core/main.gd:6",
+  "value": 0.7
+ },
+ "main.TITLE_EVERY": {
+  "at": "core/main.gd:1657",
+  "value": 0.25
+ },
+ "main.TITLE_NEAREST": {
+  "at": "core/main.gd:1656",
+  "value": 4
+ },
+ "main.TOWN_ZOOM_FAR": {
+  "at": "core/main.gd:3756",
+  "value": 42.0
+ },
+ "main.TRAINING_HIT_EVERY": {
+  "at": "core/main.gd:1433",
+  "value": 1.0
+ },
+ "main.TRAINING_HIT_REACH": {
+  "at": "core/main.gd:1434",
+  "value": 4.0
+ },
+ "main.TURN_SPEED": {
+  "at": "core/main.gd:276",
+  "value": 0.008
+ },
+ "main.UI_CLICK_DB": {
+  "at": "core/main.gd:12946",
+  "value": -5.0
+ },
+ "main.UI_SIZE_TOUCH_MAX": {
+  "at": "core/main.gd:12629",
+  "value": 1.5
+ },
+ "main.UNFOCUSED_FPS": {
+  "at": "core/main.gd:12855",
+  "value": 30
+ },
+ "main.UPDATE_RELOOK_MS": {
+  "at": "core/main.gd:12845",
+  "value": 600000
+ },
+ "main.WISP_MAX": {
+  "at": "core/main.gd:10238",
+  "value": 14
+ },
+ "main.ZOOM_FAR": {
+  "at": "core/main.gd:3746",
+  "value": 70.0
+ },
+ "main.ZOOM_NEAR": {
+  "at": "core/main.gd:3744",
+  "value": 9.0
+ },
+ "main.ZOOM_TILT": {
+  "at": "core/main.gd:3745",
+  "value": 24.0
+ },
+ "mob_grid.BITS": {
+  "at": "core/mob_grid.gd:5",
+  "value": 12
+ },
+ "mob_grid.CELL": {
+  "at": "core/mob_grid.gd:2",
+  "value": 2.0
+ },
+ "mob_grid.OFF": {
+  "at": "core/mob_grid.gd:7",
+  "value": 16384
+ },
+ "mob_grid.ROW": {
+  "at": "core/mob_grid.gd:8",
+  "value": 32768
+ },
+ "mob_grid.SEP_CELL": {
+  "at": "core/mob_grid.gd:3",
+  "value": 1.0
+ },
+ "mob_grid.SEP_MAX_TOUCH": {
+  "at": "core/mob_grid.gd:4",
+  "value": 6
+ },
+ "mob_traits.BLAST": {
+  "at": "core/mob_traits.gd:10",
+  "value": 8
+ },
+ "mob_traits.BLAST_AT_ONCE": {
+  "at": "core/mob_traits.gd:90",
+  "value": 4
+ },
+ "mob_traits.BLAST_DMG": {
+  "at": "core/mob_traits.gd:86",
+  "value": 1.5
+ },
+ "mob_traits.BLAST_FUSE": {
+  "at": "core/mob_traits.gd:85",
+  "value": 0.9
+ },
+ "mob_traits.BLAST_GAP": {
+  "at": "core/mob_traits.gd:89",
+  "value": 0.4
+ },
+ "mob_traits.BLAST_MOB": {
+  "at": "core/mob_traits.gd:87",
+  "value": 0.35
+ },
+ "mob_traits.BLAST_R": {
+  "at": "core/mob_traits.gd:84",
+  "value": 2.0
+ },
+ "mob_traits.BLAST_TOUGH": {
+  "at": "core/mob_traits.gd:88",
+  "value": 0.25
+ },
+ "mob_traits.CHARGE": {
+  "at": "core/mob_traits.gd:4",
+  "value": 2
+ },
+ "mob_traits.CHARGE_AT_ONCE": {
+  "at": "core/mob_traits.gd:51",
+  "value": 3
+ },
+ "mob_traits.CHARGE_DAZE": {
+  "at": "core/mob_traits.gd:49",
+  "value": 1.4
+ },
+ "mob_traits.CHARGE_DMG": {
+  "at": "core/mob_traits.gd:48",
+  "value": 1.25
+ },
+ "mob_traits.CHARGE_LOOK": {
+  "at": "core/mob_traits.gd:42",
+  "value": 0.35
+ },
+ "mob_traits.CHARGE_MAX": {
+  "at": "core/mob_traits.gd:44",
+  "value": 7.5
+ },
+ "mob_traits.CHARGE_MIN": {
+  "at": "core/mob_traits.gd:43",
+  "value": 3.0
+ },
+ "mob_traits.CHARGE_SPEED": {
+  "at": "core/mob_traits.gd:46",
+  "value": 11.0
+ },
+ "mob_traits.CHARGE_TIME": {
+  "at": "core/mob_traits.gd:47",
+  "value": 0.62
+ },
+ "mob_traits.CHARGE_WIND": {
+  "at": "core/mob_traits.gd:45",
+  "value": 0.75
+ },
+ "mob_traits.FOOD_EVERY": {
+  "at": "core/mob_traits.gd:41",
+  "value": 0.3
+ },
+ "mob_traits.GHOST": {
+  "at": "core/mob_traits.gd:7",
+  "value": 5
+ },
+ "mob_traits.GLUTTON": {
+  "at": "core/mob_traits.gd:3",
+  "value": 1
+ },
+ "mob_traits.GLUTTON_BACK": {
+  "at": "core/mob_traits.gd:38",
+  "value": 1.5
+ },
+ "mob_traits.GLUTTON_CHASE": {
+  "at": "core/mob_traits.gd:39",
+  "value": 3.0
+ },
+ "mob_traits.GLUTTON_GROW": {
+  "at": "core/mob_traits.gd:37",
+  "value": 0.14
+ },
+ "mob_traits.GLUTTON_HASTE": {
+  "at": "core/mob_traits.gd:40",
+  "value": 1.25
+ },
+ "mob_traits.GLUTTON_LOOK": {
+  "at": "core/mob_traits.gd:34",
+  "value": 0.5
+ },
+ "mob_traits.GLUTTON_MAX": {
+  "at": "core/mob_traits.gd:36",
+  "value": 5
+ },
+ "mob_traits.GLUTTON_REACH": {
+  "at": "core/mob_traits.gd:35",
+  "value": 4.5
+ },
+ "mob_traits.LEADER_COINS": {
+  "at": "core/mob_traits.gd:75",
+  "value": 4
+ },
+ "mob_traits.LEADER_DMG": {
+  "at": "core/mob_traits.gd:71",
+  "value": 1.25
+ },
+ "mob_traits.LEADER_HP": {
+  "at": "core/mob_traits.gd:70",
+  "value": 6.0
+ },
+ "mob_traits.LEADER_KNOCK": {
+  "at": "core/mob_traits.gd:74",
+  "value": 0.35
+ },
+ "mob_traits.LEADER_SIZE": {
+  "at": "core/mob_traits.gd:73",
+  "value": 1.35
+ },
+ "mob_traits.LEADER_XP": {
+  "at": "core/mob_traits.gd:72",
+  "value": 6
+ },
+ "mob_traits.LEADER_ZENY": {
+  "at": "core/mob_traits.gd:76",
+  "value": 3.0
+ },
+ "mob_traits.LOOK_GHOST": {
+  "at": "core/mob_traits.gd:30",
+  "value": 1
+ },
+ "mob_traits.LOOK_PLAIN": {
+  "at": "core/mob_traits.gd:29",
+  "value": 0
+ },
+ "mob_traits.LOOK_RALLY": {
+  "at": "core/mob_traits.gd:32",
+  "value": 3
+ },
+ "mob_traits.LOOK_RISEN": {
+  "at": "core/mob_traits.gd:31",
+  "value": 2
+ },
+ "mob_traits.NET_CROWN": {
+  "at": "core/mob_traits.gd:99",
+  "value": 2
+ },
+ "mob_traits.NET_GROW": {
+  "at": "core/mob_traits.gd:98",
+  "value": 1
+ },
+ "mob_traits.NET_JUMP": {
+  "at": "core/mob_traits.gd:100",
+  "value": 3
+ },
+ "mob_traits.NET_KYRIE": {
+  "at": "core/mob_traits.gd:101",
+  "value": 4
+ },
+ "mob_traits.NET_LOOK": {
+  "at": "core/mob_traits.gd:97",
+  "value": 0
+ },
+ "mob_traits.NONE": {
+  "at": "core/mob_traits.gd:2",
+  "value": 0
+ },
+ "mob_traits.RALLY_LOOK": {
+  "at": "core/mob_traits.gd:77",
+  "value": 0.5
+ },
+ "mob_traits.RALLY_R": {
+  "at": "core/mob_traits.gd:78",
+  "value": 7.0
+ },
+ "mob_traits.RALLY_SPEED": {
+  "at": "core/mob_traits.gd:79",
+  "value": 1.25
+ },
+ "mob_traits.RISE": {
+  "at": "core/mob_traits.gd:5",
+  "value": 3
+ },
+ "mob_traits.RISE_AFTER": {
+  "at": "core/mob_traits.gd:53",
+  "value": 1.3
+ },
+ "mob_traits.RISE_AT_ONCE": {
+  "at": "core/mob_traits.gd:55",
+  "value": 10
+ },
+ "mob_traits.RISE_CHANCE": {
+  "at": "core/mob_traits.gd:52",
+  "value": 0.4
+ },
+ "mob_traits.RISE_DENY": {
+  "at": "core/mob_traits.gd:56",
+  "value": [
+   "holy",
+   "fire"
+  ]
+ },
+ "mob_traits.RISE_HP": {
+  "at": "core/mob_traits.gd:54",
+  "value": 0.5
+ },
+ "mob_traits.ROOT": {
+  "at": "core/mob_traits.gd:11",
+  "value": 9
+ },
+ "mob_traits.ROOT_EMERGE": {
+  "at": "core/mob_traits.gd:94",
+  "value": 0.9
+ },
+ "mob_traits.ROOT_FAR": {
+  "at": "core/mob_traits.gd:92",
+  "value": 10.5
+ },
+ "mob_traits.ROOT_LOOK": {
+  "at": "core/mob_traits.gd:91",
+  "value": 1.0
+ },
+ "mob_traits.ROOT_REST": {
+  "at": "core/mob_traits.gd:95",
+  "value": 6.0
+ },
+ "mob_traits.ROOT_SHOT": {
+  "at": "core/mob_traits.gd:96",
+  "value": {
+   "every": 3.2,
+   "range": 8.5,
+   "speed": 9.0
+  }
+ },
+ "mob_traits.ROUT_PUSH": {
+  "at": "core/mob_traits.gd:82",
+  "value": 9.0
+ },
+ "mob_traits.ROUT_R": {
+  "at": "core/mob_traits.gd:80",
+  "value": 9.0
+ },
+ "mob_traits.ROUT_SLOW": {
+  "at": "core/mob_traits.gd:81",
+  "value": 4.0
+ },
+ "mob_traits.SHELL": {
+  "at": "core/mob_traits.gd:9",
+  "value": 7
+ },
+ "mob_traits.SHELL_HIT": {
+  "at": "core/mob_traits.gd:83",
+  "value": 0.3
+ },
+ "mob_traits.SWARM": {
+  "at": "core/mob_traits.gd:6",
+  "value": 4
+ },
+ "mob_traits.SWARM_EARLY": {
+  "at": "core/mob_traits.gd:59",
+  "value": 30.0
+ },
+ "mob_traits.SWARM_KNOCK": {
+  "at": "core/mob_traits.gd:62",
+  "value": 1.6
+ },
+ "mob_traits.SWARM_PACK": {
+  "at": "core/mob_traits.gd:57",
+  "value": 5
+ },
+ "mob_traits.SWARM_PACK_EARLY": {
+  "at": "core/mob_traits.gd:58",
+  "value": 2
+ },
+ "mob_traits.SWARM_SPREAD": {
+  "at": "core/mob_traits.gd:61",
+  "value": 1.8
+ },
+ "mob_traits.SWARM_WAIT": {
+  "at": "core/mob_traits.gd:60",
+  "value": 7.0
+ },
+ "mob_traits.WARBAND": {
+  "at": "core/mob_traits.gd:8",
+  "value": 6
+ },
+ "mob_traits.WARBAND_EVERY": {
+  "at": "core/mob_traits.gd:67",
+  "value": 28.0
+ },
+ "mob_traits.WARBAND_FROM": {
+  "at": "core/mob_traits.gd:66",
+  "value": 40.0
+ },
+ "mob_traits.WARBAND_LEADERS": {
+  "at": "core/mob_traits.gd:68",
+  "value": 2
+ },
+ "mob_traits.WEAVE": {
+  "at": "core/mob_traits.gd:64",
+  "value": 0.7
+ },
+ "mob_traits.WEAVE_RATE": {
+  "at": "core/mob_traits.gd:65",
+  "value": 6.0
+ },
+ "morroc_event.DAZE_MARGIN": {
+  "at": "core/morroc_event.gd:66",
+  "value": 6.0
+ },
+ "mouse_walk.ARRIVE": {
+  "at": "core/mouse_walk.gd:3",
+  "value": 0.3
+ },
+ "mouse_walk.CAM_TURN_SPEED": {
+  "at": "core/mouse_walk.gd:41",
+  "value": 2.4
+ },
+ "mouse_walk.F_BUTTON_R": {
+  "at": "core/mouse_walk.gd:70",
+  "value": 34.0
+ },
+ "mouse_walk.STICK_DEAD": {
+  "at": "core/mouse_walk.gd:26",
+  "value": 6.0
+ },
+ "mouse_walk.STICK_GRAB": {
+  "at": "core/mouse_walk.gd:27",
+  "value": 135.0
+ },
+ "mouse_walk.STICK_KNOB": {
+  "at": "core/mouse_walk.gd:25",
+  "value": 26.0
+ },
+ "mouse_walk.STICK_RADIUS": {
+  "at": "core/mouse_walk.gd:24",
+  "value": 62.0
+ },
+ "mouse_walk.STICK_SIZE_DEFAULT": {
+  "at": "core/mouse_walk.gd:28",
+  "value": 1.3
+ },
+ "mouse_walk.SWIPE_START": {
+  "at": "core/mouse_walk.gd:29",
+  "value": 14.0
+ },
+ "mouse_walk.SWIPE_TURN": {
+  "at": "core/mouse_walk.gd:30",
+  "value": 0.006
+ },
+ "mouse_walk.TAP_MS": {
+  "at": "core/mouse_walk.gd:31",
+  "value": 350
+ },
+ "mouse_walk.WAKE_PIXELS": {
+  "at": "core/mouse_walk.gd:4",
+  "value": 6.0
+ },
+ "mvp_raid.MOVING_MECHS": {
+  "at": "core/mvp_raid.gd:53",
+  "value": [
+   "charge",
+   "spokes",
+   "sweep",
+   "clock"
+  ]
+ },
+ "mvp_raid.QUIET_KINDS": {
+  "at": "core/mvp_raid.gd:52",
+  "value": [
+   "puddle",
+   "holy"
+  ]
+ },
+ "mvp_raid.RAIN_FALL": {
+  "at": "core/mvp_raid.gd:5",
+  "value": 0.2
+ },
+ "mvp_raid.TOWER_CLAIM": {
+  "at": "core/mvp_raid.gd:1979",
+  "value": 1.0
+ },
+ "mvp_raid.WAVE_TELL_DELAY": {
+  "at": "core/mvp_raid.gd:2771",
+  "value": 0.2
+ },
+ "name_filter.CONTAINS": {
+  "at": "core/name_filter.gd:3",
+  "value": [
+   "niger",
+   "niga",
+   "nigr",
+   "nibba",
+   "negrata",
+   "fagot",
+   "faget",
+   "fagit",
+   "kike",
+   "chink",
+   "wetback",
+   "sudaca",
+   "tranny",
+   "retard",
+   "hitler",
+   "nazi",
+   "heil",
+   "fuck",
+   "fuk",
+   "shit",
+   "bitch",
+   "cunt",
+   "whore",
+   "slut",
+   "pusy",
+   "porn",
+   "penis",
+   "vagina",
+   "pedo",
+   "rapist",
+   "violador",
+   "maricon",
+   "mariquita",
+   "hijodeputa",
+   "hdp",
+   "mierda",
+   "conchetu",
+   "conchesu",
+   "culiao",
+   "culiado",
+   "culia",
+   "pendej",
+   "gilipol",
+   "chupal",
+   "chupame",
+   "malparid",
+   "hijueputa",
+   "cabron",
+   "sidoso",
+   "caralh",
+   "buceta",
+   "filhodaputa",
+   "filhadaputa",
+   "arrombad",
+   "punheta",
+   "xoxota",
+   "piroca",
+   "foder",
+   "fodase",
+   "cuzao",
+   "desgracad",
+   "vagabunda",
+   "traveco",
+   "sapatao"
+  ]
+ },
+ "name_filter.WORDS": {
+  "at": "core/name_filter.gd:12",
+  "value": [
+   "puta",
+   "puto",
+   "putas",
+   "putos",
+   "marica",
+   "maraco",
+   "zorra",
+   "perra",
+   "verga",
+   "pija",
+   "polla",
+   "co\u00f1o",
+   "cono",
+   "culo",
+   "ctm",
+   "csm",
+   "ql",
+   "weon",
+   "huevon",
+   "mongolo",
+   "negro",
+   "negra",
+   "nig",
+   "fag",
+   "cock",
+   "dick",
+   "sex",
+   "anal",
+   "anus",
+   "rape",
+   "cum",
+   "tits",
+   "ass",
+   "asshole",
+   "lesbo",
+   "dyke",
+   "spic",
+   "kkk",
+   "cu",
+   "fdp",
+   "pqp",
+   "vsf",
+   "vtnc",
+   "tnc",
+   "krl",
+   "crl",
+   "corno",
+   "bicha",
+   "macaco",
+   "piranha",
+   "otario",
+   "merda",
+   "bosta",
+   "viado",
+   "viados",
+   "boquete",
+   "porra"
+  ]
+ },
+ "paladin.ARMOR_PCT": {
+  "at": "core/paladin.gd:2",
+  "value": 0.01
+ },
+ "paladin.CHARGES": {
+  "at": "core/paladin.gd:4",
+  "value": 5
+ },
+ "paladin.CHARGE_GAP": {
+  "at": "core/paladin.gd:5",
+  "value": 0.4
+ },
+ "paladin.JUDGE_HEAL": {
+  "at": "core/paladin.gd:8",
+  "value": 0.05
+ },
+ "paladin.JUDGE_MULT": {
+  "at": "core/paladin.gd:6",
+  "value": 8.0
+ },
+ "paladin.JUDGE_POISE": {
+  "at": "core/paladin.gd:10",
+  "value": 3.0
+ },
+ "paladin.JUDGE_RADIUS": {
+  "at": "core/paladin.gd:7",
+  "value": 6.0
+ },
+ "paladin.JUDGE_STUN": {
+  "at": "core/paladin.gd:9",
+  "value": 1.5
+ },
+ "paladin.PROVOKED_DMG": {
+  "at": "core/paladin.gd:11",
+  "value": 0.25
+ },
+ "paladin.SKILLS": {
+  "at": "core/paladin.gd:3",
+  "value": [
+   "grand_cross",
+   "holy_cross",
+   "gospel",
+   "provoke",
+   "martyrs_reckoning"
+  ]
+ },
+ "paladin.WAVE_GAP": {
+  "at": "core/paladin.gd:14",
+  "value": 0.3
+ },
+ "paladin.WAVE_MULT": {
+  "at": "core/paladin.gd:13",
+  "value": 1.5
+ },
+ "paladin.WAVE_RADIUS": {
+  "at": "core/paladin.gd:12",
+  "value": 2.6
+ },
+ "perf_watch.FREEZE_LIST": {
+  "at": "core/perf_watch.gd:3",
+  "value": 8
+ },
+ "perf_watch.FREEZE_S": {
+  "at": "core/perf_watch.gd:2",
+  "value": 0.25
+ },
+ "perf_watch.HIST_MS": {
+  "at": "core/perf_watch.gd:4",
+  "value": 1000
+ },
+ "perf_watch.LOW_FOR": {
+  "at": "core/perf_watch.gd:6",
+  "value": 5.0
+ },
+ "perf_watch.LOW_FPS": {
+  "at": "core/perf_watch.gd:5",
+  "value": 40.0
+ },
+ "perf_watch.STEP_GAP": {
+  "at": "core/perf_watch.gd:7",
+  "value": 8.0
+ },
+ "perf_watch.UP_FOR": {
+  "at": "core/perf_watch.gd:8",
+  "value": 45.0
+ },
+ "perf_watch.WINDOW_MAX": {
+  "at": "core/perf_watch.gd:9",
+  "value": 1.2
+ },
+ "player.ATTACK_ANIM_MIN": {
+  "at": "core/player.gd:2348",
+  "value": 0.25
+ },
+ "player.BASE_MAGNET": {
+  "at": "core/player.gd:249",
+  "value": 4.0
+ },
+ "player.BOW_MUZZLE_AHEAD": {
+  "at": "core/player.gd:6",
+  "value": 0.75
+ },
+ "player.DOOM_TICK_MULT": {
+  "at": "core/player.gd:238",
+  "value": 3.0
+ },
+ "player.DOUBLE_MAX_HITS": {
+  "at": "core/player.gd:1933",
+  "value": 9
+ },
+ "player.EFFECT_BONUS": {
+  "at": "core/player.gd:3149",
+  "value": [
+   "intimidate",
+   "combo_dmg",
+   "kunai_dmg",
+   "charm_dmg",
+   "forge_basic",
+   "melt",
+   "homun_power",
+   "homun_extra",
+   "aura_blade",
+   "double",
+   "poison_hit",
+   "arrow_dmg",
+   "kill_heal",
+   "vs_undead",
+   "undead_guard",
+   "block",
+   "hit_proc",
+   "proc_chance",
+   "hit_heal",
+   "status_time",
+   "status_vuln",
+   "kick_fury",
+   "aura_stats",
+   "burn_power",
+   "skill_burn",
+   "bleed_hit",
+   "bleed_dmg",
+   "poison_stack",
+   "poison_cap",
+   "poison_dmg",
+   "summon_dmg",
+   "summon_count",
+   "sea_wave",
+   "chain_cast",
+   "weak_bonus",
+   "zeny_discount",
+   "heal_power",
+   "auto_counter",
+   "reflect",
+   "block_heal",
+   "plag_proc",
+   "proc_power",
+   "hindsight",
+   "sage_double",
+   "falcon_dmg",
+   "auto_blitz",
+   "trap_vuln",
+   "trap_dmg",
+   "holy_weapon",
+   "judgment",
+   "weapon_perfection",
+   "triple",
+   "chain_combo",
+   "combo_finish",
+   "coins",
+   "amp",
+   "throw_dmg",
+   "cicada",
+   "offhand",
+   "vs_boss",
+   "stance",
+   "sprint",
+   "kaizel",
+   "kaahi",
+   "adjust",
+   "cleave_extra",
+   "cleave_reach",
+   "cleave_dmg",
+   "parry",
+   "riposte"
+  ]
+ },
+ "player.MAX_EXTRA_CHOICES": {
+  "at": "core/player.gd:211",
+  "value": 1
+ },
+ "player.SKILL_GUARD_EVERY": {
+  "at": "core/player.gd:277",
+  "value": 2.0
+ },
+ "potential.LINES": {
+  "at": "core/potential.gd:2",
+  "value": 3
+ },
+ "pushcart.BEHIND": {
+  "at": "core/pushcart.gd:3",
+  "value": 1.35
+ },
+ "pushcart.BUMP": {
+  "at": "core/pushcart.gd:10",
+  "value": 0.035
+ },
+ "pushcart.BUMP_EVERY": {
+  "at": "core/pushcart.gd:11",
+  "value": 0.45
+ },
+ "pushcart.DAMP": {
+  "at": "core/pushcart.gd:13",
+  "value": 9.0
+ },
+ "pushcart.FRICTION": {
+  "at": "core/pushcart.gd:7",
+  "value": 7.0
+ },
+ "pushcart.MIN_GAP": {
+  "at": "core/pushcart.gd:4",
+  "value": 1.0
+ },
+ "pushcart.SNAP": {
+  "at": "core/pushcart.gd:6",
+  "value": 4.0
+ },
+ "pushcart.SPRING": {
+  "at": "core/pushcart.gd:12",
+  "value": 55.0
+ },
+ "pushcart.STRETCH": {
+  "at": "core/pushcart.gd:14",
+  "value": 1.18
+ },
+ "pushcart.SWING": {
+  "at": "core/pushcart.gd:5",
+  "value": 260.0
+ },
+ "pushcart.TURN_SLACK": {
+  "at": "core/pushcart.gd:8",
+  "value": 8.0
+ },
+ "pushcart.WHEEL_RATE": {
+  "at": "core/pushcart.gd:9",
+  "value": 0.3
+ },
+ "quest_run.CALL_EVERY": {
+  "at": "core/quest_run.gd:5",
+  "value": 4.0
+ },
+ "quest_run.CATCH_UP": {
+  "at": "core/quest_run.gd:8",
+  "value": 14.0
+ },
+ "quest_run.EXIT_RANGE": {
+  "at": "core/quest_run.gd:9",
+  "value": 2.4
+ },
+ "quest_run.FOLLOW_GAP": {
+  "at": "core/quest_run.gd:7",
+  "value": 1.8
+ },
+ "quest_run.LEAVE_AFTER": {
+  "at": "core/quest_run.gd:6",
+  "value": 2.6
+ },
+ "quest_run.REARM_RANGE": {
+  "at": "core/quest_run.gd:4",
+  "value": 4.0
+ },
+ "raid_trials.KINDS": {
+  "at": "core/raid_trials.gd:9",
+  "value": [
+   "polar",
+   "snap",
+   "guard",
+   "doom",
+   "runes",
+   "leap"
+  ]
+ },
+ "raid_trials.LEAP_HEIGHT": {
+  "at": "core/raid_trials.gd:10",
+  "value": 16.0
+ },
+ "raid_trials.RUNE_SIGILS": {
+  "at": "core/raid_trials.gd:14",
+  "value": [
+   "mvp_rune",
+   "mvp_hexa",
+   "mvp_seal"
+  ]
+ },
+ "raid_trials.RUNE_SIZE": {
+  "at": "core/raid_trials.gd:15",
+  "value": 1.4
+ },
+ "raid_trials.SNAP_WINDOW": {
+  "at": "core/raid_trials.gd:16",
+  "value": 0.3
+ },
+ "ro_assets.CHARS_FORGET_MS": {
+  "at": "autoload/ro_assets.gd:211",
+  "value": 300000
+ },
+ "ro_assets.DIGIT_CACHE_MAX": {
+  "at": "autoload/ro_assets.gd:558",
+  "value": 4096
+ },
+ "ro_assets.DIGIT_UNITS": {
+  "at": "autoload/ro_assets.gd:568",
+  "value": [
+   "Qi",
+   "Sx",
+   "Sp",
+   "Oc",
+   "No",
+   "Dc"
+  ]
+ },
+ "ro_assets.FRAMES_BUDGET_MB": {
+  "at": "autoload/ro_assets.gd:205",
+  "value": 160.0
+ },
+ "ro_assets.FRAMES_BUDGET_WEB_MB": {
+  "at": "autoload/ro_assets.gd:206",
+  "value": 64.0
+ },
+ "ro_assets.FRAMES_IDLE_MS": {
+  "at": "autoload/ro_assets.gd:204",
+  "value": 60000
+ },
+ "ro_assets.FRAMES_KEEP_MS": {
+  "at": "autoload/ro_assets.gd:210",
+  "value": 8000
+ },
+ "ro_assets.FRAMES_TRIM_EVERY": {
+  "at": "autoload/ro_assets.gd:207",
+  "value": 3.0
+ },
+ "ro_assets.FRAMES_TRIM_MAX": {
+  "at": "autoload/ro_assets.gd:209",
+  "value": 120
+ },
+ "ro_assets.FRAMES_TRIM_TOWN": {
+  "at": "autoload/ro_assets.gd:208",
+  "value": 1.0
+ },
+ "ro_assets.NO_CLIENT_ART": {
+  "at": "autoload/ro_assets.gd:801",
+  "value": [
+   "zherlthsh_card",
+   "khalitzburg_card",
+   "ktullanux_card"
+  ]
+ },
+ "ro_assets.SPRITES_FORGET_MAX": {
+  "at": "autoload/ro_assets.gd:214",
+  "value": 6
+ },
+ "ro_assets.SPRITES_FORGET_MS": {
+  "at": "autoload/ro_assets.gd:212",
+  "value": 600000
+ },
+ "ro_assets.SPRITES_FORGET_WEB_MS": {
+  "at": "autoload/ro_assets.gd:213",
+  "value": 45000
+ },
+ "ro_assets._ONLY_CACHED": {
+  "at": "autoload/ro_assets.gd:215",
+  "value": 3
+ },
+ "run_save.EVERY": {
+  "at": "core/run_save.gd:4",
+  "value": 15.0
+ },
+ "run_save.VERSION": {
+  "at": "core/run_save.gd:3",
+  "value": 1
+ },
+ "save.BUILD_LABEL_MAX": {
+  "at": "autoload/save.gd:595",
+  "value": 24
+ },
+ "save.DEBOUNCE": {
+  "at": "autoload/save.gd:5",
+  "value": 2.0
+ },
+ "save.HISTORY_MAX": {
+  "at": "autoload/save.gd:1433",
+  "value": 50
+ },
+ "save.RENAME_EVERY": {
+  "at": "autoload/save.gd:986",
+  "value": 28800
+ },
+ "save.SETS_MAX": {
+  "at": "autoload/save.gd:1406",
+  "value": 8
+ },
+ "save.TOWER_BUILDS_MAX": {
+  "at": "autoload/save.gd:563",
+  "value": 10
+ },
+ "save.TOWER_LOCKED_MAX": {
+  "at": "autoload/save.gd:564",
+  "value": 10
+ },
+ "save.VERSION": {
+  "at": "autoload/save.gd:4",
+  "value": 1
+ },
+ "skills.MELEE_TYPES": {
+  "at": "core/skills.gd:13",
+  "value": [
+   "melee_arc",
+   "aoe_self",
+   "backstab",
+   "asura"
+  ]
+ },
+ "skills.METEOR_CRACK_GAP_MS": {
+  "at": "core/skills.gd:734",
+  "value": 1500
+ },
+ "skills.METEOR_CRACK_MAX": {
+  "at": "core/skills.gd:733",
+  "value": 4.0
+ },
+ "skills.MILD_ELEMENTS": {
+  "at": "core/skills.gd:1779",
+  "value": [
+   "earth",
+   "wind",
+   "water",
+   "fire",
+   "ghost",
+   "shadow",
+   "holy"
+  ]
+ },
+ "skills.SPREAD_MEMORY": {
+  "at": "core/skills.gd:1096",
+  "value": 0.8
+ },
+ "soul_icon.SIZE": {
+  "at": "core/soul_icon.gd:2",
+  "value": 64
+ },
+ "soul_linker.CHAIN_PER_SEC": {
+  "at": "core/soul_linker.gd:17",
+  "value": 12
+ },
+ "soul_linker.CHAIN_REACH": {
+  "at": "core/soul_linker.gd:16",
+  "value": 6.5
+ },
+ "soul_linker.CHAIN_STAGGER": {
+  "at": "core/soul_linker.gd:18",
+  "value": 0.8
+ },
+ "soul_linker.KAAHI_HIT": {
+  "at": "core/soul_linker.gd:13",
+  "value": 0.15
+ },
+ "soul_linker.KAAHI_HIT_GAP": {
+  "at": "core/soul_linker.gd:14",
+  "value": 0.4
+ },
+ "soul_linker.KAITE_CHARGES": {
+  "at": "core/soul_linker.gd:9",
+  "value": 5
+ },
+ "soul_linker.KAITE_MECH_CHARGES": {
+  "at": "core/soul_linker.gd:10",
+  "value": 2
+ },
+ "soul_linker.KAITE_SHOTS": {
+  "at": "core/soul_linker.gd:12",
+  "value": [
+   "Disparo",
+   "Fire Bolt"
+  ]
+ },
+ "soul_linker.KAITE_WAVE_RADIUS": {
+  "at": "core/soul_linker.gd:11",
+  "value": 5.5
+ },
+ "soul_linker.KA_KAITE_MULT": {
+  "at": "core/soul_linker.gd:7",
+  "value": 1.2
+ },
+ "soul_linker.KA_KAITE_RADIUS": {
+  "at": "core/soul_linker.gd:8",
+  "value": 3.4
+ },
+ "soul_linker.SPIRIT_TAGS": {
+  "at": "core/soul_linker.gd:15",
+  "value": [
+   "estin",
+   "esma",
+   "esma_x",
+   "eswoo",
+   "soul_link",
+   "ka_kaite",
+   "kaite_wave",
+   "soul_chain"
+  ]
+ },
+ "soul_linker.TALISMAN_WINDOW": {
+  "at": "core/soul_linker.gd:6",
+  "value": 3.0
+ },
+ "soul_linker.WHEEL": {
+  "at": "core/soul_linker.gd:2",
+  "value": [
+   "wizard",
+   "knight",
+   "priest",
+   "assassin",
+   "hunter",
+   "crusader"
+  ]
+ },
+ "soul_linker.WHEEL_GAP": {
+  "at": "core/soul_linker.gd:3",
+  "value": 2.4
+ },
+ "stagger.BROKEN_DMG": {
+  "at": "core/stagger.gd:9",
+  "value": 0.3
+ },
+ "stagger.DEBUFF_GAP": {
+  "at": "core/stagger.gd:154",
+  "value": 3.0
+ },
+ "stagger.GROW": {
+  "at": "core/stagger.gd:3",
+  "value": 1.5
+ },
+ "stagger.LOCK": {
+  "at": "core/stagger.gd:7",
+  "value": 5.0
+ },
+ "stagger.PARTY": {
+  "at": "core/stagger.gd:4",
+  "value": 0.5
+ },
+ "stagger.SIZE": {
+  "at": "core/stagger.gd:2",
+  "value": 40.0
+ },
+ "stagger.SKILL_GAP": {
+  "at": "core/stagger.gd:8",
+  "value": 0.5
+ },
+ "stagger.STUN": {
+  "at": "core/stagger.gd:5",
+  "value": 2.5
+ },
+ "stagger.STUN_MAX": {
+  "at": "core/stagger.gd:6",
+  "value": 4.0
+ },
+ "stagger.THOR_CHAIN_MAX": {
+  "at": "core/stagger.gd:14",
+  "value": 8
+ },
+ "stagger.THOR_CHAIN_RADIUS": {
+  "at": "core/stagger.gd:13",
+  "value": 6.0
+ },
+ "stagger.THOR_CHAIN_SHARE": {
+  "at": "core/stagger.gd:15",
+  "value": 0.5
+ },
+ "stagger.THOR_SPAN": {
+  "at": "core/stagger.gd:11",
+  "value": 8.0
+ },
+ "status_marks.BLEED_SHOW": {
+  "at": "core/status_marks.gd:12",
+  "value": 1200
+ },
+ "status_marks.BOSS_SCALE": {
+  "at": "core/status_marks.gd:8",
+  "value": 1.35
+ },
+ "status_marks.BURN_STEPS": {
+  "at": "core/status_marks.gd:15",
+  "value": 6
+ },
+ "status_marks.CHIP": {
+  "at": "core/status_marks.gd:9",
+  "value": 44
+ },
+ "status_marks.COMMON_ALPHA": {
+  "at": "core/status_marks.gd:98",
+  "value": 0.55
+ },
+ "status_marks.DROP": {
+  "at": "core/status_marks.gd:19",
+  "value": [
+   "...#...",
+   "...#...",
+   "..###..",
+   "..###..",
+   ".#####.",
+   "#######",
+   "#######",
+   ".#####.",
+   "..###.."
+  ]
+ },
+ "status_marks.GAP": {
+  "at": "core/status_marks.gd:6",
+  "value": 3
+ },
+ "status_marks.HUD_SIDE": {
+  "at": "core/status_marks.gd:10",
+  "value": 34.0
+ },
+ "status_marks.ICON": {
+  "at": "core/status_marks.gd:5",
+  "value": 26
+ },
+ "status_marks.ORDER": {
+  "at": "core/status_marks.gd:3",
+  "value": [
+   "poison",
+   "burn",
+   "bleed",
+   "judgment",
+   "stagger"
+  ]
+ },
+ "status_marks.ROWS_MAX": {
+  "at": "core/status_marks.gd:24",
+  "value": 600
+ },
+ "status_marks.SCALE": {
+  "at": "core/status_marks.gd:7",
+  "value": 0.62
+ },
+ "summons.MAX_PLANTS": {
+  "at": "core/summons.gd:3",
+  "value": 14
+ },
+ "summons.NET_WALK_EVERY": {
+  "at": "core/summons.gd:9",
+  "value": 0.12
+ },
+ "titles.HEL_EMBERS": {
+  "at": "core/titles.gd:358",
+  "value": 16
+ },
+ "titles.SUPPORT": {
+  "at": "core/titles.gd:180",
+  "value": [
+   "golden_poring",
+   "angeling"
+  ]
+ },
+ "tower_traps.DODGE_HEAL": {
+  "at": "core/tower_traps.gd:2",
+  "value": 0.02
+ },
+ "town.AGI_SPEED": {
+  "at": "core/town.gd:14",
+  "value": 2.0
+ },
+ "town.ARRIVE_FADE": {
+  "at": "core/town.gd:269",
+  "value": 0.35
+ },
+ "town.ARRIVE_PER_FRAME": {
+  "at": "core/town.gd:268",
+  "value": 2
+ },
+ "town.CHANNEL_BEAMS": {
+  "at": "core/town.gd:16",
+  "value": 4
+ },
+ "town.CLICK_PX": {
+  "at": "core/town.gd:11",
+  "value": 46.0
+ },
+ "town.DEV_NAME_FS": {
+  "at": "core/town.gd:425",
+  "value": 16
+ },
+ "town.DEV_SCALE": {
+  "at": "core/town.gd:363",
+  "value": 1.3
+ },
+ "town.DEV_TITLE_FS": {
+  "at": "core/town.gd:426",
+  "value": 15
+ },
+ "town.EMOTE_EVERY": {
+  "at": "core/town.gd:13",
+  "value": 2.4
+ },
+ "town.FADE_ALPHA": {
+  "at": "core/town.gd:961",
+  "value": 0.35
+ },
+ "town.FADE_NEAR": {
+  "at": "core/town.gd:960",
+  "value": 1.6
+ },
+ "town.HEAD_GAP": {
+  "at": "core/town.gd:428",
+  "value": 0.15
+ },
+ "town.PC_SIT": {
+  "at": "core/town.gd:821",
+  "value": 2
+ },
+ "town.PET_JUMP": {
+  "at": "core/town.gd:667",
+  "value": 9.0
+ },
+ "town.PET_NEAR": {
+  "at": "core/town.gd:666",
+  "value": 1.7
+ },
+ "town.PET_PX": {
+  "at": "core/town.gd:651",
+  "value": 44.0
+ },
+ "town.PET_PX_MVP": {
+  "at": "core/town.gd:652",
+  "value": 68.0
+ },
+ "town.PET_SCALE": {
+  "at": "core/town.gd:650",
+  "value": 0.55
+ },
+ "town.PET_SCALE_MAX": {
+  "at": "core/town.gd:654",
+  "value": 1.0
+ },
+ "town.PET_SCALE_MAX_MVP": {
+  "at": "core/town.gd:655",
+  "value": 1.3
+ },
+ "town.PET_SCALE_MIN": {
+  "at": "core/town.gd:653",
+  "value": 0.22
+ },
+ "town.PORTAL_RANGE": {
+  "at": "core/town.gd:10",
+  "value": 1.2
+ },
+ "town.RADIUS": {
+  "at": "core/town.gd:5",
+  "value": 25.0
+ },
+ "town.RANK_FS": {
+  "at": "core/town.gd:427",
+  "value": 13
+ },
+ "town.REARM_RANGE": {
+  "at": "core/town.gd:9",
+  "value": 3.4
+ },
+ "town.TALK_RANGE": {
+  "at": "core/town.gd:8",
+  "value": 2.2
+ },
+ "town.TITLE_FS": {
+  "at": "core/town.gd:424",
+  "value": 12
+ },
+ "town.VALK_CALL_EVERY": {
+  "at": "core/town.gd:1130",
+  "value": 1.6
+ },
+ "town.WALK_ANIM_AT": {
+  "at": "core/town.gd:15",
+  "value": 1.6
+ },
+ "town_crowd.CHAT_EDGE": {
+  "at": "core/town_crowd.gd:37",
+  "value": 4.0
+ },
+ "town_crowd.CHAT_FS": {
+  "at": "core/town_crowd.gd:19",
+  "value": 40
+ },
+ "town_crowd.CHAT_GAP": {
+  "at": "core/town_crowd.gd:18",
+  "value": 0.8
+ },
+ "town_crowd.CHAT_MAX": {
+  "at": "core/town_crowd.gd:20",
+  "value": 70
+ },
+ "town_crowd.CLEAR": {
+  "at": "core/town_crowd.gd:8",
+  "value": 2.4
+ },
+ "town_crowd.HISTORY_MAX": {
+  "at": "core/town_crowd.gd:581",
+  "value": 30
+ },
+ "town_crowd.MOBILE_MAX": {
+  "at": "core/town_crowd.gd:13",
+  "value": 3
+ },
+ "town_crowd.NAME_DROP": {
+  "at": "core/town_crowd.gd:17",
+  "value": 0.55
+ },
+ "town_crowd.NPC_CLEAR": {
+  "at": "core/town_crowd.gd:15",
+  "value": 3.0
+ },
+ "town_crowd.PLAZA_RADIUS": {
+  "at": "core/town_crowd.gd:7",
+  "value": 21.0
+ },
+ "town_crowd.PORTAL_CLEAR": {
+  "at": "core/town_crowd.gd:14",
+  "value": 4.5
+ },
+ "town_crowd.RECONNECT_EDGE": {
+  "at": "core/town_crowd.gd:46",
+  "value": 56.0
+ },
+ "town_crowd.RECONNECT_FADE": {
+  "at": "core/town_crowd.gd:47",
+  "value": 0.25
+ },
+ "town_crowd.SIGN_CHARS": {
+  "at": "core/town_crowd.gd:6",
+  "value": 18
+ },
+ "town_crowd.SIT": {
+  "at": "core/town_crowd.gd:12",
+  "value": 2
+ },
+ "town_crowd.TARGET_W": {
+  "at": "core/town_crowd.gd:584",
+  "value": 58.0
+ },
+ "town_crowd.VANISH_EVERY": {
+  "at": "core/town_crowd.gd:44",
+  "value": 0.7
+ },
+ "town_crowd.WALK_RADIUS": {
+  "at": "core/town_crowd.gd:16",
+  "value": 17.0
+ },
+ "town_crowd.WALK_SPEED": {
+  "at": "core/town_crowd.gd:9",
+  "value": 3.2
+ },
+ "trade.MAX_ENTRIES": {
+  "at": "core/trade.gd:4",
+  "value": 12
+ },
+ "trade.OUT_TRIES": {
+  "at": "core/trade.gd:21",
+  "value": 120
+ },
+ "trade.SEEN_KEEP": {
+  "at": "core/trade.gd:24",
+  "value": 100
+ },
+ "trailer.PLAZA_LINES": {
+  "at": "core/trailer.gd:4",
+  "value": [
+   "lf party Glast Heim, need 2",
+   "anyone for Endless Tower?",
+   "gg",
+   "WTS Poring Card",
+   "nice wings!",
+   "Morroc down!! gg",
+   "who wants to farm Baphomet?",
+   "lol",
+   "+10 finally!!",
+   "festival run anyone?",
+   "thx for the party",
+   "that railgun is insane",
+   "hi all",
+   "brb food"
+  ]
+ },
+ "uniques.ANTS": {
+  "at": "core/uniques.gd:7",
+  "value": [
+   "andre",
+   "piere",
+   "deniro"
+  ]
+ },
+ "uniques.BONE_SK": {
+  "at": "core/uniques.gd:3",
+  "value": {
+   "speed": 5.4,
+   "tick": 0.6
+  }
+ },
+ "uniques.MAYA_SK": {
+  "at": "core/uniques.gd:5",
+  "value": {
+   "speed": 5.2,
+   "tick": 0.8
+  }
+ },
+ "uniques.PLAGUE_PICK_GAP": {
+  "at": "core/uniques.gd:1175",
+  "value": 0.2
+ },
+ "updater.MANIFEST_TIMEOUT": {
+  "at": "autoload/updater.gd:6",
+  "value": 8.0
+ },
+ "valhalla.CHEER_EVERY": {
+  "at": "core/valhalla.gd:20",
+  "value": 2.2
+ },
+ "valhalla.CHEER_RANGE": {
+  "at": "core/valhalla.gd:19",
+  "value": 5.0
+ },
+ "valhalla.CLOUDS": {
+  "at": "core/valhalla.gd:24",
+  "value": 46
+ },
+ "valhalla.CLOUD_TEXTURES": {
+  "at": "core/valhalla.gd:23",
+  "value": [
+   "cloud1",
+   "cloud2",
+   "cloud3",
+   "cloud4",
+   "cloud11"
+  ]
+ },
+ "valhalla.PORTAL_LIFT": {
+  "at": "core/valhalla.gd:17",
+  "value": 0.9
+ },
+ "valhalla.PORTAL_RANGE": {
+  "at": "core/valhalla.gd:16",
+  "value": 1.1
+ },
+ "valhalla.REARM_RANGE": {
+  "at": "core/valhalla.gd:15",
+  "value": 3.6
+ },
+ "valhalla.TALK_RANGE": {
+  "at": "core/valhalla.gd:14",
+  "value": 2.6
+ },
+ "valhalla.WALK_SPEED": {
+  "at": "core/valhalla.gd:13",
+  "value": 5.2
+ },
+ "vfx.ADD_BOOST": {
+  "at": "core/vfx.gd:28",
+  "value": 1.5
+ },
+ "vfx.AMBIENT_BOOST": {
+  "at": "core/vfx.gd:31",
+  "value": 1.0
+ },
+ "vfx.CRACK_SIZE": {
+  "at": "core/vfx.gd:303",
+  "value": 256
+ },
+ "vfx.DANGER_PRIORITY": {
+  "at": "core/vfx.gd:7",
+  "value": 14
+ },
+ "vfx.FLAT_MAX": {
+  "at": "core/vfx.gd:160",
+  "value": 512
+ },
+ "vfx.FLAT_START": {
+  "at": "core/vfx.gd:161",
+  "value": 32
+ },
+ "vfx.SPARKS_PER_FRAME": {
+  "at": "core/vfx.gd:1355",
+  "value": 36
+ },
+ "vfx.SUN_BOOST": {
+  "at": "core/vfx.gd:32",
+  "value": 1.0
+ },
+ "vfx.TRAIL_PER_FRAME": {
+  "at": "core/vfx.gd:15",
+  "value": 16
+ },
+ "wb_portal.BOARD_GAP": {
+  "at": "core/wb_portal.gd:8",
+  "value": 6.0
+ },
+ "wb_portal.BOARD_HEAD": {
+  "at": "core/wb_portal.gd:7",
+  "value": 3.4
+ },
+ "wb_portal.BOARD_NEAR": {
+  "at": "core/wb_portal.gd:9",
+  "value": 9.0
+ },
+ "wb_portal.BOARD_W": {
+  "at": "core/wb_portal.gd:6",
+  "value": 170
+ },
+ "wb_portal.RANGE": {
+  "at": "core/wb_portal.gd:3",
+  "value": 0.9
+ },
+ "wb_portal.REFRESH": {
+  "at": "core/wb_portal.gd:2",
+  "value": 60.0
+ },
+ "wb_portal.SCALE": {
+  "at": "core/wb_portal.gd:5",
+  "value": 1.1
+ },
+ "weather.WEATHER_PUFFS": {
+  "at": "core/weather.gd:62",
+  "value": 7
+ },
+ "web_host.HOME_HINT_SECONDS": {
+  "at": "core/web_host.gd:34",
+  "value": 14.0
+ },
+ "web_host.HOME_HINT_TIMES": {
+  "at": "core/web_host.gd:33",
+  "value": 5
+ },
+ "web_packs.KEEP": {
+  "at": "core/web_packs.gd:6",
+  "value": {
+   "bgm": 4,
+   "late": 99,
+   "map": 6
+  }
+ },
+ "web_packs.KEEP_TOUCH": {
+  "at": "core/web_packs.gd:7",
+  "value": {
+   "bgm": 2,
+   "late": 99,
+   "map": 2
+  }
+ },
+ "web_packs.LATE_NEEDED": {
+  "at": "core/web_packs.gd:9",
+  "value": [
+   "late:models",
+   "late:mobs"
+  ]
+ },
+ "web_packs.TRIES": {
+  "at": "core/web_packs.gd:5",
+  "value": 3
+ }
+}

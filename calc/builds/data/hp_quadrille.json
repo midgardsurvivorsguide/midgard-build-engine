@@ -1,0 +1,574 @@
+{
+ "_doc": "High-Priest Quadrille (Heal smite x Lex Aeterna), build do Mochi (Discord, v0.2.8). Gear/pacts/dishes/pet do post; skills = tela de resultado Nv 555 (Increase AGI 10 pelo UPDATE). Conta do usuário (acct, álbum, refino +10/grade 5, potenciais 3x stats, Wings of Hel 7*). Suposições: capa 'Flamelord' = Phoenix Mantle (não existe capa Flame Lord; é a capa do set Anillos de Llama); atributos = mesmo total de pontos do save do Champion, LUK 100 / INT 100 / resto DEX, STR/AGI/VIT banidos. Signum sem EX (o print mostra Signum Crucis).",
+ "build": {
+  "gear": {
+   "weapon": {
+    "id": "morning_star",
+    "cards": [
+     "mastering_card",
+     "mastering_card",
+     "mastering_card",
+     "mastering_card"
+    ],
+    "slots": 3,
+    "extra_slots": 1,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": "resonant",
+    "hel": false
+   },
+   "head": {
+    "id": "flame_lord_crown",
+    "cards": [
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "slots": 0,
+    "extra_slots": 2,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": false
+   },
+   "mid": {
+    "id": "elven_ears",
+    "cards": [
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "slots": 3,
+    "extra_slots": 1,
+    "refine": 0,
+    "grade": 0,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": "resonant",
+    "hel": false
+   },
+   "low": {
+    "id": "pipe",
+    "cards": [],
+    "slots": 0,
+    "extra_slots": 0,
+    "refine": 0,
+    "grade": 0,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": "resonant",
+    "hel": false
+   },
+   "armor": {
+    "id": "odin_blessing",
+    "cards": [
+     "angeling_card",
+     "angeling_card"
+    ],
+    "slots": 0,
+    "extra_slots": 2,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": false
+   },
+   "shield": {
+    "id": "golden_bug_shell",
+    "cards": [
+     "turtle_champion_card",
+     "turtle_champion_card"
+    ],
+    "slots": 0,
+    "extra_slots": 2,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": false
+   },
+   "garment": {
+    "id": "phoenix_mantle",
+    "cards": [
+     "nine_tail_card",
+     "nine_tail_card"
+    ],
+    "slots": 0,
+    "extra_slots": 2,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": false
+   },
+   "shoes": {
+    "id": "odin_boots",
+    "cards": [
+     "hodremlin_card",
+     "eddga_card"
+    ],
+    "slots": 0,
+    "extra_slots": 2,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": false
+   },
+   "acc1": {
+    "id": "ring_flame_lord",
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "slots": 0,
+    "extra_slots": 2,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": false
+   },
+   "acc2": {
+    "id": "ring_flame_lord",
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "slots": 0,
+    "extra_slots": 2,
+    "refine": 10,
+    "grade": 5,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": false
+   },
+   "wings": {
+    "id": "sword_wings",
+    "cards": [
+     "beelzebub_card",
+     "beelzebub_card"
+    ],
+    "slots": 0,
+    "extra_slots": 1,
+    "refine": 10,
+    "grade": 0,
+    "pot": {
+     "tier": 3,
+     "lines": [
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      },
+      {
+       "k": "stats",
+       "t": 3,
+       "p": true
+      }
+     ]
+    },
+    "trait": null,
+    "hel": true
+   },
+   "soul": {
+    "id": "soul_quadrille",
+    "cards": [],
+    "slots": 0,
+    "extra_slots": 0,
+    "refine": 0,
+    "grade": 0,
+    "pot": {},
+    "trait": null,
+    "hel": false
+   }
+  },
+  "album": [
+   "angeling_card",
+   "mastering_card",
+   "argiope_card",
+   "cookie_xmas_card"
+  ],
+  "pet": "randgris_fallen",
+  "dishes": [
+   "mastela_wine",
+   "immortal_stew",
+   "steamed_tongue"
+  ],
+  "pacts": [
+   "overload",
+   "agony",
+   "grace"
+  ],
+  "plag": "meltdown",
+  "base": {
+   "agi": 2,
+   "dex": 2,
+   "int": 4,
+   "luk": 26,
+   "str": 2,
+   "vit": 3
+  },
+  "acct": {
+   "marks": 17,
+   "boons": 12,
+   "gods": [
+    "freyja",
+    "freyja",
+    "freyja",
+    "emperium",
+    "niflheim",
+    "emperium",
+    "odin",
+    "loki",
+    "thor",
+    "odin",
+    "yggdrasil",
+    "loki",
+    "niflheim",
+    "emperium",
+    "emperium",
+    "loki",
+    "odin",
+    "valkyrie",
+    "freyja",
+    "niflheim",
+    "freyja",
+    "freyja",
+    "loki",
+    "thor",
+    "loki",
+    "emperium",
+    "odin",
+    "emperium",
+    "odin",
+    "valkyrie"
+   ],
+   "karma_altars": [],
+   "upgrades": {
+    "angelus": 5,
+    "battle_manual": 5,
+    "blessing": 5,
+    "bloody_branch": 5,
+    "bubble_gum": 5,
+    "card_slot": 3,
+    "doom": 1,
+    "fly_wing": 20,
+    "fury": 5,
+    "gloria": 5,
+    "greed": 10,
+    "hp_recovery": 5,
+    "increase_agi": 5,
+    "kafra_amount": 2,
+    "kafra_area": 5,
+    "kafra_blow": 2,
+    "kafra_cart": 6,
+    "kafra_status": 5,
+    "kafra_storage": 48,
+    "kafra_summon": 5,
+    "magnificat": 5,
+    "magnifier": 5,
+    "memorize": 5,
+    "mvp_pride": 1,
+    "passive_slot": 2,
+    "sage_book": 1,
+    "sage_root": 5,
+    "sage_start": 2,
+    "telescope": 6,
+    "vultures_eye": 5,
+    "yggdrasil_fruit": 5,
+    "yggdrasil_leaf": 2
+   },
+   "tower_power": 0.5
+  },
+  "stew_hp": 40000,
+  "max_skills": 6,
+  "allstat": 17,
+  "job": [
+   "acolyte",
+   "job2",
+   "trans"
+  ]
+ },
+ "levels": {
+  "550": {
+   "skills": {
+    "heal": 152,
+    "blessing": 52,
+    "meltdown": 152,
+    "increase_agi": 10,
+    "divine_judgment": 3,
+    "signum_crucis": 150,
+    "lex_aeterna": 152,
+    "aspersio": 1,
+    "mace_mastery": 1
+   },
+   "stats": {
+    "str": 2,
+    "agi": 2,
+    "vit": 3,
+    "int": 100,
+    "luk": 100,
+    "dex": 656
+   }
+  },
+  "565": {
+   "skills": {
+    "heal": 152,
+    "blessing": 52,
+    "meltdown": 152,
+    "increase_agi": 10,
+    "divine_judgment": 3,
+    "signum_crucis": 150,
+    "lex_aeterna": 152,
+    "aspersio": 1,
+    "mace_mastery": 1
+   },
+   "stats": {
+    "str": 2,
+    "agi": 2,
+    "vit": 3,
+    "int": 100,
+    "luk": 100,
+    "dex": 662
+   }
+  },
+  "580": {
+   "skills": {
+    "heal": 152,
+    "blessing": 52,
+    "meltdown": 152,
+    "increase_agi": 10,
+    "divine_judgment": 3,
+    "signum_crucis": 150,
+    "lex_aeterna": 152,
+    "aspersio": 1,
+    "mace_mastery": 1
+   },
+   "stats": {
+    "str": 2,
+    "agi": 2,
+    "vit": 3,
+    "int": 100,
+    "luk": 100,
+    "dex": 674
+   }
+  },
+  "555": {
+   "skills": {
+    "heal": 152,
+    "blessing": 52,
+    "meltdown": 152,
+    "increase_agi": 10,
+    "divine_judgment": 3,
+    "signum_crucis": 150,
+    "lex_aeterna": 152,
+    "aspersio": 1,
+    "mace_mastery": 1
+   },
+   "stats": {
+    "str": 2,
+    "agi": 2,
+    "vit": 3,
+    "int": 100,
+    "luk": 100,
+    "dex": 658
+   }
+  }
+ }
+}

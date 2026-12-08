@@ -1,0 +1,12 @@
+16:45:05   130.410  evals     1  start (stalker, Lv 630, budget 1985)
+16:45:05   130.410  evals     1  == round 1
+16:48:48   130.842  evals    20  points 150: dex -> luk
+16:51:49   130.899  evals    39  points 150: dex -> str
+17:01:39   131.039  evals    85  points 50: luk -> dex
+18:27:30   131.039  evals   865  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'lord_of_death_card', 'randgris_fallen_card', 'wolf_card', 'dark_priest_card', 'owl_duke_card', 'marionette_card']...
+18:34:25   131.085  evals  1060  cards shoes all -> ['moonlight_card']
+19:05:08   131.085  evals  2324  == round 2
+19:08:18   131.085  evals  2445  points 1: str -> weapon_perfection
+20:10:47   131.085  evals  4474  == round 3
+21:20:00   131.085  evals  4694  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'wolf_card', 'dark_priest_card', 'whikebain_card', 'rawrel_card', 'obeaune_card', 'blazer_card']...
+21:24:28   131.085  evals  4827  saved out_opt/st630bs.json

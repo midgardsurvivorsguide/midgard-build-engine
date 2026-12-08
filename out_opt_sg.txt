@@ -1,0 +1,155 @@
+06:47:03    55.431  evals     1  start (star_gladiator, Lv 565, budget 1517)
+06:47:03    55.431  evals     1  == round 1
+06:47:06    65.237  evals    15  points 150: dex -> agi
+06:47:07    66.909  evals    28  points 150: dex -> str
+06:47:09    67.170  evals    40  points 150: luk -> str
+06:47:13    67.732  evals    73  points 50: dex -> agi
+06:47:15    68.108  evals    90  points 50: flying_kick -> luk
+06:47:17    68.479  evals   106  points 50: dex -> str
+06:47:19    68.817  evals   121  points 50: warmth_stars -> str
+06:47:20    69.140  evals   135  points 50: heel_drop -> luk
+06:47:22    69.457  evals   148  points 50: tornado_kick -> str
+06:47:26    69.561  evals   178  points 15: dex -> str
+06:47:29    73.249  evals   203  skill flying_kick -> swap
+06:47:30    76.184  evals   213  skill heel_drop -> swap
+06:47:31    76.189  evals   223  skill tornado_kick -> swap
+06:47:31    77.361  evals   233  skill warmth_stars -> swap
+06:47:33    77.369  evals   251  skill add
+06:47:39    79.186  evals   303  gear weapon -> None
+06:47:41    79.329  evals   313  gear shield -> guard
+06:47:43    84.786  evals   337  gear head -> cap
+06:47:45    85.198  evals   345  gear mid -> sunglasses
+06:47:47    85.413  evals   353  gear low -> pipe
+06:47:50    86.234  evals   372  gear armor -> cotton_shirt
+06:47:52    86.861  evals   389  gear garment -> ragamuffin_manteau
+06:47:55    87.721  evals   403  gear shoes -> crystal_pumps
+06:47:59    88.336  evals   431  gear acc1 -> safety_ring
+06:48:04    88.827  evals   459  gear acc2 -> safety_ring
+06:48:37    88.827  evals   646  card pool: ['argiope_card', 'hornet_card', 'zenorc_card', 'hodremlin_card', 'beelzebub_card', 'osiris_card', 'apocalips_card', 'hydra_card', 'vanberk_card', 'deniro_card']...
+06:48:37    89.118  evals   647  cards shield all -> []
+06:48:39    89.460  evals   654  cards head all -> []
+06:48:42    89.736  evals   673  cards mid all -> []
+06:48:45    90.216  evals   689  cards armor all -> []
+06:48:51    90.692  evals   713  cards garment all -> []
+06:48:55    91.641  evals   740  cards shoes all -> []
+06:48:55    91.731  evals   744  cards shoes[0] -> ['hodremlin_card']
+06:48:58    91.967  evals   752  cards acc1 all -> []
+06:49:02    92.180  evals   765  cards acc2 all -> []
+06:49:14    92.741  evals   797  cards wings all -> []
+06:49:21    92.779  evals   820  cards wings[0] -> ['apocalips_card']
+06:49:43    93.554  evals   865  cards weapon all -> []
+06:49:51    93.593  evals   887  cards weapon[0] -> ['argiope_card']
+06:50:19    93.781  evals   965  trait low -> None
+06:50:22    93.994  evals   977  trait armor -> None
+06:50:25    94.047  evals   994  pots shield all -> stats
+06:50:29    94.059  evals  1011  pot shield[0] -> boss
+06:50:44    94.074  evals  1062  pots head all -> stats
+06:53:36    94.321  evals  1782  album[0] -> -
+06:53:50    94.519  evals  1838  album[1] -> -
+06:54:05    94.691  evals  1893  album[2] -> -
+06:54:17    94.829  evals  1947  album[3] -> -
+06:54:22    96.530  evals  1973  pact[0] -> -
+06:54:27    97.393  evals  1998  pact[1] -> -
+06:54:33    98.258  evals  2022  pact[2] -> -
+06:54:36    98.464  evals  2035  dish[0] -> -
+06:54:39    98.566  evals  2047  dish[1] -> -
+06:54:42    98.586  evals  2058  dish[2] -> -
+06:54:52    98.817  evals  2111  pet -> 
+06:54:52    98.817  evals  2111  == round 2
+06:54:56   101.038  evals  2126  points 50: str -> peaceful_break
+06:55:00   102.149  evals  2140  points 50: str -> peaceful_break
+06:55:04   103.064  evals  2154  points 50: str -> dex
+06:55:09   103.842  evals  2169  points 50: str -> int
+06:55:14   104.545  evals  2185  points 50: str -> peaceful_break
+06:55:18   105.156  evals  2201  points 50: str -> hatred_stars
+06:55:23   105.809  evals  2218  points 50: str -> dex
+06:55:28   106.285  evals  2235  points 50: str -> dex
+06:55:32   106.766  evals  2252  points 50: str -> int
+06:55:38   107.150  evals  2269  points 50: str -> dex
+06:55:43   107.733  evals  2286  points 50: str -> hatred_stars
+06:55:48   108.132  evals  2303  points 50: str -> int
+06:55:52   108.284  evals  2322  points 15: str -> hatred_stars
+06:55:57   108.449  evals  2339  points 15: str -> dex
+06:56:01   108.569  evals  2356  points 15: str -> int
+06:56:06   108.668  evals  2373  points 15: str -> dex
+06:56:10   108.784  evals  2390  points 15: str -> hatred_stars
+06:56:14   108.875  evals  2407  points 15: str -> agi
+06:56:19   108.998  evals  2424  points 15: str -> int
+06:56:23   109.182  evals  2441  points 15: str -> int
+06:56:28   109.350  evals  2458  points 15: str -> dex
+06:56:32   109.511  evals  2475  points 15: str -> int
+06:56:38   109.686  evals  2492  points 15: str -> int
+06:56:42   109.878  evals  2509  points 15: str -> int
+06:56:48   109.925  evals  2530  points 5: union -> int
+06:56:53   109.965  evals  2548  points 5: heel_drop -> int
+06:56:58   110.003  evals  2565  points 5: luk -> int
+06:57:05   110.016  evals  2584  points 5: luk -> agi
+06:57:11   110.029  evals  2601  points 5: luk -> int
+06:57:16   110.049  evals  2618  points 5: luk -> dex
+06:57:20   110.056  evals  2635  points 5: peaceful_break -> hatred_stars
+06:57:25   110.062  evals  2652  points 5: luk -> int
+06:57:29   110.071  evals  2669  points 5: luk -> peaceful_break
+06:57:34   110.093  evals  2686  points 5: luk -> agi
+06:57:40   110.107  evals  2704  points 5: luk -> peaceful_break
+06:57:52   110.125  evals  2746  points 1: union -> int
+06:57:59   110.125  evals  2766  points 1: union -> str
+06:58:18   110.205  evals  2834  skill warmth_sun -> swap
+06:58:33   110.504  evals  2910  gear shield -> valkyrja_shield
+06:58:45   110.539  evals  2969  gear armor -> tights
+06:58:48   110.798  evals  2986  gear garment -> vampire_familiar
+06:58:56   111.833  evals  3028  gear acc1 -> vampire_fang
+06:59:01   112.611  evals  3056  gear acc2 -> critical_ring
+06:59:13   113.071  evals  3114  gear soul -> None
+06:59:56   113.071  evals  3298  card pool: ['osiris_card', 'argiope_card', 'apocalips_card', 'hydra_card', 'satan_morroc_card', 'mistress_card', 'vitata_card', 'nine_tail_card', 'deniro_card', 'observation_card']...
+07:00:01   113.119  evals  3316  cards head all -> ['observation_card']
+07:00:12   113.156  evals  3360  cards armor all -> ['piere_card']
+07:00:13   113.156  evals  3364  cards armor[0] -> ['satan_morroc_card']
+07:00:20   113.420  evals  3386  cards garment all -> ['beelzebub_card']
+07:00:27   113.508  evals  3414  cards shoes[1] -> ['hodremlin_card']
+07:00:29   113.521  evals  3420  cards acc1 all -> ['deniro_card']
+07:00:45   113.534  evals  3476  cards wings all -> ['beelzebub_card']
+07:00:53   113.602  evals  3501  cards wings[0] -> ['osiris_card']
+07:01:40   113.666  evals  3622  trait shield -> None
+07:01:49   113.977  evals  3662  pots shield all -> stats
+07:02:03   114.334  evals  3730  pots head all -> boss
+07:04:43   114.420  evals  4501  album[1] -> apocalips_card
+07:05:11   114.428  evals  4609  album[3] -> vanberk_card
+07:05:30   114.560  evals  4703  dish[1] -> lutie_pancake
+07:05:32   114.610  evals  4714  dish[2] -> lucky_soup
+07:05:48   114.829  evals  4785  points 15: str -> dex
+07:05:52   114.984  evals  4802  points 15: str -> dex
+07:05:55   115.174  evals  4819  points 15: str -> dex
+07:05:59   115.284  evals  4836  points 15: str -> int
+07:06:04   115.484  evals  4853  points 15: str -> dex
+07:06:09   115.636  evals  4870  points 15: str -> dex
+07:06:13   115.816  evals  4887  points 15: str -> dex
+07:06:16   115.825  evals  4903  points 15: peaceful_break -> agi
+07:06:20   115.856  evals  4919  points 15: luk -> agi
+07:06:24   115.910  evals  4935  points 15: luk -> dex
+07:06:27   115.930  evals  4951  points 15: luk -> dex
+07:06:30   115.998  evals  4967  points 15: luk -> dex
+07:06:34   116.000  evals  4985  points 5: dex -> hatred_stars
+07:06:37   116.018  evals  5001  points 5: luk -> dex
+07:06:41   116.038  evals  5016  points 5: luk -> dex
+07:06:44   116.048  evals  5032  points 5: luk -> dex
+07:06:48   116.057  evals  5048  points 5: luk -> dex
+07:06:52   116.069  evals  5064  points 5: luk -> dex
+07:06:55   116.079  evals  5080  points 5: luk -> dex
+07:06:59   116.080  evals  5096  points 5: int -> dex
+07:07:05   116.090  evals  5112  points 5: luk -> dex
+07:07:09   116.098  evals  5128  points 5: luk -> dex
+07:07:14   116.102  evals  5144  points 5: luk -> dex
+07:07:18   116.103  evals  5160  points 5: luk -> dex
+07:07:22   116.107  evals  5182  points 1: union -> dex
+07:07:26   116.137  evals  5202  points 1: union -> dex
+07:07:31   116.141  evals  5221  points 1: heel_drop -> dex
+07:07:35   116.146  evals  5240  points 1: heel_drop -> dex
+07:07:39   116.149  evals  5259  points 1: luk -> dex
+07:07:43   116.152  evals  5278  points 1: heel_drop -> dex
+07:07:48   116.160  evals  5297  points 1: heel_drop -> dex
+07:07:52   116.161  evals  5315  points 1: str -> dex
+07:07:55   116.161  evals  5332  points 1: luk -> int
+07:07:59   116.161  evals  5349  points 1: luk -> dex
+07:08:03   116.168  evals  5366  points 1: luk -> dex
+07:08:06   116.175  evals  5383  points 1: luk -> dex
+07:08:06   116.175  evals  5383  saved <project>\builds\model\out_opt\star_gladiator.json

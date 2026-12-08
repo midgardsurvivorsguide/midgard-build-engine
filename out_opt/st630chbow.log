@@ -1,0 +1,70 @@
+08:23:35   114.907  evals     1  start (stalker, Lv 630, budget 1878)
+08:23:35   114.907  evals     1  == round 1
+08:33:34   115.904  evals    56  points 50: agi -> vit
+08:38:17   116.800  evals    85  points 50: int -> vit
+08:43:06   117.491  evals   113  points 50: double_strafe -> vit
+08:47:18   118.228  evals   141  points 50: double_strafe -> luk
+08:52:27   118.595  evals   168  points 50: vultures_eye -> dex
+08:57:06   119.078  evals   194  points 50: gangster_paradise -> vit
+09:02:36   119.275  evals   220  points 50: str -> dex
+09:16:42   119.371  evals   281  points 15: double_strafe -> intimidate
+09:23:22   119.504  evals   312  points 15: double_strafe -> grand_cross
+09:29:49   119.772  evals   342  points 15: faith -> vit
+09:34:42   120.076  evals   372  points 15: preserve -> vit
+09:39:46   120.313  evals   401  points 15: int -> dex
+09:44:29   120.368  evals   429  points 15: faith -> dex
+09:49:25   120.613  evals   457  points 15: faith -> signum_crucis
+09:53:58   120.909  evals   484  points 15: snatcher -> str
+10:08:45   122.266  evals   566  skill double_strafe -> swap
+10:14:54   126.308  evals   700  gear weapon -> arbalest
+10:15:54   126.345  evals   719  gear head -> ribbon
+10:16:24   126.988  evals   727  gear mid -> ifrit_eye
+10:17:48   127.314  evals   755  gear armor -> odin_blessing
+10:18:46   127.978  evals   774  gear garment -> odin_mantle
+10:20:51   129.128  evals   821  gear acc1 -> diabolus_ring
+10:22:23   129.701  evals   854  gear acc2 -> diabolus_ring
+10:26:02   131.073  evals   936  gear soul -> soul_tiger_footskin
+10:35:50   131.073  evals  1120  card pool: ['mastering_card', 'katrinn_card', 'angeling_card', 'argiope_card', 'vanberk_card', 'turtle_general_card', 'randgris_fallen_card', 'ifrit_card', 'mistress_card', 'garm_card']...
+10:36:17   131.132  evals  1125  cards head all -> ['dark_priest_card']
+10:38:06   131.262  evals  1151  cards mid all -> ['dark_priest_card']
+10:39:01   131.515  evals  1167  cards armor all -> ['cookie_xmas_card']
+10:39:28   131.572  evals  1173  cards armor[0] -> ['satan_morroc_card']
+10:40:22   131.821  evals  1187  cards garment all -> ['nine_tail_card']
+10:41:08   131.859  evals  1196  cards garment[0] -> ['necromancer_card']
+10:42:21   132.076  evals  1210  cards acc1 all -> ['vitata_card']
+10:43:36   132.134  evals  1226  cards acc2 all -> ['smokie_card']
+10:47:28   132.174  evals  1287  cards wings[0] -> ['randgris_fallen_card']
+10:48:55   133.393  evals  1311  cards weapon all -> ['argiope_card']
+10:57:13   133.724  evals  1415  trait head -> venom
+10:58:50   134.000  evals  1438  trait weapon -> hunter
+11:22:13   134.619  evals  1796  pots shoes all -> stats
+11:49:27   134.877  evals  2173  album[0] -> vanberk_card
+11:54:32   134.991  evals  2227  album[1] -> knight_of_windstorm_card
+12:04:20   134.994  evals  2335  album[3] -> thanatos_card
+12:08:40   135.685  evals  2383  pact[1] -> vengeance
+12:10:10   136.230  evals  2407  pact[2] -> agony
+12:10:59   136.309  evals  2418  dish[0] -> fried_grasshopper
+12:16:49   136.334  evals  2492  pet -> reginleif
+12:16:49   136.334  evals  2492  == round 2
+12:19:31   136.373  evals  2519  points 50: dex -> vit
+12:24:25   136.647  evals  2574  points 15: agi -> meltdown
+12:26:49   136.692  evals  2600  points 15: signum_crucis -> dex
+12:30:39   136.756  evals  2657  points 5: reject_sword -> str
+12:35:41   136.836  evals  2722  points 1: back_stab -> agi
+12:38:28   136.871  evals  2755  points 1: agi -> preserve
+12:40:31   136.921  evals  2786  points 1: preserve -> dex
+12:42:24   136.936  evals  2816  points 1: reject_sword -> grand_cross
+13:14:39   136.940  evals  3308  cards armor all -> ['cookie_xmas_card']
+13:16:04   136.983  evals  3329  cards garment all -> ['nine_tail_card']
+13:16:31   137.000  evals  3337  cards garment[0] -> ['beelzebub_card']
+13:18:41   137.147  evals  3365  cards acc2 all -> ['vitata_card']
+13:22:14   137.212  evals  3426  cards wings[0] -> ['apocalips_card']
+14:30:34   137.307  evals  4362  album[1] -> argiope_card
+14:34:24   137.494  evals  4416  album[2] -> turtle_general_card
+14:49:07   137.494  evals  4627  == round 3
+14:53:01   137.497  evals  4684  points 15: meltdown -> luk
+14:56:48   137.503  evals  4741  points 5: preserve -> dex
+14:58:42   137.504  evals  4768  points 5: grand_cross -> gangster_paradise
+15:00:19   137.543  evals  4796  points 5: signum_crucis -> grand_cross
+15:44:33   137.543  evals  5456  card pool: ['vanberk_card', 'turtle_general_card', 'argiope_card', 'thanatos_card', 'vitata_card', 'nine_tail_card', 'randgris_card', 'vadon_card', 'apocalips_card', 'mistress_card']...
+15:56:25   137.559  evals  5634  cards wings[0] -> ['thanatos_card']

@@ -1,0 +1,758 @@
+{
+ "item:kamaitachi": {
+  "es": "Kamaitachi",
+  "en": "Kamaitachi",
+  "pt": "Kamaitachi",
+  "zh_TW": "Kamaitachi"
+ },
+ "item:kagekiri": {
+  "es": "Kagekiri",
+  "en": "Kagekiri",
+  "pt": "Kagekiri",
+  "zh_TW": "Kagekiri"
+ },
+ "item:apple_of_archer": {
+  "es": "Apple of Archer",
+  "en": "Apple of Archer",
+  "pt": "Maçã do Arqueiro",
+  "zh_TW": "Apple of Archer"
+ },
+ "item:sunglasses": {
+  "es": "Sunglasses",
+  "en": "Sunglasses",
+  "pt": "Óculos Escuros",
+  "zh_TW": "Sunglasses"
+ },
+ "item:fish_in_mouth": {
+  "es": "Fish in Mouth",
+  "en": "Fish in Mouth",
+  "pt": "Peixe na Boca",
+  "zh_TW": "Fish in Mouth"
+ },
+ "item:tights": {
+  "es": "Tights",
+  "en": "Tights",
+  "pt": "Malha",
+  "zh_TW": "Tights"
+ },
+ "item:pauldron": {
+  "es": "Pauldron",
+  "en": "Pauldron",
+  "pt": "Ombreira",
+  "zh_TW": "Pauldron"
+ },
+ "item:high_heels": {
+  "es": "High Heels",
+  "en": "High Heels",
+  "pt": "Sapatos de Salto Alto",
+  "zh_TW": "High Heels"
+ },
+ "item:bow_thimble": {
+  "es": "Bow Thimble",
+  "en": "Bow Thimble",
+  "pt": "Dedeira de Arqueiro",
+  "zh_TW": "Bow Thimble"
+ },
+ "item:ring": {
+  "es": "Ring",
+  "en": "Ring",
+  "pt": "Anel",
+  "zh_TW": "Ring"
+ },
+ "item:angel_kiss": {
+  "es": "Angel's Kiss",
+  "en": "Angel's Kiss",
+  "pt": "Beijo do Anjo",
+  "zh_TW": "Angel's Kiss"
+ },
+ "item:glacial_heart": {
+  "es": "Glacial Heart",
+  "en": "Glacial Heart",
+  "pt": "Coração Glacial",
+  "zh_TW": "Glacial Heart"
+ },
+ "item:odin_blessing": {
+  "es": "Odin's Blessing",
+  "en": "Odin's Blessing",
+  "pt": "Bênção de Odin",
+  "zh_TW": "Odin's Blessing"
+ },
+ "item:odin_boots": {
+  "es": "Boots of Odin",
+  "en": "Boots of Odin",
+  "pt": "Botas de Odin",
+  "zh_TW": "Boots of Odin"
+ },
+ "item:diabolus_ring": {
+  "es": "Diabolus Ring",
+  "en": "Diabolus Ring",
+  "pt": "Anel de Diabolus",
+  "zh_TW": "Diabolus Ring"
+ },
+ "item:sword_wings": {
+  "es": "Sword Wings",
+  "en": "Sword Wings",
+  "pt": "Asas de Espada",
+  "zh_TW": "Sword Wings"
+ },
+ "card:argiope_card": {
+  "es": "Argiope Card",
+  "en": "Argiope Card",
+  "pt": "Carta Argiope",
+  "zh_TW": "Argiope Card"
+ },
+ "card:skel_soldier_card": {
+  "es": "Soldier Skeleton Card",
+  "en": "Soldier Skeleton Card",
+  "pt": "Carta Esqueleto Soldado",
+  "zh_TW": "Soldier Skeleton Card"
+ },
+ "card:nine_tail_card": {
+  "es": "Nine Tail Card",
+  "en": "Nine Tail Card",
+  "pt": "Carta Nove Caudas",
+  "zh_TW": "Nine Tail Card"
+ },
+ "card:kukre_card": {
+  "es": "Kukre Card",
+  "en": "Kukre Card",
+  "pt": "Carta Kukre",
+  "zh_TW": "Kukre Card"
+ },
+ "card:isis_card": {
+  "es": "Isis Card",
+  "en": "Isis Card",
+  "pt": "Carta Ísis",
+  "zh_TW": "Isis Card"
+ },
+ "card:vitata_card": {
+  "es": "Vitata Card",
+  "en": "Vitata Card",
+  "pt": "Carta Vitata",
+  "zh_TW": "Vitata Card"
+ },
+ "card:tarou_card": {
+  "es": "Tarou Card",
+  "en": "Tarou Card",
+  "pt": "Carta Tarou",
+  "zh_TW": "Tarou Card"
+ },
+ "card:katrinn_card": {
+  "es": "Kathryne Keyron Card",
+  "en": "Kathryne Keyron Card",
+  "pt": "Carta Kathryne",
+  "zh_TW": "Kathryne Keyron Card"
+ },
+ "card:angeling_card": {
+  "es": "Angeling Card",
+  "en": "Angeling Card",
+  "pt": "Carta Angeling",
+  "zh_TW": "Angeling Card"
+ },
+ "card:high_orc_card": {
+  "es": "High Orc Card",
+  "en": "High Orc Card",
+  "pt": "Carta Grand Orc",
+  "zh_TW": "High Orc Card"
+ },
+ "card:retribution_card": {
+  "es": "Retribution Card",
+  "en": "Retribution Card",
+  "pt": "Carta Retribution",
+  "zh_TW": "Retribution Card"
+ },
+ "card:explosion_card": {
+  "es": "Explosion Card",
+  "en": "Explosion Card",
+  "pt": "Carta Explosion",
+  "zh_TW": "Explosion Card"
+ },
+ "card:vanberk_card": {
+  "es": "Vanberk Card",
+  "en": "Vanberk Card",
+  "pt": "Carta Vanberk",
+  "zh_TW": "Vanberk Card"
+ },
+ "skill:mirror_image": {
+  "es": "Mirror Image",
+  "en": "Mirror Image",
+  "pt": "Imagem Falsa",
+  "zh_TW": "Mirror Image"
+ },
+ "skill:mirror_image_x": {
+  "es": "Mirror Image EX",
+  "en": "Mirror Image EX",
+  "pt": "Imagem Falsa EX",
+  "zh_TW": "Mirror Image EX"
+ },
+ "skill:left_hand_mastery": {
+  "es": "Left Hand Mastery",
+  "en": "Left Hand Mastery",
+  "pt": "Perícia com Mão Esquerda",
+  "zh_TW": "Left Hand Mastery"
+ },
+ "skill:right_hand_mastery": {
+  "es": "Right Hand Mastery",
+  "en": "Right Hand Mastery",
+  "pt": "Perícia com Mão Direita",
+  "zh_TW": "Right Hand Mastery"
+ },
+ "skill:signum_crucis": {
+  "es": "Signum Crucis",
+  "en": "Signum Crucis",
+  "pt": "Signum Crucis",
+  "zh_TW": "Signum Crucis"
+ },
+ "skill:ninja_aura": {
+  "es": "Ninja Aura",
+  "en": "Ninja Aura",
+  "pt": "Aura Ninja",
+  "zh_TW": "Ninja Aura"
+ },
+ "skill:ninja_aura_x": {
+  "es": "Ninja Aura EX",
+  "en": "Ninja Aura EX",
+  "pt": "Aura Ninja EX",
+  "zh_TW": "Ninja Aura EX"
+ },
+ "skill:first_aid": {
+  "es": "First Aid",
+  "en": "First Aid",
+  "pt": "Primeiros Socorros",
+  "zh_TW": "First Aid"
+ },
+ "skill:cicada_skin_shed": {
+  "es": "Cicada Skin Shed",
+  "en": "Cicada Skin Shed",
+  "pt": "Troca de Pele",
+  "zh_TW": "Cicada Skin Shed"
+ },
+ "skill:ninja_mastery": {
+  "es": "Ninja Mastery",
+  "en": "Ninja Mastery",
+  "pt": "Perícia Ninja",
+  "zh_TW": "Ninja Mastery"
+ },
+ "skill:throw_shuriken": {
+  "es": "Throw Shuriken",
+  "en": "Throw Shuriken",
+  "pt": "Arremessar Shuriken",
+  "zh_TW": "Throw Shuriken"
+ },
+ "skill:throw_huuma": {
+  "es": "Throw Huuma Shuriken",
+  "en": "Throw Huuma Shuriken",
+  "pt": "Arremessar Huuma",
+  "zh_TW": "Throw Huuma Shuriken"
+ },
+ "skill:flaming_petals": {
+  "es": "Flaming Petals",
+  "en": "Flaming Petals",
+  "pt": "Pétalas Flamejantes",
+  "zh_TW": "Flaming Petals"
+ },
+ "skill:kunai_explosion": {
+  "es": "Kunai Explosion",
+  "en": "Kunai Explosion",
+  "pt": "Kunai Explosiva",
+  "zh_TW": "Kunai Explosion"
+ },
+ "skill:kunai_splash": {
+  "es": "Kunai Splash",
+  "en": "Kunai Splash",
+  "pt": "Turbilhão de Kunais",
+  "zh_TW": "Kunai Splash"
+ },
+ "skill:cross_slash": {
+  "es": "Cross Slash",
+  "en": "Cross Slash",
+  "pt": "Impacto Cruzado",
+  "zh_TW": "Cross Slash"
+ },
+ "skill:killing_strike": {
+  "es": "Final Strike",
+  "en": "Final Strike",
+  "pt": "Ataque Mortal",
+  "zh_TW": "Final Strike"
+ },
+ "skill:exploding_dragon": {
+  "es": "Exploding Dragon",
+  "en": "Exploding Dragon",
+  "pt": "Dragão Explosivo",
+  "zh_TW": "Exploding Dragon"
+ },
+ "skill:huuma_storm": {
+  "es": "Huuma Storm",
+  "en": "Huuma Storm",
+  "pt": "Huuma Storm",
+  "zh_TW": "Huuma Storm"
+ },
+ "skill:meikyou_shisui": {
+  "es": "Meikyou Shisui",
+  "en": "Meikyou Shisui",
+  "pt": "Meikyou Shisui",
+  "zh_TW": "Meikyou Shisui"
+ },
+ "skill:shuriken_training": {
+  "es": "Shuriken Training",
+  "en": "Shuriken Training",
+  "pt": "Prática de Arremesso de Shuriken",
+  "zh_TW": "Shuriken Training"
+ },
+ "dish:rice_cake": {
+  "es": "Rice Cake",
+  "en": "Rice Cake",
+  "pt": "Bolinhos de Arroz",
+  "zh_TW": "Rice Cake"
+ },
+ "dish:steamed_tongue": {
+  "es": "Steamed Tongue",
+  "en": "Steamed Tongue",
+  "pt": "Língua no Vapor",
+  "zh_TW": "Steamed Tongue"
+ },
+ "dish:mastela_wine": {
+  "es": "Mastela Fruit Wine",
+  "en": "Mastela Fruit Wine",
+  "pt": "Vinho de Mastela",
+  "zh_TW": "Mastela Fruit Wine"
+ },
+ "dish:desert_scorpions": {
+  "es": "Steamed Desert Scorpions",
+  "en": "Steamed Desert Scorpions",
+  "pt": "Steamed Desert Scorpions",
+  "zh_TW": "Steamed Desert Scorpions"
+ },
+ "dish:immortal_stew": {
+  "es": "Immortal Stew",
+  "en": "Immortal Stew",
+  "pt": "Cozido Imortal",
+  "zh_TW": "Immortal Stew"
+ },
+ "dish:fried_grasshopper": {
+  "es": "Fried Grasshopper Legs",
+  "en": "Fried Grasshopper Legs",
+  "pt": "Pernas de Gafanhoto Fritas",
+  "zh_TW": "Fried Grasshopper Legs"
+ },
+ "pact:blood": {
+  "es": "Pacto de Sangre",
+  "en": "Blood Pact",
+  "pt": "Pacto de Sangue",
+  "zh_TW": "鮮血契約"
+ },
+ "pact:agony": {
+  "es": "Pacto de la Agonía",
+  "en": "Pact of Agony",
+  "pt": "Pacto da Agonia",
+  "zh_TW": "苦痛契約"
+ },
+ "pact:grace": {
+  "es": "Pacto de la Gracia",
+  "en": "Pact of Grace",
+  "pt": "Pacto da Graça",
+  "zh_TW": "恩典契約"
+ },
+ "pact:frenzy": {
+  "es": "Pacto de Furia",
+  "en": "Pact of Fury",
+  "pt": "Pacto da Fúria",
+  "zh_TW": "狂怒契約"
+ },
+ "pact:affinity": {
+  "es": "Pacto de la Afinidad",
+  "en": "Pact of Affinity",
+  "pt": "Pacto da Afinidade",
+  "zh_TW": "親和契約"
+ },
+ "stage:prontera": {
+  "es": "Prontera Field",
+  "en": "Prontera Field",
+  "pt": "Arredores de Prontera",
+  "zh_TW": "Prontera Field"
+ },
+ "stage:payon": {
+  "es": "Payon Forest",
+  "en": "Payon Forest",
+  "pt": "Floresta de Payon",
+  "zh_TW": "Payon Forest"
+ },
+ "stage:pay_cave": {
+  "es": "Payon Cave",
+  "en": "Payon Cave",
+  "pt": "Caverna de Payon",
+  "zh_TW": "Payon Cave"
+ },
+ "stage:orc": {
+  "es": "Orc Village",
+  "en": "Orc Village",
+  "pt": "Vila dos Orcs",
+  "zh_TW": "Orc Village"
+ },
+ "stage:orc_dun": {
+  "es": "Orc Dungeon",
+  "en": "Orc Dungeon",
+  "pt": "Caverna dos Orcs",
+  "zh_TW": "Orc Dungeon"
+ },
+ "stage:glast": {
+  "es": "Glast Heim",
+  "en": "Glast Heim",
+  "pt": "Glast Heim",
+  "zh_TW": "Glast Heim"
+ },
+ "stage:nameless": {
+  "es": "Nameless Island",
+  "en": "Nameless Island",
+  "pt": "Ilha Esquecida",
+  "zh_TW": "Nameless Island"
+ },
+ "stage:abbey": {
+  "es": "Cursed Abbey",
+  "en": "Cursed Abbey",
+  "pt": "Monastério Amaldiçoado",
+  "zh_TW": "Cursed Abbey"
+ },
+ "stage:culvert": {
+  "es": "Prontera Culvert",
+  "en": "Prontera Culvert",
+  "pt": "Esgotos de Prontera",
+  "zh_TW": "Prontera Culvert"
+ },
+ "stage:byalan": {
+  "es": "Byalan Island",
+  "en": "Byalan Island",
+  "pt": "Ilha de Byalan",
+  "zh_TW": "Byalan Island"
+ },
+ "stage:turtle": {
+  "es": "Turtle Island",
+  "en": "Turtle Island",
+  "pt": "Ilha da Tartaruga",
+  "zh_TW": "Turtle Island"
+ },
+ "stage:pyramid": {
+  "es": "Pyramid",
+  "en": "Pyramid",
+  "pt": "Pirâmide",
+  "zh_TW": "Pyramid"
+ },
+ "stage:anthell": {
+  "es": "Ant Hell",
+  "en": "Ant Hell",
+  "pt": "Formigueiro Infernal",
+  "zh_TW": "Ant Hell"
+ },
+ "stage:mjolnir": {
+  "es": "Mjolnir Dead Pit",
+  "en": "Mjolnir Dead Pit",
+  "pt": "Mina Abandonada",
+  "zh_TW": "Mjolnir Dead Pit"
+ },
+ "stage:clock_tower": {
+  "es": "Clock Tower",
+  "en": "Clock Tower",
+  "pt": "Torre do Relógio",
+  "zh_TW": "Clock Tower"
+ },
+ "stage:niflheim": {
+  "es": "Niflheim",
+  "en": "Niflheim",
+  "pt": "Niflheim",
+  "zh_TW": "Niflheim"
+ },
+ "stage:juperos": {
+  "es": "Juperos",
+  "en": "Juperos",
+  "pt": "Juperos",
+  "zh_TW": "Juperos"
+ },
+ "stage:toy_factory": {
+  "es": "Toy Factory",
+  "en": "Toy Factory",
+  "pt": "Fábrica de Brinquedos",
+  "zh_TW": "Toy Factory"
+ },
+ "stage:thanatos": {
+  "es": "Thanatos Tower",
+  "en": "Thanatos Tower",
+  "pt": "Torre de Thanatos",
+  "zh_TW": "Thanatos Tower"
+ },
+ "stage:biolab": {
+  "es": "Bio Laboratory",
+  "en": "Bio Laboratory",
+  "pt": "Biolaboratório",
+  "zh_TW": "Bio Laboratory"
+ },
+ "stage:ice_dun": {
+  "es": "Ice Cave",
+  "en": "Ice Cave",
+  "pt": "Caverna de Gelo",
+  "zh_TW": "Ice Cave"
+ },
+ "stage:ra_san": {
+  "es": "Rachel Sanctuary",
+  "en": "Rachel Sanctuary",
+  "pt": "Santuário de Rachel",
+  "zh_TW": "Rachel Sanctuary"
+ },
+ "stage:thor": {
+  "es": "Thor Volcano",
+  "en": "Thor Volcano",
+  "pt": "Vulcão de Thor",
+  "zh_TW": "Thor Volcano"
+ },
+ "text:Empleada Kafra": {
+  "es": "Empleada Kafra",
+  "en": "Kafra Employee",
+  "pt": "Funcionária Kafra",
+  "zh_TW": "Kafra 職員"
+ },
+ "text:Mejoras y almacén": {
+  "es": "Mejoras y almacén",
+  "en": "Upgrades & storage",
+  "pt": "Melhorias e armazém",
+  "zh_TW": "強化與倉庫"
+ },
+ "text:Chingue": {
+  "es": "Chingue",
+  "en": "Chingue",
+  "pt": "Chingue",
+  "zh_TW": "Chingue"
+ },
+ "text:Sabio de Juno": {
+  "es": "Sabio de Juno",
+  "en": "Sage of Juno",
+  "pt": "Sábio de Juno",
+  "zh_TW": "Juno 賢者"
+ },
+ "text:Maestro de armas": {
+  "es": "Maestro de armas",
+  "en": "Weapon Master",
+  "pt": "Mestre de armas",
+  "zh_TW": "武器大師"
+ },
+ "text:Chef": {
+  "es": "Chef",
+  "en": "Chef",
+  "pt": "Chef",
+  "zh_TW": "主廚"
+ },
+ "text:Refinador": {
+  "es": "Refinador",
+  "en": "Refiner",
+  "pt": "Refinador",
+  "zh_TW": "精煉師"
+ },
+ "text:Renacimiento": {
+  "es": "Renacimiento",
+  "en": "Rebirth",
+  "pt": "Renascimento",
+  "zh_TW": "轉生"
+ },
+ "text:Teletransportador": {
+  "es": "Teletransportador",
+  "en": "Teleporter",
+  "pt": "Teletransportador",
+  "zh_TW": "傳送師"
+ },
+ "text:Máquina Gacha": {
+  "es": "Máquina Gacha",
+  "en": "Gacha Machine",
+  "pt": "Máquina Gacha",
+  "zh_TW": "扭蛋機"
+ },
+ "text:Cosméticos": {
+  "es": "Cosméticos",
+  "en": "Cosmetics",
+  "pt": "Cosméticos",
+  "zh_TW": "外觀"
+ },
+ "text:Emperador Estelar": {
+  "es": "Emperador Estelar",
+  "en": "Star Emperor",
+  "pt": "Imperador Estelar",
+  "zh_TW": "星帝"
+ },
+ "text:Engarzador": {
+  "es": "Engarzador",
+  "en": "Socket Enchanter",
+  "pt": "Engastador",
+  "zh_TW": "鑲嵌師"
+ },
+ "text:Grupos (cooperativo)": {
+  "es": "Grupos (cooperativo)",
+  "en": "Parties (co-op)",
+  "pt": "Grupos (co-op)",
+  "zh_TW": "隊伍（合作）"
+ },
+ "text:Raro": {
+  "es": "Raro",
+  "en": "Rare",
+  "pt": "Raro",
+  "zh_TW": "稀有"
+ },
+ "text:Épico": {
+  "es": "Épico",
+  "en": "Epic",
+  "pt": "Épico",
+  "zh_TW": "史詩"
+ },
+ "text:Legendario": {
+  "es": "Legendario",
+  "en": "Legendary",
+  "pt": "Lendário",
+  "zh_TW": "傳說"
+ },
+ "quest:prontera": {
+  "es": "El carro del Chef",
+  "en": "The Chef's Cart",
+  "pt": "O carrinho do Chef",
+  "zh_TW": "主廚的推車"
+ },
+ "quest:orc_dun": {
+  "es": "El herrero perdido",
+  "en": "The Lost Smith",
+  "pt": "O ferreiro perdido",
+  "zh_TW": "迷路的鐵匠"
+ },
+ "quest:payon": {
+  "es": "El refinador enjaulado",
+  "en": "The Caged Refiner",
+  "pt": "O refinador enjaulado",
+  "zh_TW": "籠中的精煉師"
+ },
+ "quest:pay_cave": {
+  "es": "La hermana perdida",
+  "en": "The Lost Sister",
+  "pt": "A irmã perdida",
+  "zh_TW": "迷路的修女"
+ },
+ "quest:orc": {
+  "es": "El ladrón prisionero",
+  "en": "The Captive Thief",
+  "pt": "O gatuno prisioneiro",
+  "zh_TW": "被俘的盜賊"
+ },
+ "quest:glast": {
+  "es": "Los braseros de Glast Heim",
+  "en": "The Braziers of Glast Heim",
+  "pt": "Os braseiros de Glast Heim",
+  "zh_TW": "Glast Heim 的火盆"
+ },
+ "quest:nameless": {
+  "es": "El faro de Nameless",
+  "en": "The Nameless Lighthouse",
+  "pt": "O farol de Nameless",
+  "zh_TW": "Nameless 燈塔"
+ },
+ "quest:abbey": {
+  "es": "El exorcismo de la abadía",
+  "en": "The Abbey Exorcism",
+  "pt": "O exorcismo da abadia",
+  "zh_TW": "修道院的驅魔"
+ },
+ "quest:culvert": {
+  "es": "La carreta de las cloacas",
+  "en": "The Sewer Cart",
+  "pt": "O carrinho dos esgotos",
+  "zh_TW": "下水道的貨車"
+ },
+ "quest:byalan": {
+  "es": "El altar de Mastela",
+  "en": "The Mastela Altar",
+  "pt": "O altar de Mastela",
+  "zh_TW": "Mastela 祭壇"
+ },
+ "quest:turtle": {
+  "es": "El rehén de las tortugas",
+  "en": "The Turtles' Hostage",
+  "pt": "O refém das tartarugas",
+  "zh_TW": "烏龜的人質"
+ },
+ "quest:pyramid": {
+  "es": "El cocinero del desierto",
+  "en": "The Desert Cook",
+  "pt": "O cozinheiro do deserto",
+  "zh_TW": "沙漠廚師"
+ },
+ "quest:anthell": {
+  "es": "La apicultora perdida",
+  "en": "The Lost Beekeeper",
+  "pt": "A apicultora perdida",
+  "zh_TW": "迷路的養蜂人"
+ },
+ "quest:mjolnir": {
+  "es": "El minero de Mjolnir",
+  "en": "The Mjolnir Miner",
+  "pt": "O mineiro de Mjolnir",
+  "zh_TW": "Mjolnir 的礦工"
+ },
+ "quest:clock_tower": {
+  "es": "Las agujas del reloj",
+  "en": "The Clock Hands",
+  "pt": "Os ponteiros do relógio",
+  "zh_TW": "時鐘的指針"
+ },
+ "quest:niflheim": {
+  "es": "El manantial de Hwergelmir",
+  "en": "The Spring of Hwergelmir",
+  "pt": "A nascente de Hwergelmir",
+  "zh_TW": "Hwergelmir 之泉"
+ },
+ "quest:juperos": {
+  "es": "El explorador de Juperos",
+  "en": "The Juperos Explorer",
+  "pt": "O explorador de Juperos",
+  "zh_TW": "Juperos 的探險家"
+ },
+ "quest:toy_factory": {
+  "es": "El horno de Lutie",
+  "en": "Lutie's Oven",
+  "pt": "O forno de Lutie",
+  "zh_TW": "Lutie 的烤爐"
+ },
+ "quest:thanatos": {
+  "es": "Los sellos de Thanatos",
+  "en": "The Seals of Thanatos",
+  "pt": "Os selos de Thanatos",
+  "zh_TW": "Thanatos 的封印"
+ },
+ "quest:biolab": {
+  "es": "El científico encerrado",
+  "en": "The Captive Scientist",
+  "pt": "O cientista aprisionado",
+  "zh_TW": "被囚禁的科學家"
+ },
+ "quest:ice_dun": {
+  "es": "La exploradora congelada",
+  "en": "The Frozen Explorer",
+  "pt": "A exploradora congelada",
+  "zh_TW": "凍僵的探險家"
+ },
+ "quest:ra_san": {
+  "es": "Los sellos estelares",
+  "en": "The Star Seals",
+  "pt": "Os selos estelares",
+  "zh_TW": "星辰封印"
+ },
+ "quest:thor": {
+  "es": "La herrera de Veins",
+  "en": "The Smith of Veins",
+  "pt": "A ferreira de Veins",
+  "zh_TW": "Veins 的女鐵匠"
+ },
+ "pet:isis": {
+  "es": "Isis",
+  "en": "Isis",
+  "pt": "Ísis",
+  "zh_TW": "Isis"
+ },
+ "pet:mistress": {
+  "es": "Mistress",
+  "en": "Mistress",
+  "pt": "Abelha-Rainha",
+  "zh_TW": "Mistress"
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "emperiums": 116.17473120055658,
+ "state": {
+  "v": 1,
+  "cls": "star_gladiator",
+  "name": "",
+  "reborn": true,
+  "towerTop": 100,
+  "gear": {
+   "shield": {
+    "id": "mirror_shield",
+    "refine": 10,
+    "slots": 3,
+    "extra": 1,
+    "grade": 5,
+    "cards": [
+     "bigfoot_card",
+     "bigfoot_card",
+     "bigfoot_card",
+     "bigfoot_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "head": {
+    "id": "maya_crown",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "mistress_card",
+     "mistress_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "mid": {
+    "id": "ifrit_eye",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 0,
+    "cards": [
+     "observation_card",
+     "observation_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "low": {
+    "id": "fish_in_mouth",
+    "refine": 10,
+    "slots": 3,
+    "extra": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "armor": {
+    "id": "silk_robe",
+    "refine": 10,
+    "slots": 3,
+    "extra": 1,
+    "grade": 5,
+    "cards": [
+     "piere_card",
+     "satan_morroc_card",
+     "satan_morroc_card",
+     "satan_morroc_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "garment": {
+    "id": "diabolus_manteau",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "osiris_card",
+     "osiris_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "shoes": {
+    "id": "sleipnir",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "eddga_card",
+     "matyr_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc1": {
+    "id": "diabolus_ring",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc2": {
+    "id": "diabolus_ring",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "deniro_card",
+     "deniro_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "wings": {
+    "id": "hel_wings",
+    "refine": 10,
+    "slots": 0,
+    "extra": 1,
+    "grade": 0,
+    "cards": [
+     "beelzebub_card",
+     "osiris_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "weapon": {
+    "id": "star_fists",
+    "refine": 0,
+    "slots": 2,
+    "extra": 2,
+    "grade": 0,
+    "cards": [
+     "hornet_card",
+     "argiope_card",
+     "argiope_card",
+     "argiope_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "soul": {
+    "id": "soul_odin_blessing",
+    "refine": 0,
+    "slots": 0,
+    "extra": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": null,
+    "pot": []
+   }
+  },
+  "pacts": [
+   "vengeance",
+   "agony",
+   "bond"
+  ],
+  "dishes": [
+   "honey_pastry",
+   "mastela_wine",
+   "lutie_pancake"
+  ],
+  "chef": 3,
+  "pet": "gloom",
+  "album": [
+   "argiope_card",
+   "hydra_card",
+   "osiris_card",
+   "deniro_card"
+  ],
+  "albumLv": 3,
+  "plag": [],
+  "prio": [],
+  "banish": [],
+  "favs": [],
+  "holy": 20,
+  "fill": true,
+  "lv": 565,
+  "base": {
+   "str": 2,
+   "agi": 2,
+   "vit": 3,
+   "int": 4,
+   "dex": 2,
+   "luk": 26
+  },
+  "run": {
+   "str": 0,
+   "agi": 255,
+   "vit": 0,
+   "int": 277,
+   "dex": 456,
+   "luk": 222
+  },
+  "skl": {
+   "peaceful_break": 150,
+   "union": 1,
+   "heel_drop": 1,
+   "hatred_stars": 150,
+   "kihop": 5
+  },
+  "acct": {
+   "marks": 17,
+   "boons": 12,
+   "gods": {
+    "freyja": 6,
+    "emperium": 6,
+    "niflheim": 3,
+    "odin": 5,
+    "loki": 5,
+    "thor": 2,
+    "yggdrasil": 1,
+    "valkyrie": 2
+   },
+   "upFull": true,
+   "stew": 40000
+  }
+ }
+}

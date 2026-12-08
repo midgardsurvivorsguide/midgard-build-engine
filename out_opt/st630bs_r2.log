@@ -1,0 +1,19 @@
+21:24:57   132.717  evals     1  start (stalker, Lv 630, budget 2218)
+21:24:57   132.717  evals     1  == round 1
+21:25:52   132.931  evals    21  points 150: dex -> intimidate
+21:27:13   132.950  evals    68  points 50: str -> luk
+21:27:43   133.031  evals    94  points 50: luk -> venom_splasher
+21:28:15   133.045  evals   117  points 50: dex -> venom_splasher
+21:29:42   133.050  evals   170  points 15: intimidate -> signum_crucis
+21:31:56   133.063  evals   263  skill vultures_eye -> swap
+21:39:38   133.066  evals   550  gear head -> ribbon
+21:46:42   133.066  evals   920  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'knight_of_windstorm_card', 'mistress_card', 'vitata_card', 'nine_tail_card', 'apocalips_card', 'venatu_card']...
+21:48:05   133.072  evals   986  cards shield all -> ['golden_bug_card']
+21:53:46   133.114  evals  1254  pots weapon all -> stats
+22:15:52   133.114  evals  2357  == round 2
+22:17:33   133.142  evals  2443  points 5: venom_splasher -> agi
+22:18:53   133.181  evals  2503  points 1: full_strip -> improve_dodge
+22:54:28   133.181  evals  4510  == round 3
+22:57:41   133.181  evals  4728  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'vitata_card', 'nine_tail_card', 'smokie_card', 'necromancer_card', 'mistress_card', 'wolf_card']...
+22:57:56   133.181  evals  4740  cards shield[0] -> ['clock_card']
+23:18:14   133.181  evals  6226  saved out_opt/st630bs_r2.json

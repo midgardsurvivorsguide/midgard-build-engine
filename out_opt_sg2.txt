@@ -1,0 +1,29 @@
+07:08:29   116.175  evals     1  start (star_gladiator, Lv 565, budget 1517)
+07:08:29   116.175  evals     1  == round 1
+07:08:42   116.190  evals    38  points 50: int -> dex
+07:08:46   116.192  evals    55  points 50: luk -> dex
+07:09:47   125.072  evals   354  plag[0] -> meltdown
+07:11:02   125.072  evals   725  card pool: ['osiris_card', 'hydra_card', 'argiope_card', 'vitata_card', 'nine_tail_card', 'mastering_card', 'cookie_xmas_card', 'satan_morroc_card', 'mistress_card', 'deniro_card']...
+07:11:10   125.099  evals   763  cards mid all -> ['mistress_card']
+07:11:14   125.258  evals   781  cards armor all -> ['cookie_xmas_card']
+07:11:20   125.269  evals   802  cards garment all -> ['nine_tail_card']
+07:11:26   125.401  evals   845  cards acc2 all -> ['vitata_card']
+07:15:48   125.473  evals  2001  album[3] -> vitata_card
+07:16:09   125.496  evals  2106  dish[2] -> hwergelmir_tonic
+07:16:19   125.582  evals  2158  pet -> orc_lord
+07:16:24   125.763  evals  2178  points 15: meltdown -> dex
+07:16:28   125.913  evals  2196  points 15: meltdown -> dex
+07:16:31   126.055  evals  2214  points 15: meltdown -> dex
+07:16:36   126.136  evals  2232  points 15: agi -> dex
+07:16:40   126.299  evals  2250  points 15: luk -> dex
+07:16:44   126.406  evals  2268  points 15: agi -> dex
+07:16:48   126.510  evals  2286  points 15: agi -> dex
+07:16:52   126.587  evals  2304  points 15: agi -> dex
+07:16:56   126.661  evals  2322  points 15: luk -> dex
+07:17:01   126.710  evals  2340  points 15: int -> dex
+07:17:08   126.817  evals  2358  points 15: luk -> dex
+07:17:14   126.889  evals  2376  points 15: int -> dex
+07:17:18   126.915  evals  2396  points 5: meltdown -> dex
+07:17:22   126.926  evals  2414  points 5: luk -> dex
+07:17:26   126.934  evals  2432  points 5: luk -> dex
+07:17:41   126.934  evals  2477  saved <project>\builds\model\out_opt\star_gladiator.json

@@ -1,0 +1,14 @@
+{
+ "_doc": "Tudo que NÃO é número do jogo: escolhas de simulação e estimativas. Cada entrada diz por quê.",
+ "FRAME":            {"value": 0.016667, "why": "um frame a 60 FPS: o Emperium novo surge no frame seguinte à quebra (festival_run)."},
+ "PET_PHASES":       {"value": [0.0, 2.3, 4.6], "why": "o pet lança em momento aleatório; tiramos a média de 3 fases para não depender da sorte."},
+ "SMOOTH_STEPS":     {"value": 5, "why": "o placar é uma escada (o último Emperium quebra pouco antes ou depois dos 60 s); média de 5 passos num ciclo ×1.4."},
+ "SEED":             {"value": 12345, "why": "procs ao ser tocado são sorteados; semente fixa deixa os testes reprodutíveis."},
+ "LEX_PET_TIME":     {"value": 6.0, "why": "duração da marca Lex Aeterna do pet usada pelo modelo Quadrille (validado contra o placar)."},
+ "HIT_HEAL_GAP":     {"value": 0.5, "why": "intervalo mínimo entre Heal lançados ao ser tocado, como no modelo Quadrille."},
+ "SURV_HELL_STEP":   {"value": 0.1, "why": "estimativa de dano extra por nível de Hell acima de 10 (survival; não é do festival)."},
+ "PRAY_GODS":        {"value": ["odin", "freyja", "thor", "loki", "niflheim", "valkyrie", "emperium", "yggdrasil"], "why": "o simulador supõe que o jogador reza em todo altar de deus que aparece (como a run recorde do Phenom: 30 altares em ~32 oferecidos). Odin (+30% chance de proc cada) é o que mais pesa nas builds de proc; os outros que não dão dano não mudam a conta."},
+ "RAID_WIN_ALL":     {"value": true, "why": "o simulador supõe que o jogador continua no modo infinito depois do MVP do estágio e vence todo MVP e toda raid de caminho (cada raid de caminho vencida = 1 boon). As raids vêm do código: MVP do estágio em MVP_TIME menos 60 s por Valkyrie, depois um MVP a cada 160 s de relógio da run, e o relógio para durante as raids."},
+ "RAID_DPS_SHARE":   {"value": 1.0, "why": "vida do MVP (mvp_raid.gd::_spawn_boss): piso = DPS medido na run × 1,3 × RAID_TANK × boss_hp. O DPS medido é todo o dano da run ÷ tempo; o simulador supõe que ele é igual ao DPS da build agora num alvo neutro (fração 1,0)."},
+ "SURV_OATH_STEP":   {"value": 0.04, "why": "estimativa de dano extra por nível de Juramento (survival)."}
+}

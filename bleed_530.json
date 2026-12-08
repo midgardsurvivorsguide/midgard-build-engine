@@ -1,0 +1,240 @@
+{
+ "gear": {
+  "weapon": [
+   "kamaitachi",
+   [
+    "argiope_card",
+    "argiope_card",
+    "argiope_card",
+    "argiope_card"
+   ],
+   "hunter",
+   [
+    "dot",
+    "dot",
+    "dot"
+   ]
+  ],
+  "offhand": [
+   "kamaitachi",
+   [
+    "thanatos_card",
+    "thanatos_card",
+    "thanatos_card",
+    "apocalips_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "head": [
+   "apple_of_archer",
+   [
+    "katrinn_card",
+    "katrinn_card",
+    "katrinn_card",
+    "katrinn_card"
+   ],
+   "hunter",
+   [
+    "dot",
+    "boss",
+    "dot"
+   ]
+  ],
+  "mid": [
+   "sunglasses",
+   [
+    "katrinn_card",
+    "katrinn_card",
+    "katrinn_card",
+    "katrinn_card"
+   ],
+   "hunter",
+   [
+    "dot",
+    "boss",
+    "dot"
+   ]
+  ],
+  "low": [
+   "fish_in_mouth",
+   [],
+   null,
+   [
+    "stats",
+    "stats",
+    "boss"
+   ]
+  ],
+  "armor": [
+   "odin_blessing",
+   [
+    "angeling_card",
+    "angeling_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "garment": [
+   "pauldron",
+   [
+    "beelzebub_card",
+    "beelzebub_card",
+    "nine_tail_card",
+    "nine_tail_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "shoes": [
+   "odin_boots",
+   [
+    "eddga_card",
+    "kukre_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "acc1": [
+   "bow_thimble",
+   [
+    "vitata_card",
+    "vitata_card",
+    "vitata_card",
+    "vitata_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "acc2": [
+   "bow_thimble",
+   [
+    "vitata_card",
+    "vitata_card",
+    "vitata_card",
+    "vitata_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "wings": [
+   "sword_wings",
+   [
+    "apocalips_card",
+    "apocalips_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ]
+ },
+ "soul": "soul_diabolus_ring",
+ "album": [
+  "angeling_card",
+  "katrinn_card",
+  "argiope_card",
+  "skel_soldier_card"
+ ],
+ "pet": [
+  "mistress"
+ ],
+ "dishes": [
+  "steamed_tongue",
+  "desert_scorpions",
+  "mastela_wine"
+ ],
+ "pacts": [
+  "blood",
+  "agony",
+  "grace"
+ ],
+ "lv": {
+  "mirror": 145,
+  "lhm": 710,
+  "signum": 150,
+  "aura": 185,
+  "rhm": 1
+ },
+ "run": {
+  "str": 0,
+  "agi": 115,
+  "vit": 53,
+  "int": 0,
+  "dex": 110,
+  "luk": 110
+ },
+ "detail": {
+  "dps": 3.026781365268564e+20,
+  "bleed_share": 0.979,
+  "blow_el": 1.0,
+  "stored_el": 1.0,
+  "swings": 12.5,
+  "flow": 247.264,
+  "power": 123.632,
+  "W": 1067.123,
+  "count": 13,
+  "shadows": 18,
+  "shadow_k": 30.42,
+  "share": 8.15,
+  "double": 8.1,
+  "P": 4.15,
+  "BD": 11.75,
+  "cut": 1.08,
+  "B": 48.621,
+  "atk": 7750.0,
+  "basic_mult": 81.944,
+  "dmg_mult": 1221.503,
+  "crit": 8.722,
+  "crit_dmg": 22.92,
+  "critf": 32.232,
+  "frail": 41.922,
+  "situ": 594.057,
+  "stacks": 100.0,
+  "corrode": 2.9,
+  "agony": 1.36,
+  "aura": 529.416,
+  "bp": 3.45,
+  "eff": {
+   "str": 1136,
+   "agi": 298,
+   "vit": 156,
+   "int": 1140,
+   "dex": 360,
+   "luk": 273
+  },
+  "aspd": 6.345,
+  "dmg_pool": 17.54,
+  "vs_boss": 1.15,
+  "all_pct": 3.111,
+  "mirror_dps": 6.027093941108414e+18,
+  "basic_dps": 1.9812932087798864e+17
+ },
+ "vs_friend": 6.59508303124873
+}

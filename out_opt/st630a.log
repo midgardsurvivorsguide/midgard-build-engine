@@ -1,0 +1,37 @@
+15:30:29   123.519  evals     1  start (stalker, Lv 630, budget 1692)
+15:30:29   123.519  evals     1  == round 1
+15:31:09   123.572  evals    47  points 50: luk -> intimidate
+15:31:27   123.614  evals    69  points 50: intimidate -> dex
+15:32:03   123.729  evals   116  points 15: str -> intimidate
+15:32:21   123.820  evals   139  points 15: dex -> intimidate
+15:37:00   123.915  evals   596  plag[3] -> venom_splasher
+15:37:16   124.399  evals   635  gear head -> apple_of_archer
+15:37:27   124.439  evals   666  gear armor -> diabolus_armor
+15:37:38   124.759  evals   699  gear shoes -> tiger_footskin
+15:38:21   125.162  evals   820  gear soul -> soul_sleipnir
+15:39:22   125.162  evals  1004  card pool: ['vanberk_card', 'orc_shaman_card', 'argiope_card', 'agav_card', 'skel_soldier_card', 'wolf_card', 'apocalips_card', 'mastering_card', 'satan_morroc_card', 'cookie_xmas_card']...
+15:39:31   125.197  evals  1026  cards weapon all -> ['skel_soldier_card']
+15:39:47   125.221  evals  1072  cards shield all -> ['maya_card']
+15:39:48   125.247  evals  1073  cards shield[0] -> ['golden_bug_card']
+15:40:21   125.292  evals  1155  cards garment all -> ['nine_tail_card']
+15:40:29   125.356  evals  1174  cards shoes[0] -> ['high_orc_card']
+15:41:00   125.416  evals  1268  cards wings[1] -> ['lord_of_death_card']
+15:41:04   125.444  evals  1279  trait shield -> hunter
+15:41:07   125.632  evals  1291  trait head -> venom
+15:47:33   125.859  evals  2115  album[0] -> skel_soldier_card
+15:50:40   125.859  evals  2434  == round 2
+15:51:21   125.886  evals  2521  points 5: intimidate -> str
+15:51:48   125.918  evals  2547  points 5: signum_crucis -> venom_splasher
+15:52:22   125.929  evals  2573  points 5: venom_splasher -> weapon_perfection
+15:53:14   125.929  evals  2631  points 1: int -> full_strip
+16:01:27   126.000  evals  3486  trait head -> hunter
+16:09:54   126.000  evals  4577  dish[2] -> lucky_soup
+16:10:18   126.000  evals  4629  == round 3
+16:11:09   126.045  evals  4719  points 5: venom_splasher -> signum_crucis
+16:11:38   126.055  evals  4778  points 1: full_strip -> dex
+16:11:54   126.074  evals  4809  points 1: vultures_eye -> luk
+16:12:12   126.074  evals  4840  points 1: weapon_perfection -> luk
+16:18:28   126.074  evals  5594  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'wolf_card', 'randgris_fallen_card', 'beholder_master_card', 'cookie_xmas_card', 'ifrit_card', 'thanatos_card']...
+16:31:31   126.074  evals  7042  saved out_opt/st630a.json
+ 'skel_soldier_card', 'argiope_card', 'agav_card', 'wolf_card', 'randgris_fallen_card', 'beholder_master_card', 'cookie_xmas_card', 'ifrit_card', 'thanatos_card']...
+16:31:31   126.074  evals  7042  saved out_opt/st630a.json

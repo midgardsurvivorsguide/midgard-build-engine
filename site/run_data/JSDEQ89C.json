@@ -1,0 +1,796 @@
+{
+ "code": "JSDEQ89C",
+ "ver": "0.2.15",
+ "run": {
+  "danger": 30,
+  "danger_name": "Hell 15",
+  "death": "",
+  "endless": true,
+  "fell": false,
+  "festival": false,
+  "frenzy": true,
+  "hard": true,
+  "hel": false,
+  "kills": 15301,
+  "mvps": 4,
+  "oath": 0,
+  "party": 1,
+  "route": "light",
+  "stage": "glast",
+  "stage_name": "Glast Heim",
+  "time": 622,
+  "tower": 0,
+  "victory": true,
+  "x2_s": 622,
+  "zeny": 3364681
+ },
+ "hero": {
+  "class": "swordsman",
+  "class_name": "Swordsman",
+  "job": "paladin",
+  "level": 272,
+  "title": "Paladin",
+  "reborn": true
+ },
+ "auto": {
+  "custom": true,
+  "favs": [
+   {
+    "icon": "skill_icons/spear_quicken",
+    "name": "Spear Quicken"
+   },
+   {
+    "icon": "skill_icons/martyrs_reckoning",
+    "name": "Martyr's Reckoning"
+   }
+  ],
+  "fill": true,
+  "gone": [
+   {
+    "icon": "",
+    "name": "Intelligence"
+   },
+   {
+    "icon": "skill_icons/bash",
+    "name": "Bash"
+   },
+   {
+    "icon": "skill_icons/endure",
+    "name": "Endure"
+   },
+   {
+    "icon": "skill_icons/shield_boomerang",
+    "name": "Shield Boomerang"
+   },
+   {
+    "icon": "skill_icons/demon_bane",
+    "name": "Demon Bane"
+   },
+   {
+    "icon": "skill_icons/magnum_break",
+    "name": "Magnum Break"
+   },
+   {
+    "icon": "skill_icons/first_aid",
+    "name": "First Aid"
+   },
+   {
+    "icon": "skill_icons/shield_chain",
+    "name": "Shield Chain"
+   },
+   {
+    "icon": "skill_icons/gospel",
+    "name": "Gospel"
+   },
+   {
+    "icon": "skill_icons/sword_mastery",
+    "name": "Sword Mastery"
+   },
+   {
+    "icon": "skill_icons/reflect_shield",
+    "name": "Reflect Shield"
+   },
+   {
+    "icon": "skill_icons/shield_mastery",
+    "name": "Shield Mastery"
+   },
+   {
+    "icon": "skill_icons/holy_cross",
+    "name": "Holy Cross EX"
+   },
+   {
+    "icon": "skill_icons/spear_quicken",
+    "name": "Spear Quicken EX"
+   },
+   {
+    "icon": "skill_icons/auto_guard",
+    "name": "Auto Guard"
+   }
+  ],
+  "rows": [
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/shield_mastery",
+    "id": "shield_mastery",
+    "lim": 1,
+    "name": "Shield Mastery",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": true,
+    "icon": "skill_icons/martyrs_reckoning",
+    "id": "martyrs_reckoning",
+    "lim": 80,
+    "name": "Martyr's Reckoning",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/grand_cross",
+    "id": "grand_cross",
+    "lim": 150,
+    "name": "Grand Cross",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/holy_cross",
+    "id": "holy_cross",
+    "lim": 10,
+    "name": "Holy Cross",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": true,
+    "icon": "skill_icons/spear_quicken",
+    "id": "spear_quicken",
+    "lim": 50,
+    "name": "Spear Quicken",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "int",
+    "lim": 0,
+    "name": "Intelligence",
+    "out": true,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/provoke",
+    "id": "provoke",
+    "lim": 10,
+    "name": "Provoke",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/peco_riding",
+    "id": "peco_riding",
+    "lim": 1,
+    "name": "Peco Peco Ride",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/faith",
+    "id": "faith",
+    "lim": 150,
+    "name": "Faith",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/reflect_shield",
+    "id": "reflect_shield",
+    "lim": 1,
+    "name": "Reflect Shield",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "str",
+    "lim": 30,
+    "name": "Strength",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "agi",
+    "lim": 30,
+    "name": "Agility",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "vit",
+    "lim": 80,
+    "name": "Vitality",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "dex",
+    "lim": 0,
+    "name": "Dexterity",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "luk",
+    "lim": 22,
+    "name": "Luck",
+    "out": false,
+    "stat": true
+   }
+  ]
+ },
+ "start": {
+  "weapon": 10,
+  "shield": 7,
+  "head": 7,
+  "mid": 0,
+  "low": 0,
+  "armor": 7,
+  "garment": 7,
+  "shoes": 7,
+  "acc1": 7,
+  "acc2": 7,
+  "soul": 0
+ },
+ "stats": [
+  [
+   "str",
+   51
+  ],
+  [
+   "agi",
+   43
+  ],
+  [
+   "vit",
+   73
+  ],
+  [
+   "int",
+   15
+  ],
+  [
+   "dex",
+   110
+  ],
+  [
+   "luk",
+   32
+  ]
+ ],
+ "skills": [
+  [
+   "faith",
+   63
+  ],
+  [
+   "reflect_shield",
+   3
+  ],
+  [
+   "shield_mastery",
+   1
+  ],
+  [
+   "peco_riding",
+   11
+  ],
+  [
+   "holy_cross_x",
+   2
+  ],
+  [
+   "martyrs_reckoning_x",
+   124
+  ],
+  [
+   "grand_cross_x",
+   73
+  ],
+  [
+   "spear_quicken_x",
+   52
+  ],
+  [
+   "provoke_x",
+   6
+  ]
+ ],
+ "dmg": [
+  [
+   "Grand Cross EX",
+   "skill_icons/grand_cross",
+   25171437161526.3,
+   854597060238.277
+  ],
+  [
+   "Basic attack",
+   "item_icons/pike",
+   22213917338580.9,
+   18662777844296.1
+  ],
+  [
+   "Grand Cross EX (auto)",
+   "skill_icons/grand_cross",
+   15654437001212.9,
+   1057248011902.13
+  ],
+  [
+   "Bleeding",
+   "skill_icons/sonic_blow",
+   7490690503776.07,
+   7244993349835.1
+  ],
+  [
+   "Holy Cross EX",
+   "skill_icons/holy_cross",
+   5022418146567.61,
+   80412915914.0285
+  ],
+  [
+   "Meteor Storm burn",
+   "skill_icons/meteor_storm",
+   768730744592.681,
+   604737890657.157
+  ],
+  [
+   "Burn",
+   "skill_icons/fire_bolt",
+   545823603424.622,
+   413782832884.638
+  ],
+  [
+   "Meteor Storm (auto)",
+   "skill_icons/meteor_storm",
+   348421123729.644,
+   10594452599.8885
+  ],
+  [
+   "Martyr's Reckoning",
+   "skill_icons/martyrs_reckoning",
+   304199439284.98,
+   12001725371.0339
+  ],
+  [
+   "Reflect Shield",
+   "skill_icons/reflect_shield",
+   33241038844.9052,
+   33229376914.86
+  ],
+  [
+   "Grand Cross",
+   "skill_icons/grand_cross",
+   8260530018.49121,
+   742961883.329296
+  ],
+  [
+   "Power of Level 99",
+   "skill_icons/assumptio",
+   144240136.246958,
+   144240136.246958
+  ],
+  [
+   "Poison",
+   "skill_icons/envenom",
+   26139086.6251346,
+   23627386.8149201
+  ],
+  [
+   "Holy Cross",
+   "skill_icons/holy_cross",
+   3160986.34763589,
+   0.0
+  ]
+ ],
+ "state": {
+  "lv": 272,
+  "base": {
+   "str": 4,
+   "agi": 2,
+   "vit": 28,
+   "int": 2,
+   "dex": 2,
+   "luk": 2
+  },
+  "run": {
+   "str": 47,
+   "agi": 41,
+   "vit": 45,
+   "int": 13,
+   "dex": 108,
+   "luk": 30
+  },
+  "skl": {
+   "faith": 63,
+   "reflect_shield": 3,
+   "shield_mastery": 1,
+   "peco_riding": 11,
+   "holy_cross": 6,
+   "martyrs_reckoning": 128,
+   "grand_cross": 77,
+   "spear_quicken": 56,
+   "provoke": 10
+  },
+  "acct": {
+   "marks": 0,
+   "boons": 2,
+   "gods": {
+    "odin": 1,
+    "loki": 2,
+    "niflheim": 1,
+    "valkyrie": 2,
+    "emperium": 1,
+    "baldur": 2,
+    "hel": 1
+   },
+   "upFull": true,
+   "stew": 0,
+   "hp": 111000,
+   "ups": {}
+  },
+  "v": 1,
+  "cls": "paladin",
+  "name": "Furingata 🎅 · Paladin",
+  "reborn": true,
+  "towerTop": 100,
+  "gear": {
+   "weapon": {
+    "id": "pike",
+    "cards": [
+     "mastering_card",
+     "mastering_card",
+     "mastering_card",
+     "mastering_card"
+    ],
+    "refine": 10,
+    "grade": 0,
+    "trait": "echo",
+    "pot": [
+     {
+      "k": "stagger",
+      "t": 1
+     },
+     {
+      "k": "stats",
+      "t": 1
+     },
+     {
+      "k": "basic",
+      "t": 1
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "shield": {
+    "id": "shield",
+    "cards": [
+     "solider_card",
+     "solider_card",
+     "solider_card",
+     "solider_card"
+    ],
+    "refine": 7,
+    "grade": 0,
+    "trait": "echo",
+    "pot": [
+     {
+      "k": "basic",
+      "t": 1
+     },
+     {
+      "k": "broken",
+      "t": 1
+     },
+     {
+      "k": "haste",
+      "t": 1
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "head": {
+    "id": "apple_of_archer",
+    "cards": [
+     "spore_card",
+     "spore_card",
+     "spore_card",
+     "spore_card"
+    ],
+    "refine": 7,
+    "grade": 0,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "broken",
+      "t": 1
+     },
+     {
+      "k": "mech",
+      "t": 1
+     },
+     {
+      "k": "boss",
+      "t": 1
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "mid": {
+    "id": "sunglasses",
+    "cards": [
+     "spore_card",
+     "spore_card",
+     "spore_card",
+     "erend_card"
+    ],
+    "refine": 0,
+    "grade": 0,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "broken",
+      "t": 1
+     },
+     {
+      "k": "summon",
+      "t": 1
+     },
+     {
+      "k": "zeny",
+      "t": 1
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "low": {
+    "id": "pipe",
+    "cards": [],
+    "refine": 0,
+    "grade": 0,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "crit_dmg",
+      "t": 1
+     },
+     {
+      "k": "dmg",
+      "t": 1
+     },
+     {
+      "k": "dmg",
+      "t": 1
+     }
+    ],
+    "extra": 0,
+    "slots": 0
+   },
+   "armor": {
+    "id": "odin_blessing",
+    "cards": [
+     "angeling_card",
+     "angeling_card"
+    ],
+    "refine": 7,
+    "grade": 0,
+    "trait": null,
+    "pot": [
+     {
+      "k": "mech",
+      "t": 1
+     },
+     {
+      "k": "mech",
+      "t": 1
+     },
+     {
+      "k": "heal",
+      "t": 1
+     }
+    ],
+    "extra": 2,
+    "slots": 0
+   },
+   "garment": {
+    "id": "manteau",
+    "cards": [
+     "nine_tail_card",
+     "nine_tail_card",
+     "nine_tail_card",
+     "nine_tail_card"
+    ],
+    "refine": 7,
+    "grade": 0,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "hp",
+      "t": 1
+     },
+     {
+      "k": "basic",
+      "t": 1
+     },
+     {
+      "k": "basic",
+      "t": 1
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "shoes": {
+    "id": "odin_boots",
+    "cards": [
+     "high_orc_card",
+     "hodremlin_card"
+    ],
+    "refine": 7,
+    "grade": 0,
+    "trait": null,
+    "pot": [
+     {
+      "k": "summon",
+      "t": 1
+     },
+     {
+      "k": "heal",
+      "t": 1
+     },
+     {
+      "k": "double",
+      "t": 1
+     }
+    ],
+    "extra": 2,
+    "slots": 0
+   },
+   "acc1": {
+    "id": "earring",
+    "cards": [
+     "vitata_card",
+     "vitata_card",
+     "vitata_card",
+     "vitata_card"
+    ],
+    "refine": 7,
+    "grade": 0,
+    "trait": "echo",
+    "pot": [
+     {
+      "k": "broken",
+      "t": 1
+     },
+     {
+      "k": "stagger",
+      "t": 1
+     },
+     {
+      "k": "skill",
+      "t": 1
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "acc2": {
+    "id": "earring",
+    "cards": [
+     "vitata_card",
+     "vitata_card",
+     "vitata_card",
+     "vitata_card"
+    ],
+    "refine": 7,
+    "grade": 0,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "mats",
+      "t": 1
+     },
+     {
+      "k": "haste",
+      "t": 1
+     },
+     {
+      "k": "heal",
+      "t": 1
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "soul": {
+    "id": "soul_holy_avenger",
+    "cards": [],
+    "refine": 0,
+    "grade": 0,
+    "trait": null,
+    "pot": [],
+    "extra": 0,
+    "slots": 0
+   }
+  },
+  "pacts": [
+   "grace",
+   "agony",
+   "overload"
+  ],
+  "dishes": [
+   "immortal_stew",
+   "mastela_wine",
+   "steamed_tongue"
+  ],
+  "chef": 3,
+  "pet": "drainliar",
+  "albumLv": 3,
+  "album": [
+   "angeling_card",
+   "eddga_card",
+   "beelzebub_card",
+   "ifrit_card"
+  ],
+  "plag": [],
+  "prio": [],
+  "banish": [],
+  "favs": [],
+  "holy": 20,
+  "fill": true,
+  "noEvo": [
+   "faith",
+   "peco_riding"
+  ],
+  "sim": {
+   "target": "emperium",
+   "path": "light",
+   "minutes": 40,
+   "acct": true
+  }
+ }
+}

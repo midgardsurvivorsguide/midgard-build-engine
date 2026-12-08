@@ -1,0 +1,23 @@
+{
+ "_doc": "Onde est\u00e3o o c\u00f3digo descompilado (indentado) e o dump de dados de cada vers\u00e3o do jogo. Caminhos relativos a builds/model.",
+ "0.2.7": {
+  "scripts": "game_src/scripts_ind",
+  "data": "game_src/data.json"
+ },
+ "0.2.8": {
+  "scripts": "game_src/scripts_028/scripts",
+  "data": "game_src/data_028.json"
+ },
+ "0.2.10": {
+  "scripts": "game_src/scripts_0210/scripts",
+  "data": "game_src/data_0210.json"
+ },
+ "0.2.15": {
+  "scripts": "game_src/scripts_0215/scripts",
+  "data": "game_src/data_0215.json"
+ },
+ "0.3.4.1": {
+  "scripts": "game_src/scripts_0341/scripts",
+  "data": "game_src/data_0341.json"
+ }
+}

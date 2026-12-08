@@ -1,0 +1,6 @@
+21:24:37 done st630bs: 130.410 -> 131.085
+21:24:37 start st630bs_r2 (2 jobs)
+23:18:43 done st630bs_r2: 132.717 -> 133.181
+23:18:43 start st630bs_r3 (2 jobs)
+23:48:44 done st630bs_r3: 133.181 -> 133.181
+23:48:44 st630bs_r3 converged at 133.181

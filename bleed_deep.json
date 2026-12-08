@@ -1,0 +1,1000 @@
+{
+ "best": {
+  "gear": {
+   "weapon": [
+    "kamaitachi",
+    [
+     "argiope_card",
+     "argiope_card",
+     "argiope_card",
+     "argiope_card"
+    ],
+    "hunter",
+    [
+     "dot",
+     "dot",
+     "dot"
+    ]
+   ],
+   "offhand": [
+    "kamaitachi",
+    [
+     "thanatos_card",
+     "thanatos_card",
+     "thanatos_card",
+     "apocalips_card"
+    ],
+    "hunter",
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "head": [
+    "apple_of_archer",
+    [
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "hunter",
+    [
+     "dot",
+     "boss",
+     "dot"
+    ]
+   ],
+   "mid": [
+    "sunglasses",
+    [
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "hunter",
+    [
+     "dot",
+     "boss",
+     "dot"
+    ]
+   ],
+   "low": [
+    "fish_in_mouth",
+    [],
+    null,
+    [
+     "boss",
+     "stats",
+     "stats"
+    ]
+   ],
+   "armor": [
+    "odin_blessing",
+    [
+     "angeling_card",
+     "angeling_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "garment": [
+    "pauldron",
+    [
+     "beelzebub_card",
+     "beelzebub_card",
+     "nine_tail_card",
+     "nine_tail_card"
+    ],
+    "hunter",
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "shoes": [
+    "odin_boots",
+    [
+     "eddga_card",
+     "kukre_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "acc1": [
+    "glacial_heart",
+    [
+     "vitata_card",
+     "vitata_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "acc2": [
+    "bow_thimble",
+    [
+     "vitata_card",
+     "vitata_card",
+     "vitata_card",
+     "vitata_card"
+    ],
+    "hunter",
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "wings": [
+    "sword_wings",
+    [
+     "apocalips_card",
+     "apocalips_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ]
+  },
+  "soul": "soul_diabolus_ring",
+  "album": [
+   "angeling_card",
+   "katrinn_card",
+   "argiope_card",
+   "skel_soldier_card"
+  ],
+  "pet": [
+   "knight_of_windstorm"
+  ],
+  "dishes": [
+   "steamed_tongue",
+   "desert_scorpions",
+   "mastela_wine"
+  ],
+  "pacts": [
+   "blood",
+   "agony",
+   "affinity"
+  ],
+  "lv": {
+   "mirror": 145,
+   "lhm": 715,
+   "signum": 150,
+   "aura": 180,
+   "rhm": 1
+  },
+  "run": {
+   "str": 0,
+   "agi": 115,
+   "vit": 53,
+   "int": 0,
+   "dex": 110,
+   "luk": 110
+  },
+  "detail": {
+   "dps": 3.883566213512352e+20,
+   "bleed_share": 0.963,
+   "blow_el": 2.916,
+   "stored_el": 1.679,
+   "swings": 12.5,
+   "flow": 240.917,
+   "power": 120.458,
+   "W": 1040.235,
+   "count": 13,
+   "shadows": 18,
+   "shadow_k": 30.42,
+   "share": 8.193,
+   "double": 8.145,
+   "P": 3.95,
+   "BD": 11.812,
+   "cut": 1.0,
+   "B": 46.548,
+   "atk": 6980.775,
+   "basic_mult": 73.73,
+   "dmg_mult": 1323.122,
+   "crit": 8.74,
+   "crit_dmg": 22.985,
+   "critf": 32.322,
+   "frail": 40.216,
+   "situ": 543.947,
+   "stacks": 100.0,
+   "corrode": 2.9,
+   "agony": 1.36,
+   "aura": 473.344,
+   "bp": 2.75,
+   "eff": {
+    "str": 1023,
+    "agi": 298,
+    "vit": 157,
+    "int": 1027,
+    "dex": 361,
+    "luk": 274
+   },
+   "aspd": 6.106,
+   "dmg_pool": 16.816,
+   "vs_boss": 1.05,
+   "all_pct": 3.12,
+   "mirror_dps": 4.735974080457263e+18,
+   "basic_dps": 1.5568619593876605e+17
+  },
+  "vs_saved": 1.0,
+  "forced": "free"
+ },
+ "forced": [
+  [
+   0.9655632802288111,
+   "acc2",
+   "glacial_heart",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.9214360832971837,
+   "low",
+   "angel_kiss",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.9170445037068061,
+   "acc2",
+   "bradium_earring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.9107515527749946,
+   "acc1",
+   "critical_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.907634721008257,
+   "acc2",
+   "critical_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8885044934959516,
+   "acc1",
+   "bradium_earring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8767557539856758,
+   "acc1",
+   "vampire_fang",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8719054378772401,
+   "acc2",
+   "vampire_fang",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.870265969406991,
+   "garment",
+   "diabolus_manteau",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8670568741359062,
+   "low",
+   "frozen_breath",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8433210029938625,
+   "acc2",
+   "megingjard",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.843157263425729,
+   "mid",
+   "ifrit_eye",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.839249014822354,
+   "head",
+   "odin_mask",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8339665967741694,
+   "acc2",
+   "brisingamen",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8302410637770253,
+   "acc2",
+   "surtr_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.828756260408412,
+   "acc2",
+   "jarngreipr",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.826515530779881,
+   "acc2",
+   "valkyrie_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.826515530779881,
+   "acc2",
+   "imperial_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8249584050262875,
+   "acc1",
+   "phoenix_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8242748011513502,
+   "acc2",
+   "homunculus_charm",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8242748011513502,
+   "acc2",
+   "embryo",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8210785503554547,
+   "acc2",
+   "phoenix_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8203888308919673,
+   "acc1",
+   "ring_flame_lord",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8171978472961552,
+   "acc1",
+   "megingjard",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8165294592822752,
+   "acc2",
+   "ring_flame_lord",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8149752193648684,
+   "acc1",
+   "executioner_gloves",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.814221045767943,
+   "head",
+   "bradium_helm",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8111131384426455,
+   "acc2",
+   "executioner_gloves",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8080674184271377,
+   "acc1",
+   "brisingamen",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8044404469968851,
+   "acc1",
+   "surtr_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8029980584639023,
+   "acc1",
+   "jarngreipr",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8008134755666324,
+   "acc1",
+   "valkyrie_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.8008134755666324,
+   "acc1",
+   "imperial_ring",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.7986289974288299,
+   "acc1",
+   "homunculus_charm",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.7986289974288299,
+   "acc1",
+   "embryo",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.7936892985677254,
+   "head",
+   "vampire_hairband",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.7673564715606636,
+   "garment",
+   "valkyrian_manteau",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.7658009351716601,
+   "garment",
+   "vampire_familiar",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.7652742399113528,
+   "garment",
+   "ifrit_manteau",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ],
+  [
+   0.7624920656919959,
+   "garment",
+   "freya_cape",
+   [
+    "blood",
+    "agony",
+    "affinity"
+   ],
+   [
+    "knight_of_windstorm"
+   ]
+  ]
+ ],
+ "free": {
+  "gear": {
+   "weapon": [
+    "kamaitachi",
+    [
+     "argiope_card",
+     "argiope_card",
+     "argiope_card",
+     "argiope_card"
+    ],
+    "hunter",
+    [
+     "dot",
+     "dot",
+     "dot"
+    ]
+   ],
+   "offhand": [
+    "kamaitachi",
+    [
+     "thanatos_card",
+     "thanatos_card",
+     "thanatos_card",
+     "apocalips_card"
+    ],
+    "hunter",
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "head": [
+    "apple_of_archer",
+    [
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "hunter",
+    [
+     "dot",
+     "boss",
+     "dot"
+    ]
+   ],
+   "mid": [
+    "sunglasses",
+    [
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "hunter",
+    [
+     "dot",
+     "boss",
+     "dot"
+    ]
+   ],
+   "low": [
+    "fish_in_mouth",
+    [],
+    null,
+    [
+     "boss",
+     "stats",
+     "stats"
+    ]
+   ],
+   "armor": [
+    "odin_blessing",
+    [
+     "angeling_card",
+     "angeling_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "garment": [
+    "pauldron",
+    [
+     "beelzebub_card",
+     "beelzebub_card",
+     "nine_tail_card",
+     "nine_tail_card"
+    ],
+    "hunter",
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "shoes": [
+    "odin_boots",
+    [
+     "eddga_card",
+     "kukre_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "acc1": [
+    "glacial_heart",
+    [
+     "vitata_card",
+     "vitata_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "acc2": [
+    "bow_thimble",
+    [
+     "vitata_card",
+     "vitata_card",
+     "vitata_card",
+     "vitata_card"
+    ],
+    "hunter",
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ],
+   "wings": [
+    "sword_wings",
+    [
+     "apocalips_card",
+     "apocalips_card"
+    ],
+    null,
+    [
+     "stats",
+     "stats",
+     "stats"
+    ]
+   ]
+  },
+  "soul": "soul_diabolus_ring",
+  "album": [
+   "angeling_card",
+   "katrinn_card",
+   "argiope_card",
+   "skel_soldier_card"
+  ],
+  "pet": [
+   "knight_of_windstorm"
+  ],
+  "dishes": [
+   "steamed_tongue",
+   "desert_scorpions",
+   "mastela_wine"
+  ],
+  "pacts": [
+   "blood",
+   "agony",
+   "affinity"
+  ],
+  "lv": {
+   "mirror": 145,
+   "lhm": 715,
+   "signum": 150,
+   "aura": 180,
+   "rhm": 1
+  },
+  "run": {
+   "str": 0,
+   "agi": 115,
+   "vit": 53,
+   "int": 0,
+   "dex": 110,
+   "luk": 110
+  },
+  "detail": {
+   "dps": 3.883566213512352e+20,
+   "bleed_share": 0.963,
+   "blow_el": 2.916,
+   "stored_el": 1.679,
+   "swings": 12.5,
+   "flow": 240.917,
+   "power": 120.458,
+   "W": 1040.235,
+   "count": 13,
+   "shadows": 18,
+   "shadow_k": 30.42,
+   "share": 8.193,
+   "double": 8.145,
+   "P": 3.95,
+   "BD": 11.812,
+   "cut": 1.0,
+   "B": 46.548,
+   "atk": 6980.775,
+   "basic_mult": 73.73,
+   "dmg_mult": 1323.122,
+   "crit": 8.74,
+   "crit_dmg": 22.985,
+   "critf": 32.322,
+   "frail": 40.216,
+   "situ": 543.947,
+   "stacks": 100.0,
+   "corrode": 2.9,
+   "agony": 1.36,
+   "aura": 473.344,
+   "bp": 2.75,
+   "eff": {
+    "str": 1023,
+    "agi": 298,
+    "vit": 157,
+    "int": 1027,
+    "dex": 361,
+    "luk": 274
+   },
+   "aspd": 6.106,
+   "dmg_pool": 16.816,
+   "vs_boss": 1.05,
+   "all_pct": 3.12,
+   "mirror_dps": 4.735974080457263e+18,
+   "basic_dps": 1.5568619593876605e+17
+  }
+ }
+}

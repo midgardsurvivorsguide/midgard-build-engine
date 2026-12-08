@@ -1,0 +1,141 @@
+{
+ "L": 515,
+ "marks": 30,
+ "hp": 1000000,
+ "out": {
+  "11": {
+   "score": 109,
+   "ideal": 116.6
+  },
+  "20": {
+   "score": 111,
+   "ideal": 118.0
+  }
+ },
+ "gear": {
+  "weapon": "hurricane_fury",
+  "shield": "bradium_shield",
+  "head": "bradium_helm",
+  "mid": "ifrit_eye",
+  "low": "fish_in_mouth",
+  "armor": "silk_robe",
+  "garment": "heavenly_maiden_robe",
+  "shoes": "crystal_pumps",
+  "acc1": "glacial_heart",
+  "acc2": "bradium_earring",
+  "wings": "sword_wings"
+ },
+ "soul": "soul_odin_blessing",
+ "cards": {
+  "weapon": [
+   "vanberk",
+   "vanberk"
+  ],
+  "shield": [
+   "golden_bug",
+   "golden_bug"
+  ],
+  "head": [
+   "moonlight",
+   "moonlight"
+  ],
+  "mid": [
+   "katrinn",
+   "katrinn"
+  ],
+  "armor": [
+   "satan_morroc",
+   "satan_morroc",
+   "satan_morroc",
+   "satan_morroc"
+  ],
+  "garment": [
+   "nine_tail",
+   "nine_tail",
+   "nine_tail",
+   "nine_tail"
+  ],
+  "shoes": [
+   "eddga",
+   "eddga",
+   "eddga",
+   "eddga"
+  ],
+  "acc1": [
+   "vitata",
+   "vitata"
+  ],
+  "acc2": [
+   "vitata",
+   "vitata"
+  ],
+  "wings": [
+   "satan_morroc",
+   "satan_morroc"
+  ],
+  "low": []
+ },
+ "album": [
+  "vanberk",
+  "vanberk",
+  "nine_tail"
+ ],
+ "pet": "fallen_bishop",
+ "dishes": [
+  "hwergelmir_tonic",
+  "lucky_soup",
+  "mastela_wine"
+ ],
+ "lv": {
+  "asura": 146,
+  "signum": 146,
+  "lex": 150,
+  "ce": 10,
+  "blessing": 150,
+  "agi_up": 1
+ },
+ "run": {
+  "str": 200,
+  "int": 20,
+  "luk": 205,
+  "dex": 460,
+  "vit": 70,
+  "agi": 5
+ },
+ "detail": {
+  "dps": 2.755303719792927e+18,
+  "hit": 2.361688902679652e+18,
+  "T": 1.0,
+  "spheres": 2.857,
+  "hp": 10869367.192,
+  "hpf": 384.222,
+  "dmg_mult": 1154.497,
+  "kind": 153.3,
+  "crit": 1,
+  "crit_dmg": 23.698,
+  "critf": 33.325,
+  "signum": 259.633,
+  "lex": 30.1,
+  "elem": 4.373,
+  "freeze_up": 0.95,
+  "events": 50.0,
+  "delay": 0.08,
+  "situ": 2779.095,
+  "haste": 29.066,
+  "eff": {
+   "str": 383,
+   "int": 83,
+   "dex": 795,
+   "luk": 382,
+   "vit": 147,
+   "agi": 17
+  },
+  "weak_bonus": 1.6,
+  "vs_boss": 0.67,
+  "vs_mvp": 0.46,
+  "skill_dmg": 4.595,
+  "all_pct": 2.24,
+  "dmg_pool": 72.545,
+  "max_hp_pct": 2.06
+ }
+}

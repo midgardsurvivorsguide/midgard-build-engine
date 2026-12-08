@@ -1,0 +1,55 @@
+07:18:06    89.261  evals     1  start (star_gladiator, Lv 565, budget 1517)
+07:18:06    89.261  evals     1  == round 1
+07:18:10   106.049  evals    17  points 150: int -> str
+07:18:13   107.520  evals    31  points 150: dex -> str
+07:18:20   107.816  evals    68  points 50: agi -> str
+07:18:22   107.964  evals    86  points 50: luk -> dex
+07:18:25   108.030  evals   104  points 50: hatred_stars -> str
+07:18:33   108.242  evals   145  points 15: int -> hatred_stars
+07:18:37   108.476  evals   164  points 15: int -> dex
+07:18:40   108.687  evals   183  points 15: int -> dex
+07:18:53   108.742  evals   249  skill kihop -> swap
+07:19:13   110.108  evals   341  gear head -> orc_hero_helm
+07:19:19   110.157  evals   366  gear armor -> tights
+07:20:24   110.157  evals   695  card pool: ['osiris_card', 'hydra_card', 'argiope_card', 'beelzebub_card', 'katrinn_card', 'angeling_card', 'skel_soldier_card', 'agav_card', 'vitata_card', 'nine_tail_card']...
+07:20:25   110.180  evals   698  cards shield all -> ['shelter_card']
+07:20:28   110.912  evals   709  cards mid all -> ['katrinn_card']
+07:20:30   111.466  evals   719  cards armor all -> ['angeling_card']
+07:20:40   112.008  evals   744  cards garment all -> ['beelzebub_card']
+07:20:48   112.043  evals   763  cards shoes all -> ['eddga_card']
+07:21:13   112.413  evals   799  cards wings all -> ['beelzebub_card']
+07:22:23   112.616  evals   875  cards weapon all -> ['skel_soldier_card']
+07:22:43   112.652  evals   905  cards weapon[0] -> ['wolf_card']
+07:23:48   113.291  evals   999  cards head all -> ['agav_card']
+07:23:54   113.394  evals  1016  trait shield -> serrated
+07:23:58   113.473  evals  1027  trait low -> serrated
+07:24:02   113.531  evals  1038  trait armor -> serrated
+07:29:23   113.818  evals  1894  album[1] -> agav_card
+07:29:50   114.081  evals  1948  album[2] -> wolf_card
+07:30:17   114.147  evals  2002  album[3] -> beelzebub_card
+07:30:34   114.177  evals  2050  pact[1] -> blood
+07:30:42   114.847  evals  2074  pact[2] -> agony
+07:30:46   115.327  evals  2085  dish[0] -> desert_scorpions
+07:30:56   115.358  evals  2107  dish[2] -> lucky_soup
+07:31:14   115.547  evals  2159  pet -> mistress
+07:31:14   115.547  evals  2159  == round 2
+07:31:34   115.561  evals  2202  points 15: agi -> hatred_stars
+07:31:52   115.561  evals  2244  points 5: dex -> luk
+07:32:10   115.578  evals  2285  points 1: int -> agi
+07:32:17   115.597  evals  2305  points 1: int -> agi
+07:32:27   115.597  evals  2326  points 1: luk -> agi
+07:32:35   115.597  evals  2345  points 1: str -> dex
+07:32:43   115.597  evals  2364  points 1: str -> hatred_stars
+07:32:51   115.597  evals  2383  points 1: luk -> agi
+07:33:59   115.919  evals  2539  gear head -> apple_of_archer
+07:34:21   116.180  evals  2599  gear shoes -> tiger_footskin
+07:35:06   116.478  evals  2714  gear soul -> soul_sleipnir
+07:36:31   116.478  evals  2898  card pool: ['wolf_card', 'argiope_card', 'agav_card', 'vitata_card', 'nine_tail_card', 'katrinn_card', 'angeling_card', 'skel_soldier_card', 'mastering_card', 'beelzebub_card']...
+07:36:43   116.487  evals  2914  cards mid[0] -> ['agav_card']
+07:37:00   116.511  evals  2954  cards garment all -> ['nine_tail_card']
+07:37:03   116.543  evals  2962  cards garment[0] -> ['beelzebub_card']
+07:38:40   116.712  evals  3086  cards weapon all -> ['argiope_card']
+07:38:57   116.728  evals  3115  cards weapon[0] -> ['hornet_card']
+07:40:12   116.864  evals  3262  trait head -> serrated
+07:47:32   116.864  evals  4428  points 5: hatred_stars -> dex
+07:47:54   116.864  evals  4472  saved out_opt/star_gladiator_nomaya.json

@@ -1,0 +1,102 @@
+{
+ "rows": [
+  [
+   "levels only (friend gear, new levels)",
+   4.829296528051165
+  ],
+  [
+   "keep friend's weapon",
+   0.9940253657393323
+  ],
+  [
+   "keep friend's offhand",
+   0.9580852903365897
+  ],
+  [
+   "keep friend's head",
+   0.9265611263658726
+  ],
+  [
+   "keep friend's mid",
+   0.9689639459789957
+  ],
+  [
+   "keep friend's low",
+   0.9193713211565696
+  ],
+  [
+   "keep friend's armor",
+   1.0
+  ],
+  [
+   "keep friend's garment",
+   0.9969491356035148
+  ],
+  [
+   "keep friend's shoes",
+   1.0
+  ],
+  [
+   "keep friend's acc1",
+   0.9740552869830457
+  ],
+  [
+   "keep friend's acc2",
+   0.9740552869830457
+  ],
+  [
+   "keep friend's wings",
+   0.9440803814076946
+  ],
+  [
+   "keep friend's levels+stats",
+   0.1919088713578936
+  ],
+  [
+   "Devotion instead of Blood",
+   0.6740730647607784
+  ],
+  [
+   "Death Sentence off",
+   0.7692307692307694
+  ],
+  [
+   "no Steamed Tongue (Immortal Stew)",
+   0.570731230995089
+  ],
+  [
+   "Soul of Huuma Giant Wheel instead of Diabolus",
+   0.7085811804473321
+  ],
+  [
+   "Angel's Kiss instead of Fish (extra life)",
+   0.9214549645880205
+  ],
+  [
+   "+1 Hel mark",
+   1.0799999999999998
+  ],
+  [
+   "+1 Hel's Pact boon",
+   1.0769230769230769
+  ],
+  [
+   "Knight of Windstorm pet",
+   0.9464293742793669
+  ],
+  [
+   "Glacial Heart (acc), same pacts/pet",
+   0.8361088100180217
+  ],
+  [
+   "Glacial + Affinity (drop Grace)",
+   1.1143546942858926
+  ],
+  [
+   "Glacial + Affinity + Knight of Windstorm",
+   1.193089410321159
+  ]
+ ],
+ "f0": 4.589451491250544e+19,
+ "top": 3.026781365268564e+20
+}

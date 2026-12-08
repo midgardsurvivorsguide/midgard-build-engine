@@ -1,0 +1,8 @@
+09:13:33   128.226  evals     1  start (stalker, Lv 565, budget 1517)
+09:13:33   128.226  evals     1  == round 1
+09:34:12   128.226  evals   711  card pool: ['wolf_card', 'vanberk_card', 'argiope_card', 'agav_card', 'skel_soldier_card', 'mistress_card', 'lord_of_death_card', 'turtle_general_card', 'hydra_card', 'satan_morroc_card']...
+09:34:55   128.245  evals   735  cards weapon all -> ['argiope_card']
+09:38:34   128.336  evals   863  cards garment all -> ['nine_tail_card']
+09:38:43   128.383  evals   870  cards garment[0] -> ['kraken_card']
+09:39:49   128.389  evals   902  cards acc2 all -> ['vitata_card']
+09:41:14   128.403  evals   957  cards wings[0] -> ['randgris_fallen_card']

@@ -1,0 +1,64 @@
+16:42:46   125.605  evals     1  start (stalker, Lv 630, budget 2160)
+16:42:46   125.605  evals     1  == round 1
+16:46:35   126.013  evals    25  points 150: dex -> weapon_perfection
+16:50:12   126.554  evals    48  points 150: dex -> str
+16:59:19   126.991  evals   105  points 50: int -> dex
+17:04:21   127.491  evals   133  points 50: vit -> luk
+17:09:16   127.968  evals   160  points 50: adrenaline_rush -> str
+17:13:37   128.480  evals   186  points 50: agi -> dex
+17:57:42   128.576  evals   211  points 50: weapon_perfection -> dex
+18:02:24   128.593  evals   236  points 50: intimidate -> luk
+18:05:43   128.594  evals   262  points 50: double_strafe -> meltdown
+18:12:12   128.687  evals   318  points 15: full_strip -> dex
+18:15:25   128.799  evals   348  points 15: agi -> dex
+18:19:23   129.031  evals   378  points 15: int -> intimidate
+18:23:20   129.138  evals   408  points 15: vit -> weapon_perfection
+18:27:06   129.254  evals   437  points 15: snatcher -> luk
+18:30:43   129.429  evals   465  points 15: full_strip -> dex
+18:34:29   129.490  evals   493  points 15: agi -> dex
+18:37:41   129.542  evals   520  points 15: vultures_eye -> signum_crucis
+18:40:44   129.562  evals   546  points 15: weapon_perfection -> dex
+18:44:50   129.562  evals   575  points 15: meltdown -> str
+18:50:37   131.603  evals   620  skill adrenaline_rush -> swap
+18:53:06   131.694  evals   639  skill snatcher -> swap
+18:53:55   131.702  evals   646  skill reject_sword -> swap
+19:13:35   131.850  evals   836  plag[1] -> poem_of_bragi
+19:22:48   132.588  evals   928  gear head -> ifrit_mask
+19:25:14   132.782  evals   944  gear low -> fish_in_mouth
+19:28:28   132.929  evals   963  gear armor -> diabolus_robe
+19:33:58   133.102  evals   993  gear shoes -> sleipnir
+19:39:46   133.676  evals  1021  gear acc1 -> diabolus_ring
+21:18:56   133.676  evals  1297  card pool: ['randgris_fallen_card', 'lord_of_death_card', 'argiope_card', 'katrinn_card', 'angeling_card', 'vanberk_card', 'beelzebub_card', 'vitata_card', 'nine_tail_card', 'dark_priest_card']...
+21:21:06   134.313  evals  1303  cards head all -> ['katrinn_card']
+21:27:56   134.906  evals  1319  cards mid all -> ['katrinn_card']
+21:38:50   135.080  evals  1340  cards armor all -> ['angeling_card']
+21:47:39   135.232  evals  1355  cards shoes all -> ['moonlight_card']
+21:49:35   135.234  evals  1358  cards shoes[0] -> ['eddga_card']
+21:55:08   135.699  evals  1367  cards acc1 all -> ['vitata_card']
+22:17:02   135.708  evals  1405  cards wings all -> ['moonlight_card']
+22:40:37   135.902  evals  1444  pots head all -> boss
+02:20:34   136.031  evals  2057  pots wings all -> stats
+03:10:23   136.131  evals  2216  album[1] -> ifrit_card
+03:27:08   136.172  evals  2270  album[2] -> katrinn_card
+03:45:01   136.320  evals  2324  album[3] -> beelzebub_card
+03:52:45   136.837  evals  2348  pact[0] -> vengeance
+04:00:36   137.173  evals  2372  pact[1] -> grace
+04:09:03   137.743  evals  2396  pact[2] -> agony
+04:13:10   137.930  evals  2407  dish[0] -> twin_skewer
+04:21:35   138.002  evals  2429  dish[2] -> fried_grasshopper
+04:39:46   138.101  evals  2481  pet -> fallen_bishop
+04:39:46   138.101  evals  2481  == round 2
+04:48:54   139.542  evals  2507  points 50: dex -> intimidate
+04:57:27   140.321  evals  2532  points 50: double_strafe -> intimidate
+05:05:57   140.791  evals  2557  points 50: str -> intimidate
+05:26:09   140.873  evals  2613  points 15: signum_crucis -> agi
+05:35:38   140.906  evals  2640  points 15: meltdown -> double_strafe
+05:44:56   140.910  evals  2667  points 15: dex -> meltdown
+06:07:25   140.988  evals  2728  points 5: improve_dodge -> agi
+06:18:42   140.988  evals  2758  points 5: gangster_paradise -> full_strip
+06:45:33   140.993  evals  2825  points 1: vit -> weapon_perfection
+07:09:22   140.995  evals  2872  skill double_attack -> swap
+07:32:05   142.309  evals  2922  skill poem_of_bragi -> swap
+08:33:34   142.424  evals  2996  plag[1] -> magnum_break
+09:59:59   142.640  evals  3078  gear mid -> sunglasses
+13:42:30   142.737  evals  3315  cards shoes all -> ['moonlight_card']

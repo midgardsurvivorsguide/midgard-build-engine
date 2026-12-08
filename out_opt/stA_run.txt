@@ -1,0 +1,41 @@
+09:13:32   120.618  evals     1  start (stalker, Lv 565, budget 1517)
+09:13:32   120.618  evals     1  == round 1
+09:13:59   123.355  evals    21  points 150: int -> str
+09:14:27   125.892  evals    40  points 150: int -> luk
+09:15:57   125.978  evals    90  points 50: weapon_perfection -> intimidate
+09:17:15   126.067  evals   138  points 15: intimidate -> agi
+09:17:58   126.143  evals   162  points 15: dex -> meltdown
+09:18:41   126.297  evals   186  points 15: meltdown -> weapon_perfection
+09:19:22   126.344  evals   209  points 15: dex -> str
+09:20:16   126.400  evals   233  points 15: intimidate -> dex
+09:20:50   126.406  evals   256  points 15: dex -> weapon_perfection
+09:30:03   126.837  evals   516  plag[3] -> assassin_cross_sunset
+09:31:05   128.033  evals   555  gear head -> ifrit_mask
+09:31:30   128.056  evals   563  gear mid -> sunglasses
+09:33:50   128.577  evals   619  gear shoes -> sleipnir
+09:44:45   128.577  evals   923  card pool: ['wolf_card', 'vanberk_card', 'argiope_card', 'cookie_xmas_card', 'mastering_card', 'moonlight_card', 'agav_card', 'skel_soldier_card', 'smokie_card', 'necromancer_card']...
+09:45:39   128.687  evals   946  cards weapon all -> ['argiope_card']
+09:47:55   128.901  evals  1010  cards head all -> ['agav_card']
+09:49:16   128.918  evals  1058  cards armor all -> ['cookie_xmas_card']
+09:50:07   128.938  evals  1087  cards garment[1] -> ['kraken_card']
+09:50:11   129.000  evals  1090  cards shoes all -> ['moonlight_card']
+09:50:54   129.018  evals  1113  cards acc2 all -> ['vitata_card']
+09:52:24   129.086  evals  1168  cards wings[0] -> ['turtle_general_card']
+09:53:59   129.236  evals  1214  trait mid -> hunter
+09:54:51   129.295  evals  1243  pots weapon all -> stats
+09:55:24   129.300  evals  1259  pot weapon[0] -> boss
+09:57:02   129.316  evals  1310  pots shield all -> stats
+09:57:40   129.353  evals  1327  pot shield[0] -> boss
+10:21:32   129.416  evals  2027  album[0] -> orc_shaman_card
+10:31:36   129.416  evals  2346  == round 2
+10:35:48   129.421  evals  2464  points 1: vultures_eye -> full_strip
+10:37:13   129.434  evals  2496  points 1: gangster_paradise -> int
+10:42:19   129.521  evals  2614  skill assassin_cross_sunset -> swap
+10:54:24   129.604  evals  2937  plag[3] -> magnificat
+11:06:46   129.604  evals  3340  card pool: ['vanberk_card', 'orc_shaman_card', 'argiope_card', 'agav_card', 'dark_priest_card', 'skel_soldier_card', 'randgris_fallen_card', 'apocalips_card', 'moonlight_card', 'isis_card']...
+11:16:13   129.620  evals  3621  trait shield -> hunter
+11:17:18   129.624  evals  3661  pots weapon all -> stats
+11:37:26   129.768  evals  4445  album[0] -> skel_soldier_card
+11:45:47   129.787  evals  4791  points 15: luk -> intimidate
+11:47:28   129.847  evals  4846  points 5: str -> agi
+11:49:10   129.847  evals  4908  saved out_opt/stA_out.json

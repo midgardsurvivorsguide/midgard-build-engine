@@ -1,0 +1,236 @@
+{
+ "card:angeling_card": {
+  "en": "Angeling Card",
+  "pt": "Carta Angeling",
+  "es": "Angeling Card",
+  "zh": "Angeling Card"
+ },
+ "card:argiope_card": {
+  "en": "Argiope Card",
+  "pt": "Carta Argiope",
+  "es": "Argiope Card",
+  "zh": "Argiope Card"
+ },
+ "card:cookie_xmas_card": {
+  "en": "Christmas Cookie Card",
+  "pt": "Carta Cookie Natalino",
+  "es": "Christmas Cookie Card",
+  "zh": "Christmas Cookie Card"
+ },
+ "card:katrinn_card": {
+  "en": "Kathryne Keyron Card",
+  "pt": "Carta Kathryne",
+  "es": "Kathryne Keyron Card",
+  "zh": "Kathryne Keyron Card"
+ },
+ "card:mastering_card": {
+  "en": "Mastering Card",
+  "pt": "Carta Mastering",
+  "es": "Mastering Card",
+  "zh": "Mastering Card"
+ },
+ "card:maya_card": {
+  "en": "Maya Card",
+  "pt": "Carta Maya",
+  "es": "Maya Card",
+  "zh": "Maya Card"
+ },
+ "card:nine_tail_card": {
+  "en": "Nine Tail Card",
+  "pt": "Carta Nove Caudas",
+  "es": "Nine Tail Card",
+  "zh": "Nine Tail Card"
+ },
+ "card:thanatos_card": {
+  "en": "Memory of Thanatos Card",
+  "pt": "Carta Memória de Thanatos",
+  "es": "Memory of Thanatos Card",
+  "zh": "Memory of Thanatos Card"
+ },
+ "card:thief_bug_card": {
+  "en": "Thief Bug Card",
+  "pt": "Carta Besouro-Ladrão",
+  "es": "Thief Bug Card",
+  "zh": "Thief Bug Card"
+ },
+ "card:vitata_card": {
+  "en": "Vitata Card",
+  "pt": "Carta Vitata",
+  "es": "Vitata Card",
+  "zh": "Vitata Card"
+ },
+ "dish:hwergelmir_tonic": {
+  "en": "Hwergelmir's Tonic",
+  "pt": "Tônico de Hwergelmir",
+  "es": "Hwergelmir's Tonic",
+  "zh": "Hwergelmir's Tonic"
+ },
+ "dish:immortal_stew": {
+  "en": "Immortal Stew",
+  "pt": "Cozido Imortal",
+  "es": "Immortal Stew",
+  "zh": "Immortal Stew"
+ },
+ "dish:lucky_soup": {
+  "en": "Lucky Soup",
+  "pt": "Sopa da Sorte",
+  "es": "Lucky Soup",
+  "zh": "Lucky Soup"
+ },
+ "dish:lutie_pancake": {
+  "en": "Lutie Lady's Pancake",
+  "pt": "Panqueca de Lutie",
+  "es": "Lutie Lady's Pancake",
+  "zh": "Lutie Lady's Pancake"
+ },
+ "dish:mastela_wine": {
+  "en": "Mastela Fruit Wine",
+  "pt": "Vinho de Mastela",
+  "es": "Mastela Fruit Wine",
+  "zh": "Mastela Fruit Wine"
+ },
+ "item:angel_kiss": {
+  "en": "Angel's Kiss",
+  "pt": "Beijo do Anjo",
+  "es": "Angel's Kiss",
+  "zh": "Angel's Kiss"
+ },
+ "item:diabolus_ring": {
+  "en": "Diabolus Ring",
+  "pt": "Anel de Diabolus",
+  "es": "Diabolus Ring",
+  "zh": "Diabolus Ring"
+ },
+ "item:glove": {
+  "en": "Glove",
+  "pt": "Luva",
+  "es": "Glove",
+  "zh": "Glove"
+ },
+ "item:guard": {
+  "en": "Guard",
+  "pt": "Bloqueio",
+  "es": "Guard",
+  "zh": "Guard"
+ },
+ "item:morning_star": {
+  "en": "Morning Star",
+  "pt": "Maça de Guerra",
+  "es": "Morning Star",
+  "zh": "Morning Star"
+ },
+ "item:odin_blessing": {
+  "en": "Odin's Blessing",
+  "pt": "Bênção de Odin",
+  "es": "Odin's Blessing",
+  "zh": "Odin's Blessing"
+ },
+ "item:odin_boots": {
+  "en": "Boots of Odin",
+  "pt": "Botas de Odin",
+  "es": "Boots of Odin",
+  "zh": "Boots of Odin"
+ },
+ "item:odin_mantle": {
+  "en": "Odin's Mantle",
+  "pt": "Manto de Odin",
+  "es": "Odin's Mantle",
+  "zh": "Odin's Mantle"
+ },
+ "item:odin_mask": {
+  "en": "Odin Mask",
+  "pt": "Máscara de Odin",
+  "es": "Odin Mask",
+  "zh": "Odin Mask"
+ },
+ "item:soul_quadrille": {
+  "en": "Soul of Quadrille",
+  "pt": "Alma de Quatrilho",
+  "es": "Alma de Quadrille",
+  "zh": "Quadrille之魂"
+ },
+ "item:sunglasses": {
+  "en": "Sunglasses",
+  "pt": "Óculos Escuros",
+  "es": "Sunglasses",
+  "zh": "Sunglasses"
+ },
+ "item:sword_wings": {
+  "en": "Sword Wings",
+  "pt": "Asas de Espada",
+  "es": "Sword Wings",
+  "zh": "Sword Wings"
+ },
+ "pact:grace": {
+  "en": "Pact of Grace",
+  "pt": "Pacto da Graça",
+  "es": "Pacto de la Gracia",
+  "zh": "恩典契約"
+ },
+ "pact:overload": {
+  "en": "Pact of Overload",
+  "pt": "Pacto da Sobrecarga",
+  "es": "Pacto de Sobrecarga",
+  "zh": "超載契約"
+ },
+ "pact:vengeance": {
+  "en": "Pact of Vengeance",
+  "pt": "Pacto da Vingança",
+  "es": "Pacto de Venganza",
+  "zh": "復仇契約"
+ },
+ "pet:fallen_bishop": {
+  "en": "Fallen Bishop",
+  "pt": "Bispo Decadente",
+  "es": "Fallen Bishop",
+  "zh": "Fallen Bishop"
+ },
+ "skill:blessing": {
+  "en": "Blessing",
+  "pt": "Bênção",
+  "es": "Blessing",
+  "zh": "Blessing"
+ },
+ "skill:divine_judgment": {
+  "en": "Judgment of Asgard",
+  "pt": "Judgment of Asgard",
+  "es": "Judgment of Asgard",
+  "zh": "Judgment of Asgard"
+ },
+ "skill:heal": {
+  "en": "Heal",
+  "pt": "Curar",
+  "es": "Heal",
+  "zh": "Heal"
+ },
+ "skill:increase_agi": {
+  "en": "Increase AGI",
+  "pt": "Aumentar Agilidade",
+  "es": "Increase AGI",
+  "zh": "Increase AGI"
+ },
+ "skill:iron_hand": {
+  "en": "Iron Fists",
+  "pt": "Punhos de Ferro",
+  "es": "Iron Fists",
+  "zh": "Iron Fists"
+ },
+ "skill:meltdown": {
+  "en": "Meltdown",
+  "pt": "Golpe Estilhaçante",
+  "es": "Meltdown",
+  "zh": "Meltdown"
+ },
+ "skill:signum_crucis_x": {
+  "en": "Signum Crucis EX",
+  "pt": "Signum Crucis EX",
+  "es": "Signum Crucis EX",
+  "zh": "Signum Crucis EX"
+ },
+ "skill:steel_body": {
+  "en": "Steel Body",
+  "pt": "Corpo Fechado",
+  "es": "Steel Body",
+  "zh": "Steel Body"
+ }
+}

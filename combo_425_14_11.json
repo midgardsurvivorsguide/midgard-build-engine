@@ -1,0 +1,211 @@
+{
+ "gear": {
+  "weapon": [
+   "berserk_knuckle",
+   [
+    "argiope_card",
+    "argiope_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "head": [
+   "apple_of_archer",
+   [
+    "agav_card",
+    "agav_card",
+    "agav_card",
+    "agav_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "mid": [
+   "sunglasses",
+   [
+    "agav_card",
+    "agav_card",
+    "agav_card",
+    "agav_card"
+   ],
+   "serrated",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "low": [
+   "fish_in_mouth",
+   [],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "armor": [
+   "odin_blessing",
+   [
+    "angeling_card",
+    "angeling_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "garment": [
+   "pauldron",
+   [
+    "beelzebub_card",
+    "beelzebub_card",
+    "nine_tail_card",
+    "nine_tail_card"
+   ],
+   "hunter",
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "shoes": [
+   "odin_boots",
+   [
+    "eddga_card",
+    "eddga_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "acc1": [
+   "glacial_heart",
+   [
+    "vitata_card",
+    "vitata_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "acc2": [
+   "diabolus_ring",
+   [
+    "vitata_card",
+    "vitata_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ],
+  "wings": [
+   "sword_wings",
+   [
+    "beelzebub_card",
+    "beelzebub_card"
+   ],
+   null,
+   [
+    "stats",
+    "stats",
+    "stats"
+   ]
+  ]
+ },
+ "soul": "soul_bradium_shield",
+ "album": [
+  "argiope_card",
+  "agav_card",
+  "vanberk_card",
+  "skel_soldier_card"
+ ],
+ "pet": [
+  "knight_of_windstorm"
+ ],
+ "dishes": [
+  "steamed_tongue",
+  "desert_scorpions",
+  "mastela_wine"
+ ],
+ "pacts": [
+  "agony",
+  "grace",
+  "affinity"
+ ],
+ "lv": {
+  "chain": 10,
+  "finish": 70,
+  "iron": 5,
+  "spirits": 5,
+  "signum": 140,
+  "blessing": 135,
+  "agi_up": 60,
+  "ce": 10,
+  "triple": 5
+ },
+ "run": {
+  "str": 295,
+  "agi": 75,
+  "vit": 53,
+  "int": 0,
+  "dex": 305,
+  "luk": 95
+ },
+ "detail": {
+  "dps": 3.1363993677726694e+18,
+  "basic_share": 0.278,
+  "swings": 12.5,
+  "flow": 276.148,
+  "S": 51.145,
+  "W": 483.259,
+  "count": 3,
+  "chain": 9.0,
+  "fin": 72.0,
+  "ch": 2.2,
+  "fury": 2.0,
+  "B": 7.925,
+  "atk": 3748.584,
+  "basic_mult": 37.003,
+  "dmg_mult": 1737.455,
+  "crit": 6.374,
+  "crit_dmg": 13.89,
+  "critf": 19.532,
+  "frail": 193.839,
+  "situ": 1444.698,
+  "blow_el": 3.635,
+  "fu": 0.985,
+  "aspd": 19.543,
+  "eff": {
+   "str": 493,
+   "agi": 162,
+   "vit": 118,
+   "int": 9,
+   "dex": 574,
+   "luk": 183
+  },
+  "bp": 2.85,
+  "emperiums": 110.167
+ }
+}

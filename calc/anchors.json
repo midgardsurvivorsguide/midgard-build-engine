@@ -1,0 +1,9 @@
+{
+ "_doc": "Números que o jogo escreve direto no código (sem const). Cada um é lido por regex no .gd de cada versão; o primeiro grupo é o valor. Se a regex não casar numa versão nova, extract.py marca MISSING e o diff avisa: é sinal de que a fórmula mudou.",
+ "CRIT_BASE":        {"file": "core/player.gd", "re": "crit = ([0-9.]+) \\+ GameData\\.LUK_CRIT"},
+ "CRIT_DMG_BASE":    {"file": "core/player.gd", "re": "crit_dmg = ([0-9.]+) \\+ mods\\.get\\(\"crit_dmg\""},
+ "ASPD_CEIL":        {"file": "core/player.gd", "re": "var wd: = ([0-9.]+) - base"},
+ "ASPD_DELAY_K":     {"file": "core/player.gd", "re": "\\(200\\.0 - aspd\\(\\)\\) \\* ([0-9.]+)\\)"},
+ "KEEP_KNEE":        {"file": "core/player.gd", "re": "return 1\\.0 - cut if cut <= ([0-9.]+) else"},
+ "KEEP_SLOPE":       {"file": "core/player.gd", "re": "else 0\\.2 /\\(1\\.0 \\+ ([0-9.]+) \\*\\(cut - 0\\.8\\)\\)"}
+}

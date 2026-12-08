@@ -1,0 +1,386 @@
+{
+ "emperiums": 126.07421063353884,
+ "state": {
+  "v": 1,
+  "cls": "stalker",
+  "name": "Ifrit Mask Stalker",
+  "reborn": true,
+  "towerTop": 100,
+  "gear": {
+   "weapon": {
+    "id": "ginnungagap",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "skel_soldier_card",
+     "skel_soldier_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "boss",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "shield": {
+    "id": "mirror_shield",
+    "refine": 10,
+    "slots": 3,
+    "extra": 1,
+    "grade": 5,
+    "cards": [
+     "golden_bug_card",
+     "maya_card",
+     "maya_card",
+     "maya_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "boss",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "head": {
+    "id": "apple_of_archer",
+    "refine": 10,
+    "slots": 3,
+    "extra": 1,
+    "grade": 5,
+    "cards": [
+     "agav_card",
+     "agav_card",
+     "agav_card",
+     "agav_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "mid": {
+    "id": "sunglasses",
+    "refine": 10,
+    "slots": 3,
+    "extra": 1,
+    "grade": 0,
+    "cards": [
+     "agav_card",
+     "agav_card",
+     "agav_card",
+     "agav_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "low": {
+    "id": "fish_in_mouth",
+    "refine": 10,
+    "slots": 3,
+    "extra": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "armor": {
+    "id": "diabolus_armor",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "cookie_xmas_card",
+     "cookie_xmas_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "garment": {
+    "id": "diabolus_manteau",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "nine_tail_card",
+     "nine_tail_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "shoes": {
+    "id": "tiger_footskin",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "high_orc_card",
+     "moonlight_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc1": {
+    "id": "diabolus_ring",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc2": {
+    "id": "diabolus_ring",
+    "refine": 10,
+    "slots": 0,
+    "extra": 2,
+    "grade": 5,
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "wings": {
+    "id": "hel_wings",
+    "refine": 10,
+    "slots": 0,
+    "extra": 1,
+    "grade": 0,
+    "cards": [
+     "turtle_general_card",
+     "lord_of_death_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "soul": {
+    "id": "soul_sleipnir",
+    "refine": 0,
+    "slots": 0,
+    "extra": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": null,
+    "pot": []
+   }
+  },
+  "pacts": [
+   "vengeance",
+   "grace",
+   "agony"
+  ],
+  "dishes": [
+   "mastela_wine",
+   "desert_scorpions",
+   "lucky_soup"
+  ],
+  "chef": 3,
+  "pet": "fallen_bishop",
+  "album": [
+   "skel_soldier_card",
+   "argiope_card",
+   "vanberk_card",
+   "agav_card"
+  ],
+  "albumLv": 3,
+  "plag": [
+   "signum_crucis",
+   "meltdown",
+   "weapon_perfection",
+   "venom_splasher"
+  ],
+  "prio": [],
+  "banish": [],
+  "favs": [],
+  "holy": 20,
+  "fill": true,
+  "lv": 630,
+  "base": {
+   "str": 2,
+   "agi": 2,
+   "vit": 3,
+   "int": 4,
+   "dex": 2,
+   "luk": 26
+  },
+  "run": {
+   "str": 155,
+   "agi": 20,
+   "vit": 0,
+   "int": 0,
+   "dex": 406,
+   "luk": 126
+  },
+  "skl": {
+   "full_strip": 6,
+   "gangster_paradise": 2,
+   "intimidate": 150,
+   "back_stab": 150,
+   "envenom": 5,
+   "vultures_eye": 3,
+   "signum_crucis": 150,
+   "meltdown": 150,
+   "weapon_perfection": 139,
+   "venom_splasher": 55
+  },
+  "acct": {
+   "marks": 17,
+   "boons": 12,
+   "gods": {
+    "freyja": 6,
+    "emperium": 6,
+    "niflheim": 3,
+    "odin": 5,
+    "loki": 5,
+    "thor": 2,
+    "yggdrasil": 1,
+    "valkyrie": 2
+   },
+   "upFull": true,
+   "stew": 40000
+  }
+ }
+}

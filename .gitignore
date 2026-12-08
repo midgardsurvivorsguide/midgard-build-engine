@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+game_src/
+records/
+*.sav
+.env
+.dev.vars
+share-worker/ADMIN_KEY.txt
+share-worker/.ipsalt.tmp
+share-worker/.wrangler/
+calc/versions/*/functions.json
+calc/versions/*/PATCH_DIFF.md

@@ -1,0 +1,14 @@
+name = "msg-builds"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "BUILDS"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "msg-public"
+database_id = "YOUR_D1_DATABASE_ID"
+
+# secrets (npx wrangler@4 secret put NAME): ADMIN_KEY, IP_SALT, TURNSTILE_SECRET

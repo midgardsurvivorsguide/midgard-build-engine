@@ -1,0 +1,162 @@
+{
+ "400": {
+  "detail": {
+   "dps": 1.7912053313010694e+16,
+   "hit": 2992989827783.788,
+   "shots": 299.2,
+   "casts_s": 20.002,
+   "cd": 0.107,
+   "dc": 1.147,
+   "eff": {
+    "str": 716,
+    "agi": 11,
+    "vit": 67,
+    "int": 701,
+    "dex": 444,
+    "luk": 368
+   },
+   "crit": 1,
+   "crit_dmg": 24.134,
+   "critf": 33.938,
+   "kind": 318.545,
+   "dmg_mult": 96.932,
+   "frail": 47.469,
+   "arrow": 4.862,
+   "situ": 1439.655,
+   "aura": 357.0,
+   "count": 16,
+   "shadows": 21,
+   "haste_raw": 16.921,
+   "dmg_pool": 11.281,
+   "vs_boss": 2.01,
+   "vs_mvp": 0.26,
+   "skill_dmg": 2.94,
+   "all_pct": 2.711
+  },
+  "lv": {
+   "shuriken": 146,
+   "aura": 146,
+   "training": 150,
+   "mastery": 5,
+   "plag": 150,
+   "lhm": 265
+  },
+  "run": {
+   "vit": 17,
+   "str": 0,
+   "luk": 135,
+   "dex": 210,
+   "agi": 0
+  },
+  "pet": "knight_of_windstorm",
+  "pot": {
+   "stats": 30,
+   "stats@off": 2,
+   "double@off": 1
+  },
+  "cards": {
+   "weapon:thanatos": 4,
+   "offhand:vanberk": 2,
+   "offhand:thanatos": 2,
+   "head:katrinn": 8,
+   "armor:angeling": 4,
+   "garment:necromancer": 4,
+   "shoes:eddga": 4,
+   "acc:orc_shaman": 4,
+   "mvp:satan_morroc": 2,
+   "album:katrinn": 3
+  }
+ },
+ "650": {
+  "detail": {
+   "dps": 2.776344585771539e+17,
+   "hit": 35811994778512.43,
+   "shots": 299.2,
+   "casts_s": 25.911,
+   "cd": 0.101,
+   "dc": 1.623,
+   "eff": {
+    "str": 845,
+    "agi": 13,
+    "vit": 79,
+    "int": 827,
+    "dex": 742,
+    "luk": 634
+   },
+   "crit": 1,
+   "crit_dmg": 40.415,
+   "critf": 56.833,
+   "kind": 375.728,
+   "dmg_mult": 232.475,
+   "frail": 76.777,
+   "arrow": 4.862,
+   "situ": 3636.294,
+   "aura": 357.0,
+   "count": 16,
+   "shadows": 21,
+   "haste_raw": 27.409,
+   "dmg_pool": 19.186,
+   "vs_boss": 3.738,
+   "vs_mvp": 0.26,
+   "skill_dmg": 2.94,
+   "all_pct": 3.378
+  },
+  "lv": {
+   "shuriken": 146,
+   "aura": 146,
+   "training": 150,
+   "mastery": 5,
+   "plag": 150,
+   "lhm": 825
+  },
+  "run": {
+   "vit": 17,
+   "str": 0,
+   "luk": 225,
+   "dex": 310,
+   "agi": 0
+  },
+  "pet": "knight_of_windstorm",
+  "pot": {
+   "stats": 30,
+   "stats@off": 2,
+   "double@off": 1
+  },
+  "cards": {
+   "weapon:vanberk": 3,
+   "weapon:thanatos": 1,
+   "offhand:thanatos": 2,
+   "offhand:vanberk": 2,
+   "head:katrinn": 8,
+   "armor:angeling": 4,
+   "garment:necromancer": 4,
+   "shoes:eddga": 4,
+   "acc:orc_shaman": 4,
+   "mvp:satan_morroc": 2,
+   "album:katrinn": 3
+  }
+ },
+ "rel": {
+  "mid Eye Patch": 0.929,
+  "mid Ifrit Eye (Legendary)": 0.954,
+  "low Mustache": 0.935,
+  "low Angel's Kiss": 0.926,
+  "acc Critical Ring": 0.738,
+  "acc Earring 3+1": 0.741,
+  "weapon Huuma Giant Wheel": 0.165,
+  "traits Echo": 1.047,
+  "pacts obsession + affinity + grace": 0.992,
+  "pacts obsession + grace + devotion": 0.886,
+  "pacts affinity + grace + rupture": 0.793,
+  "pacts grace + devotion + vengeance": 0.709,
+  "Plagiarism Weapon Perfection": 0.131,
+  "Osiris Ankh instead of Glacial Heart (no freeze mark)": 0.343,
+  "one count card less": 0.912,
+  "2nd attack skill (Throw Huuma EX)": 0.958,
+  "no Nakurusa Wind element": 0.8,
+  "10 Hel marks instead of 15": 0.681,
+  "20 Hel marks instead of 15": 1.469,
+  "30 Hel marks instead of 15": 3.172
+ },
+ "ratio_old": 38.45154016665517
+}

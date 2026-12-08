@@ -1,0 +1,706 @@
+{
+ "code": "RY8F516F",
+ "ver": "0.2.13",
+ "run": {
+  "danger": 30,
+  "danger_name": "Hell 15",
+  "death": "",
+  "endless": false,
+  "fell": false,
+  "festival": false,
+  "frenzy": true,
+  "hard": true,
+  "hel": false,
+  "kills": 10928,
+  "mvps": 3,
+  "oath": 23,
+  "party": 1,
+  "route": "dark",
+  "stage": "orc_dun",
+  "stage_name": "Orc Dungeon",
+  "time": 520,
+  "tower": 0,
+  "victory": true,
+  "x2_s": 520,
+  "zeny": 9494448
+ },
+ "hero": {
+  "class": "merchant",
+  "class_name": "Merchant",
+  "job": "whitesmith",
+  "level": 255,
+  "title": "Whitesmith",
+  "reborn": true
+ },
+ "auto": {
+  "custom": true,
+  "favs": [
+   {
+    "icon": "skill_icons/mammonite",
+    "name": "Mammonite"
+   }
+  ],
+  "fill": true,
+  "gone": [
+   {
+    "icon": "",
+    "name": "Agility"
+   },
+   {
+    "icon": "",
+    "name": "Intelligence"
+   },
+   {
+    "icon": "skill_icons/cart_revolution",
+    "name": "Cart Revolution"
+   },
+   {
+    "icon": "skill_icons/loud_exclamation",
+    "name": "Loud Exclamation"
+   },
+   {
+    "icon": "skill_icons/pushcart",
+    "name": "Pushcart"
+   },
+   {
+    "icon": "skill_icons/cart_cannon",
+    "name": "Cart Cannon"
+   },
+   {
+    "icon": "skill_icons/cart_termination",
+    "name": "Cart Termination"
+   },
+   {
+    "icon": "skill_icons/first_aid",
+    "name": "First Aid"
+   },
+   {
+    "icon": "skill_icons/hammer_fall",
+    "name": "Hammer Fall"
+   },
+   {
+    "icon": "skill_icons/axe_tornado",
+    "name": "Axe Tornado"
+   },
+   {
+    "icon": "",
+    "name": "Luck"
+   },
+   {
+    "icon": "skill_icons/oridecon_research",
+    "name": "Oridecon Research"
+   },
+   {
+    "icon": "",
+    "name": "Vitality"
+   },
+   {
+    "icon": "skill_icons/weapon_perfection",
+    "name": "Weapon Perfection"
+   },
+   {
+    "icon": "skill_icons/weaponry_research",
+    "name": "Weaponry Research"
+   },
+   {
+    "icon": "skill_icons/skin_tempering",
+    "name": "Skin Tempering"
+   }
+  ],
+  "rows": [
+   {
+    "ban": true,
+    "fav": true,
+    "icon": "skill_icons/mammonite",
+    "id": "mammonite",
+    "lim": 200,
+    "name": "Mammonite",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/discount",
+    "id": "discount",
+    "lim": 150,
+    "name": "Discount",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "",
+    "id": "luk",
+    "lim": 20,
+    "name": "Luck",
+    "out": true,
+    "stat": true
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/adrenaline_rush",
+    "id": "adrenaline_rush",
+    "lim": 100,
+    "name": "Adrenaline Rush",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/over_thrust",
+    "id": "over_thrust",
+    "lim": 150,
+    "name": "Over Thrust",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/weaponry_research",
+    "id": "weaponry_research",
+    "lim": 10,
+    "name": "Weaponry Research",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/weapon_perfection",
+    "id": "weapon_perfection",
+    "lim": 10,
+    "name": "Weapon Perfection",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/skin_tempering",
+    "id": "skin_tempering",
+    "lim": 10,
+    "name": "Skin Tempering",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/meltdown",
+    "id": "meltdown",
+    "lim": 150,
+    "name": "Meltdown",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/signum_crucis",
+    "id": "signum_crucis",
+    "lim": 150,
+    "name": "Signum Crucis",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "str",
+    "lim": 0,
+    "name": "Strength",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "dex",
+    "lim": 0,
+    "name": "Dexterity",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "",
+    "id": "vit",
+    "lim": 15,
+    "name": "Vitality",
+    "out": true,
+    "stat": true
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/oridecon_research",
+    "id": "oridecon_research",
+    "lim": 5,
+    "name": "Oridecon Research",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "agi",
+    "lim": 0,
+    "name": "Agility",
+    "out": true,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "int",
+    "lim": 1,
+    "name": "Intelligence",
+    "out": true,
+    "stat": true
+   }
+  ]
+ },
+ "start": {
+  "weapon": 8,
+  "shield": 7,
+  "head": 7,
+  "armor": 7,
+  "garment": 7,
+  "shoes": 7,
+  "acc1": 7,
+  "acc2": 7,
+  "soul": 0
+ },
+ "stats": [
+  [
+   "str",
+   83
+  ],
+  [
+   "agi",
+   17
+  ],
+  [
+   "vit",
+   26
+  ],
+  [
+   "int",
+   17
+  ],
+  [
+   "dex",
+   88
+  ],
+  [
+   "luk",
+   41
+  ]
+ ],
+ "skills": [
+  [
+   "signum_crucis",
+   33
+  ],
+  [
+   "discount",
+   42
+  ],
+  [
+   "mammonite_x",
+   173
+  ],
+  [
+   "oridecon_research",
+   6
+  ],
+  [
+   "adrenaline_rush",
+   42
+  ],
+  [
+   "skin_tempering",
+   10
+  ],
+  [
+   "weaponry_research",
+   12
+  ],
+  [
+   "meltdown",
+   69
+  ],
+  [
+   "weapon_perfection",
+   10
+  ],
+  [
+   "over_thrust_x",
+   69
+  ]
+ ],
+ "dmg": [
+  [
+   "Mammonite EX",
+   "skill_icons/mammonite",
+   32248161546223.1,
+   7741986445938.78
+  ],
+  [
+   "Status Combo",
+   "skill_icons/status_combo",
+   29211251785828.4,
+   20129725994060.7
+  ],
+  [
+   "Mammonite EX (auto)",
+   "skill_icons/mammonite",
+   26907683918519.4,
+   10674507336637.2
+  ],
+  [
+   "Meteor Storm burn",
+   "skill_icons/meteor_storm",
+   71217801837.3137,
+   895733765.218732
+  ],
+  [
+   "Meteor Storm (auto)",
+   "skill_icons/meteor_storm",
+   69726080220.3841,
+   8028774067.94469
+  ],
+  [
+   "Storm Gust (auto)",
+   "skill_icons/storm_gust",
+   41489605503.3094,
+   4255397706.15158
+  ],
+  [
+   "Fire Wall burn",
+   "skill_icons/fire_wall",
+   37580976744.3652,
+   2546985511.98494
+  ],
+  [
+   "Earth Spike (auto)",
+   "skill_icons/earth_spike",
+   26687649485.4155,
+   18357586222.5895
+  ],
+  [
+   "Basic attack",
+   "item_icons/tomahawk",
+   24576482936.8379,
+   16557883330.6227
+  ],
+  [
+   "Fire Wall (auto)",
+   "skill_icons/fire_wall",
+   24010844149.9611,
+   5647026353.12313
+  ],
+  [
+   "Bleeding",
+   "skill_icons/sonic_blow",
+   18998206579.5074,
+   5314845622.43679
+  ],
+  [
+   "Cold Bolt (auto)",
+   "skill_icons/cold_bolt",
+   9161983431.06234,
+   7374800962.82745
+  ],
+  [
+   "Burn",
+   "skill_icons/fire_bolt",
+   7528943187.80621,
+   711068118.908913
+  ],
+  [
+   "Jupitel Thunder (auto)",
+   "skill_icons/jupitel_thunder",
+   5225093350.69398,
+   3821056058.29653
+  ],
+  [
+   "Frost Diver (auto)",
+   "skill_icons/frost_diver",
+   2620658293.64426,
+   1547421533.58565
+  ],
+  [
+   "Meteor Storm (auto, when hit)",
+   "skill_icons/meteor_storm",
+   630514080.434299,
+   884693.073336768
+  ],
+  [
+   "Power of Level 99",
+   "skill_icons/assumptio",
+   479481427.738883,
+   479481427.738883
+  ],
+  [
+   "Poison",
+   "skill_icons/envenom",
+   282040925.457382,
+   241738517.477089
+  ],
+  [
+   "Blast Forge",
+   "skill_icons/forge_blast",
+   44799765.8427553,
+   0.0
+  ],
+  [
+   "Yggdrasil Leaf",
+   "item_icons/yggdrasil_leaf",
+   13775924.0043475,
+   0.0
+  ],
+  [
+   "Mammonite",
+   "skill_icons/mammonite",
+   2248244.96020728,
+   0.0
+  ]
+ ],
+ "state": {
+  "lv": 255,
+  "base": {
+   "str": 4,
+   "agi": 2,
+   "vit": 3,
+   "int": 2,
+   "dex": 3,
+   "luk": 26
+  },
+  "run": {
+   "str": 79,
+   "agi": 15,
+   "vit": 23,
+   "int": 15,
+   "dex": 85,
+   "luk": 15
+  },
+  "skl": {
+   "signum_crucis": 33,
+   "discount": 42,
+   "mammonite": 177,
+   "oridecon_research": 6,
+   "adrenaline_rush": 42,
+   "skin_tempering": 10,
+   "weaponry_research": 12,
+   "meltdown": 69,
+   "weapon_perfection": 10,
+   "over_thrust": 73
+  },
+  "acct": {
+   "marks": 3,
+   "boons": 1,
+   "gods": {
+    "odin": 3,
+    "loki": 1,
+    "niflheim": 1,
+    "valkyrie": 1,
+    "baldur": 2
+   },
+   "upFull": true,
+   "stew": 0,
+   "hp": 40297,
+   "ups": {}
+  },
+  "v": 1,
+  "cls": "whitesmith",
+  "name": "Furingotica · Whitesmith",
+  "reborn": true,
+  "towerTop": 100,
+  "gear": {
+   "weapon": {
+    "id": "tomahawk",
+    "cards": [
+     "rideword_card",
+     "venatu_card",
+     "freezer_card",
+     "salamander_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "shield": {
+    "id": "shield",
+    "cards": [
+     "clock_card",
+     "clock_card",
+     "clock_card",
+     "clock_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "head": {
+    "id": "goggles",
+    "cards": [
+     "spore_card",
+     "spore_card",
+     "spore_card",
+     "furious_snowier_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "armor": {
+    "id": "saints_robe",
+    "cards": [
+     "cookie_xmas_card",
+     "cookie_xmas_card",
+     "cookie_xmas_card",
+     "cookie_xmas_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "garment": {
+    "id": "heavenly_maiden_robe",
+    "cards": [
+     "nine_tail_card",
+     "nine_tail_card",
+     "nine_tail_card",
+     "nine_tail_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "shoes": {
+    "id": "crystal_pumps",
+    "cards": [
+     "high_orc_card",
+     "high_orc_card",
+     "hodremlin_card",
+     "eddga_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "acc1": {
+    "id": "earring",
+    "cards": [
+     "orc_baby_card",
+     "orc_baby_card",
+     "orc_baby_card",
+     "orc_baby_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "acc2": {
+    "id": "earring",
+    "cards": [
+     "orc_baby_card",
+     "orc_baby_card",
+     "orc_baby_card",
+     "orc_baby_card"
+    ],
+    "refine": 20,
+    "grade": 0,
+    "trait": "lucky",
+    "pot": [],
+    "extra": 1,
+    "slots": 3
+   },
+   "soul": {
+    "id": "soul_golden_axe",
+    "cards": [],
+    "refine": 0,
+    "grade": 0,
+    "trait": null,
+    "pot": [],
+    "extra": 0,
+    "slots": 0
+   }
+  },
+  "pacts": [
+   "grace",
+   "agony",
+   "devotion"
+  ],
+  "dishes": [
+   "mastela_wine",
+   "immortal_stew",
+   "twin_skewer"
+  ],
+  "chef": 3,
+  "pet": "drainliar",
+  "albumLv": 3,
+  "album": [
+   "ifrit_card",
+   "dark_lord_card",
+   "knight_of_windstorm_card",
+   "beelzebub_card"
+  ],
+  "plag": [
+   "signum_crucis"
+  ],
+  "prio": [],
+  "banish": [],
+  "favs": [],
+  "holy": 20,
+  "fill": true,
+  "noEvo": [
+   "signum_crucis",
+   "discount",
+   "oridecon_research",
+   "adrenaline_rush",
+   "skin_tempering",
+   "weaponry_research",
+   "meltdown",
+   "weapon_perfection"
+  ],
+  "sim": {
+   "target": "emperium",
+   "path": "dark",
+   "minutes": 40,
+   "acct": true
+  }
+ }
+}

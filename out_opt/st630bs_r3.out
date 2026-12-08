@@ -1,0 +1,7 @@
+23:18:47   133.181  evals     1  start (stalker, Lv 630, budget 2218)
+23:18:47   133.181  evals     1  == round 1
+23:30:17   133.181  evals   804  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'vitata_card', 'nine_tail_card', 'marse_card', 'cramp_card', 'seyren_card', 'ygnizem_card']...
+23:47:35   133.181  evals  2163  == round 2
+23:48:24   133.181  evals  2227  == round 3
+23:48:25   133.181  evals  2227  card pool: ['vanberk_card', 'skel_soldier_card', 'argiope_card', 'agav_card', 'vitata_card', 'nine_tail_card', 'marse_card', 'cramp_card', 'seyren_card', 'ygnizem_card']...
+23:48:26   133.181  evals  2227  saved out_opt/st630bs_r3.json

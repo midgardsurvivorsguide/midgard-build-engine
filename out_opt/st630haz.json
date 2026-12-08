@@ -1,0 +1,376 @@
+{
+ "emperiums": 121.6829582573289,
+ "state": {
+  "lv": 630,
+  "base": {
+   "str": 3,
+   "agi": 4,
+   "vit": 3,
+   "int": 2,
+   "dex": 26,
+   "luk": 2
+  },
+  "run": {
+   "str": 67,
+   "agi": 91,
+   "vit": 67,
+   "int": 67,
+   "dex": 438,
+   "luk": 201
+  },
+  "skl": {
+   "signum_crucis": 158,
+   "double_attack": 10,
+   "vultures_eye": 22,
+   "adrenaline_rush": 52,
+   "weapon_perfection": 58,
+   "meltdown": 152,
+   "gangster_paradise": 10,
+   "intimidate": 54,
+   "snatcher": 21,
+   "reject_sword": 5,
+   "double_strafe": 259,
+   "full_strip": 49
+  },
+  "acct": {
+   "marks": 16,
+   "boons": 12,
+   "gods": {
+    "odin": 7,
+    "freyja": 5,
+    "thor": 6,
+    "loki": 6,
+    "niflheim": 2,
+    "emperium": 3,
+    "yggdrasil": 2,
+    "baldur": 6,
+    "hel": 7
+   },
+   "upFull": true,
+   "stew": 82341,
+   "bank": 0,
+   "bash_kills": 0,
+   "hp": 0,
+   "ups": {}
+  },
+  "v": 1,
+  "cls": "stalker",
+  "name": "H a z · Desordeiro",
+  "reborn": true,
+  "towerTop": 100,
+  "gear": {
+   "head": {
+    "id": "odin_mask",
+    "slots": 0,
+    "refine": 10,
+    "grade": 5,
+    "cards": [
+     "spore_card",
+     "spore_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "mid": {
+    "id": "elven_ears",
+    "slots": 3,
+    "refine": 0,
+    "grade": 0,
+    "cards": [
+     "spore_card",
+     "spore_card",
+     "spore_card",
+     "katrinn_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "low": {
+    "id": "pipe",
+    "slots": 3,
+    "refine": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "armor": {
+    "id": "odin_blessing",
+    "slots": 0,
+    "refine": 10,
+    "grade": 5,
+    "cards": [
+     "cookie_xmas_card",
+     "cookie_xmas_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "weapon": {
+    "id": "roguemaster_bow",
+    "slots": 0,
+    "refine": 10,
+    "grade": 5,
+    "cards": [
+     "lord_of_death_card",
+     "randgris_fallen_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "garment": {
+    "id": "diabolus_manteau",
+    "slots": 0,
+    "refine": 10,
+    "grade": 5,
+    "cards": [
+     "nine_tail_card",
+     "nine_tail_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "shoes": {
+    "id": "crystal_pumps",
+    "slots": 3,
+    "refine": 10,
+    "grade": 5,
+    "cards": [
+     "eddga_card",
+     "eddga_card",
+     "eddga_card",
+     "moonlight_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc1": {
+    "id": "rosary",
+    "slots": 3,
+    "refine": 10,
+    "grade": 5,
+    "cards": [
+     "orc_baby_card",
+     "orc_baby_card",
+     "orc_baby_card",
+     "orc_baby_card"
+    ],
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "acc2": {
+    "id": "diabolus_ring",
+    "slots": 0,
+    "refine": 10,
+    "grade": 5,
+    "cards": [
+     "orc_baby_card",
+     "vitata_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "wings": {
+    "id": "hel_wings",
+    "slots": 0,
+    "refine": 10,
+    "grade": 0,
+    "cards": [
+     "apocalips_card",
+     "randgris_fallen_card"
+    ],
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "basic",
+      "t": 2
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ]
+   },
+   "soul": {
+    "id": "soul_ballista",
+    "slots": 0,
+    "refine": 0,
+    "grade": 0,
+    "cards": [],
+    "trait": null,
+    "pot": []
+   }
+  },
+  "pacts": [
+   "grace",
+   "agony",
+   "devotion"
+  ],
+  "dishes": [
+   "immortal_stew",
+   "mastela_wine",
+   "lucky_soup"
+  ],
+  "chef": 3,
+  "pet": "randgris_fallen",
+  "albumLv": 3,
+  "album": [
+   "argiope_card",
+   "lord_of_death_card",
+   "randgris_fallen_card",
+   "kraken_card"
+  ],
+  "plag": [
+   "meltdown",
+   "adrenaline_rush",
+   "weapon_perfection",
+   "signum_crucis"
+  ],
+  "prio": [],
+  "banish": [],
+  "favs": [
+   "signum_crucis"
+  ],
+  "holy": 20,
+  "fill": true,
+  "gameCode": "Q2S5Q4HJ",
+  "noEvo": [
+   "signum_crucis",
+   "double_attack",
+   "vultures_eye",
+   "adrenaline_rush",
+   "weapon_perfection",
+   "meltdown",
+   "gangster_paradise",
+   "intimidate",
+   "snatcher"
+  ],
+  "sim": {
+   "target": "emperium",
+   "path": "dark",
+   "minutes": 40,
+   "acct": true
+  }
+ }
+}

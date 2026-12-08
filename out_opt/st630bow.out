@@ -1,0 +1,75 @@
+19:35:09   116.608  evals     1  start (stalker, Lv 630, budget 2160)
+19:35:09   116.608  evals     1  == round 1
+19:36:51   117.028  evals    25  points 150: dex -> weapon_perfection
+19:38:30   117.571  evals    48  points 150: dex -> str
+19:42:20   118.000  evals   105  points 50: vit -> dex
+19:44:07   118.539  evals   133  points 50: int -> luk
+19:45:45   118.934  evals   160  points 50: agi -> dex
+19:47:15   119.477  evals   186  points 50: adrenaline_rush -> dex
+19:48:55   119.542  evals   211  points 50: weapon_perfection -> str
+19:50:18   119.594  evals   236  points 50: intimidate -> luk
+19:51:42   119.597  evals   260  points 50: double_strafe -> meltdown
+19:55:31   119.699  evals   318  points 15: snatcher -> dex
+19:57:30   119.896  evals   347  points 15: int -> signum_crucis
+19:59:10   119.962  evals   375  points 15: vit -> intimidate
+20:01:02   120.000  evals   403  points 15: full_strip -> dex
+20:03:06   120.196  evals   431  points 15: full_strip -> double_strafe
+20:04:49   120.328  evals   459  points 15: vultures_eye -> luk
+20:06:31   120.493  evals   486  points 15: agi -> luk
+20:08:20   120.584  evals   513  points 15: agi -> luk
+20:10:25   120.586  evals   540  points 15: signum_crucis -> dex
+20:13:02   120.595  evals   577  skill double_attack -> swap
+20:13:58   122.749  evals   591  skill adrenaline_rush -> swap
+20:17:47   122.761  evals   627  skill reject_sword -> swap
+20:26:30   122.950  evals   739  plag[1] -> poem_of_bragi
+21:26:02   125.765  evals   818  gear weapon -> arbalest
+21:28:21   126.310  evals   842  gear head -> ifrit_mask
+21:29:30   126.311  evals   850  gear mid -> ifrit_eye
+21:30:31   126.526  evals   858  gear low -> fish_in_mouth
+21:33:16   126.704  evals   877  gear armor -> diabolus_robe
+21:37:54   126.783  evals   907  gear shoes -> sleipnir
+21:42:03   127.317  evals   935  gear acc1 -> diabolus_ring
+22:13:36   127.317  evals  1211  card pool: ['randgris_fallen_card', 'lord_of_death_card', 'argiope_card', 'katrinn_card', 'angeling_card', 'vanberk_card', 'moonlight_card', 'beelzebub_card', 'dark_priest_card', 'vitata_card']...
+22:14:45   128.116  evals  1218  cards head all -> ['katrinn_card']
+22:18:17   128.741  evals  1237  cards mid all -> ['katrinn_card']
+22:21:50   129.039  evals  1254  cards armor all -> ['angeling_card']
+22:25:17   129.065  evals  1266  cards shoes all -> ['moonlight_card']
+22:29:28   129.380  evals  1279  cards acc1 all -> ['vitata_card']
+22:40:22   129.553  evals  1318  cards wings all -> ['ifrit_card']
+22:44:24   130.542  evals  1337  cards weapon all -> ['vanberk_card']
+22:47:55   130.592  evals  1355  cards weapon[0] -> ['argiope_card']
+22:51:28   130.640  evals  1373  cards weapon[1] -> ['argiope_card']
+23:03:01   130.851  evals  1432  trait weapon -> hunter
+00:36:48   131.115  evals  1994  pots wings all -> boss
+00:39:32   131.125  evals  2011  pot wings[0] -> stats
+00:42:21   131.131  evals  2028  pot wings[1] -> double
+01:14:14   131.233  evals  2221  album[1] -> katrinn_card
+01:23:24   131.317  evals  2275  album[2] -> beelzebub_card
+01:32:41   131.451  evals  2329  album[3] -> angeling_card
+01:37:23   131.957  evals  2353  pact[0] -> vengeance
+01:42:13   132.291  evals  2377  pact[1] -> grace
+01:46:54   132.910  evals  2401  pact[2] -> agony
+01:49:13   133.082  evals  2412  dish[0] -> twin_skewer
+01:54:08   133.142  evals  2434  dish[2] -> hwergelmir_tonic
+02:05:19   133.325  evals  2486  pet -> fallen_bishop
+02:05:19   133.325  evals  2486  == round 2
+02:10:55   134.799  evals  2511  points 50: dex -> intimidate
+02:16:27   135.603  evals  2535  points 50: luk -> intimidate
+02:22:07   135.978  evals  2559  points 50: meltdown -> intimidate
+02:28:05   136.016  evals  2584  points 50: double_strafe -> luk
+02:39:36   136.084  evals  2636  points 15: luk -> agi
+02:46:12   136.112  evals  2664  points 15: double_strafe -> meltdown
+02:52:10   136.113  evals  2691  points 15: signum_crucis -> double_strafe
+03:03:28   136.148  evals  2747  points 5: full_strip -> weapon_perfection
+03:18:05   136.148  evals  2814  points 1: vit -> full_strip
+03:24:47   136.148  evals  2847  points 1: vit -> full_strip
+03:31:20   136.148  evals  2879  points 1: int -> full_strip
+03:37:58   136.148  evals  2911  points 1: int -> full_strip
+04:01:08   137.570  evals  3024  skill poem_of_bragi -> swap
+04:03:06   137.576  evals  3030  skill add
+04:45:51   137.582  evals  3162  gear weapon -> hunter_bow
+11:30:21   137.596  evals  4132  pots wings all -> boss
+11:42:10   137.597  evals  4149  pot wings[0] -> stats
+13:42:18   137.597  evals  4358  album[1] -> vitata_card
+15:57:56   137.597  evals  4623  == round 3
+16:31:22   137.606  evals  4683  points 15: weapon_perfection -> signum_crucis

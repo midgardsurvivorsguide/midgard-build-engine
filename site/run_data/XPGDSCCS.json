@@ -1,0 +1,860 @@
+{
+ "code": "XPGDSCCS",
+ "ver": "0.2.13",
+ "run": {
+  "danger": 30,
+  "danger_name": "Hell 15",
+  "death": "Piere  ·  Melee hit",
+  "endless": true,
+  "fell": true,
+  "festival": false,
+  "frenzy": true,
+  "hard": true,
+  "hel": false,
+  "kills": 115735,
+  "mvps": 29,
+  "oath": 40,
+  "party": 1,
+  "route": "dark",
+  "stage": "anthell",
+  "stage_name": "Ant Hell",
+  "time": 2400,
+  "tower": 0,
+  "victory": true,
+  "x2_s": 2400,
+  "zeny": 105790314
+ },
+ "hero": {
+  "class": "doram",
+  "class_name": "Summoner",
+  "job": "spirit_handler",
+  "level": 535,
+  "title": "Spirit Handler",
+  "reborn": false
+ },
+ "auto": {
+  "custom": true,
+  "favs": [
+   {
+    "icon": "skill_icons/spirit_of_life",
+    "name": "Spirit of Life"
+   },
+   {
+    "icon": "skill_icons/scar_of_tarou",
+    "name": "Scar of Tarou"
+   }
+  ],
+  "fill": true,
+  "gone": [
+   {
+    "icon": "skill_icons/silvervine_stem_spear",
+    "name": "Silvervine Stem Spear"
+   },
+   {
+    "icon": "skill_icons/catnip_meteor",
+    "name": "Catnip Meteor"
+   },
+   {
+    "icon": "skill_icons/silvervine_root_twist",
+    "name": "Silvervine Root Twist"
+   },
+   {
+    "icon": "skill_icons/power_of_sea",
+    "name": "Power of Sea"
+   },
+   {
+    "icon": "skill_icons/tuna_belly",
+    "name": "Tuna Belly"
+   },
+   {
+    "icon": "skill_icons/lunatic_carrot_beat",
+    "name": "Lunatic Carrot Beat"
+   },
+   {
+    "icon": "",
+    "name": "Strength"
+   },
+   {
+    "icon": "skill_icons/arclouse_dash",
+    "name": "Arclouse Dash EX"
+   },
+   {
+    "icon": "skill_icons/spirit_of_life",
+    "name": "Spirit of Life"
+   },
+   {
+    "icon": "skill_icons/power_of_life",
+    "name": "Power of Life"
+   },
+   {
+    "icon": "",
+    "name": "Vitality"
+   },
+   {
+    "icon": "skill_icons/bunch_of_shrimp",
+    "name": "Bunch of Shrimp EX"
+   },
+   {
+    "icon": "skill_icons/power_of_land",
+    "name": "Power of Land"
+   },
+   {
+    "icon": "skill_icons/tuna_party",
+    "name": "Tuna Party EX"
+   },
+   {
+    "icon": "skill_icons/tuna_party",
+    "name": "Tuna Party"
+   }
+  ],
+  "rows": [
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "luk",
+    "lim": 22,
+    "name": "Luck",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": true,
+    "icon": "skill_icons/scar_of_tarou",
+    "id": "scar_of_tarou",
+    "lim": 200,
+    "name": "Scar of Tarou",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/bunch_of_shrimp",
+    "id": "bunch_of_shrimp",
+    "lim": 200,
+    "name": "Bunch of Shrimp",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/picky_peck",
+    "id": "picky_peck",
+    "lim": 150,
+    "name": "Picky Peck",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/signum_crucis",
+    "id": "signum_crucis",
+    "lim": 150,
+    "name": "Signum Crucis",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "dex",
+    "lim": 0,
+    "name": "Dexterity",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "int",
+    "lim": 0,
+    "name": "Intelligence",
+    "out": false,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "str",
+    "lim": 0,
+    "name": "Strength",
+    "out": true,
+    "stat": true
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/power_of_land",
+    "id": "power_of_land",
+    "lim": 70,
+    "name": "Power of Land",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/spirit_of_sea",
+    "id": "spirit_of_sea",
+    "lim": 5,
+    "name": "Spirit of Sea",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/power_of_life",
+    "id": "power_of_life",
+    "lim": 10,
+    "name": "Power of Life",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "skill_icons/spirit_of_land",
+    "id": "spirit_of_land",
+    "lim": 100,
+    "name": "Spirit of Land",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "skill_icons/arclouse_dash",
+    "id": "arclouse_dash",
+    "lim": 10,
+    "name": "Arclouse Dash",
+    "out": false,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": true,
+    "icon": "skill_icons/spirit_of_life",
+    "id": "spirit_of_life",
+    "lim": 10,
+    "name": "Spirit of Life",
+    "out": true,
+    "stat": false
+   },
+   {
+    "ban": true,
+    "fav": false,
+    "icon": "",
+    "id": "vit",
+    "lim": 30,
+    "name": "Vitality",
+    "out": true,
+    "stat": true
+   },
+   {
+    "ban": false,
+    "fav": false,
+    "icon": "",
+    "id": "agi",
+    "lim": 30,
+    "name": "Agility",
+    "out": false,
+    "stat": true
+   }
+  ]
+ },
+ "start": {
+  "weapon": 10,
+  "shield": 10,
+  "head": 10,
+  "mid": 0,
+  "low": 0,
+  "armor": 10,
+  "garment": 10,
+  "shoes": 10,
+  "acc1": 10,
+  "acc2": 10,
+  "wings": 10,
+  "soul": 0
+ },
+ "stats": [
+  [
+   "str",
+   32
+  ],
+  [
+   "agi",
+   53
+  ],
+  [
+   "vit",
+   44
+  ],
+  [
+   "int",
+   154
+  ],
+  [
+   "dex",
+   239
+  ],
+  [
+   "luk",
+   83
+  ]
+ ],
+ "skills": [
+  [
+   "signum_crucis",
+   173
+  ],
+  [
+   "power_of_land",
+   71
+  ],
+  [
+   "power_of_life",
+   11
+  ],
+  [
+   "picky_peck_x",
+   144
+  ],
+  [
+   "spirit_of_life",
+   11
+  ],
+  [
+   "scar_of_tarou_x",
+   201
+  ],
+  [
+   "spirit_of_sea",
+   5
+  ],
+  [
+   "bunch_of_shrimp_x",
+   191
+  ],
+  [
+   "arclouse_dash_x",
+   2
+  ],
+  [
+   "spirit_of_land",
+   6
+  ]
+ ],
+ "dmg": [
+  [
+   "Scar of Tarou EX",
+   "skill_icons/scar_of_tarou",
+   1.270160082040792e+21,
+   9.15701832097644e+19
+  ],
+  [
+   "Lich's Bone Wand",
+   "item_icons/lich_wand",
+   1.0852134533522388e+20,
+   4.335451663394557e+19
+  ],
+  [
+   "Arclouse Dash EX",
+   "skill_icons/arclouse_dash",
+   8.867979379678102e+19,
+   4.964311507733718e+17
+  ],
+  [
+   "Picky Peck EX",
+   "skill_icons/picky_peck",
+   7.245092515705721e+19,
+   2.6017578379628257e+19
+  ],
+  [
+   "Spirit of Sea",
+   "skill_icons/spirit_of_sea",
+   8.732607882515675e+18,
+   2.8395849734969283e+17
+  ],
+  [
+   "Thunder Storm (auto)",
+   "skill_icons/thunder_storm",
+   6.882875592309153e+18,
+   3.5198951981684724e+16
+  ],
+  [
+   "Tuna Party EX",
+   "skill_icons/tuna_party",
+   1.2626479738243172e+18,
+   2.169573467068659e+17
+  ],
+  [
+   "Lord of Vermilion (auto)",
+   "skill_icons/lord_of_vermilion",
+   4.793283183203942e+17,
+   1518594564056469.0
+  ],
+  [
+   "Status Combo",
+   "skill_icons/status_combo",
+   1.7099761852014227e+17,
+   1699653960127775.5
+  ],
+  [
+   "Basic attack",
+   "item_icons/arc_wand",
+   1.4914495637370147e+17,
+   272370314872545.3
+  ],
+  [
+   "Pet: Fallen Randgris",
+   "",
+   4.113307888576187e+16,
+   363924159766454.4
+  ],
+  [
+   "Poison",
+   "skill_icons/envenom",
+   33738392648500.1,
+   133608249708.337
+  ],
+  [
+   "Power of Level 99",
+   "skill_icons/assumptio",
+   14656682653856.4,
+   9464919731988.44
+  ],
+  [
+   "Yggdrasil Leaf",
+   "item_icons/yggdrasil_leaf",
+   1535486919935.1,
+   0.0
+  ],
+  [
+   "Arclouse Dash",
+   "skill_icons/arclouse_dash",
+   622248437.320055,
+   0.0
+  ],
+  [
+   "Scar of Tarou",
+   "skill_icons/scar_of_tarou",
+   468975618.487379,
+   0.0
+  ],
+  [
+   "Picky Peck",
+   "skill_icons/picky_peck",
+   89504415.7968218,
+   0.0
+  ]
+ ],
+ "state": {
+  "lv": 535,
+  "base": {
+   "str": 2,
+   "agi": 2,
+   "vit": 2,
+   "int": 4,
+   "dex": 3,
+   "luk": 26
+  },
+  "run": {
+   "str": 30,
+   "agi": 51,
+   "vit": 42,
+   "int": 150,
+   "dex": 236,
+   "luk": 57
+  },
+  "skl": {
+   "signum_crucis": 173,
+   "power_of_land": 71,
+   "power_of_life": 11,
+   "picky_peck": 148,
+   "spirit_of_life": 11,
+   "scar_of_tarou": 205,
+   "spirit_of_sea": 5,
+   "bunch_of_shrimp": 195,
+   "arclouse_dash": 6,
+   "spirit_of_land": 6
+  },
+  "acct": {
+   "marks": 16,
+   "boons": 13,
+   "gods": {
+    "odin": 7,
+    "freyja": 3,
+    "thor": 4,
+    "loki": 2,
+    "niflheim": 7,
+    "valkyrie": 4,
+    "emperium": 3,
+    "baldur": 5,
+    "hel": 8
+   },
+   "upFull": true,
+   "stew": 0,
+   "hp": 356300,
+   "ups": {}
+  },
+  "v": 1,
+  "cls": "spirit_handler",
+  "name": "Furinguinha · Spirit Handler",
+  "reborn": false,
+  "towerTop": 100,
+  "gear": {
+   "weapon": {
+    "id": "arc_wand",
+    "cards": [
+     "thanatos_card",
+     "thanatos_card",
+     "thanatos_card",
+     "thanatos_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": "vampiric",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "shield": {
+    "id": "mirror_shield",
+    "cards": [
+     "bigfoot_card",
+     "bigfoot_card",
+     "bigfoot_card",
+     "bigfoot_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "head": {
+    "id": "ribbon",
+    "cards": [
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "mid": {
+    "id": "sunglasses",
+    "cards": [
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card",
+     "katrinn_card"
+    ],
+    "refine": 0,
+    "grade": 0,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "low": {
+    "id": "angel_kiss",
+    "cards": [],
+    "refine": 0,
+    "grade": 0,
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 0,
+    "slots": 0
+   },
+   "armor": {
+    "id": "odin_blessing",
+    "cards": [
+     "angeling_card",
+     "angeling_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 2,
+    "slots": 0
+   },
+   "garment": {
+    "id": "diabolus_manteau",
+    "cards": [
+     "osiris_card",
+     "osiris_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 2,
+    "slots": 0
+   },
+   "shoes": {
+    "id": "odin_boots",
+    "cards": [
+     "hodremlin_card",
+     "matyr_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 2,
+    "slots": 0
+   },
+   "acc1": {
+    "id": "earring",
+    "cards": [
+     "vitata_card",
+     "vitata_card",
+     "vitata_card",
+     "vitata_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": "hunter",
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 1,
+    "slots": 3
+   },
+   "acc2": {
+    "id": "diabolus_ring",
+    "cards": [
+     "vitata_card",
+     "vitata_card"
+    ],
+    "refine": 10,
+    "grade": 5,
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 2,
+    "slots": 0
+   },
+   "wings": {
+    "id": "hel_wings",
+    "cards": [
+     "osiris_card",
+     "osiris_card"
+    ],
+    "refine": 10,
+    "grade": 0,
+    "trait": null,
+    "pot": [
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     },
+     {
+      "k": "stats",
+      "t": 4
+     }
+    ],
+    "extra": 1,
+    "slots": 0
+   },
+   "soul": {
+    "id": "soul_lich_wand",
+    "cards": [],
+    "refine": 0,
+    "grade": 0,
+    "trait": null,
+    "pot": [],
+    "extra": 0,
+    "slots": 0
+   }
+  },
+  "pacts": [
+   "grace",
+   "shepherd",
+   "pack"
+  ],
+  "dishes": [
+   "mastela_wine",
+   "honey_pastry",
+   "immortal_stew"
+  ],
+  "chef": 3,
+  "pet": "randgris_fallen",
+  "albumLv": 3,
+  "album": [
+   "angeling_card",
+   "katrinn_card",
+   "osiris_card",
+   "hydra_card"
+  ],
+  "plag": [
+   "signum_crucis"
+  ],
+  "prio": [],
+  "banish": [],
+  "favs": [],
+  "holy": 20,
+  "fill": true,
+  "noEvo": [
+   "signum_crucis",
+   "power_of_land",
+   "power_of_life",
+   "spirit_of_life",
+   "spirit_of_sea",
+   "spirit_of_land"
+  ],
+  "sim": {
+   "target": "emperium",
+   "path": "dark",
+   "minutes": 40,
+   "acct": true
+  }
+ }
+}
